@@ -329,9 +329,23 @@
     if (e.key === "ArrowRight") stepLightbox(1);
   });
 
+  const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+  const heroNavContainer = document.querySelector(".hero-and-navigation");
+
+  if (mobileMenuToggle && heroNavContainer) {
+    mobileMenuToggle.addEventListener("click", () => {
+      const isOpen = heroNavContainer.classList.toggle("is-menu-open");
+      mobileMenuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+  }
+
   document.querySelectorAll("[data-scroll-target]").forEach((el) => {
     const targetId = el.getAttribute("data-scroll-target");
     const scrollToTarget = () => {
+      if (heroNavContainer && heroNavContainer.classList.contains("is-menu-open")) {
+        heroNavContainer.classList.remove("is-menu-open");
+        if (mobileMenuToggle) mobileMenuToggle.setAttribute("aria-expanded", "false");
+      }
       const targetEl = targetId ? document.getElementById(targetId) : null;
       if (targetEl) {
         targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
