@@ -1,0 +1,27 @@
+:root {
+  --heronaiapp-com-geist-mono-medium-underline-upper-font-family:
+    "Geist Mono", Helvetica;
+  --heronaiapp-com-geist-mono-medium-underline-upper-font-weight: 500;
+  --heronaiapp-com-geist-mono-medium-underline-upper-font-size: 11.699999809265137px;
+  --heronaiapp-com-geist-mono-medium-underline-upper-letter-spacing: -0.2669999897480011px;
+  --heronaiapp-com-geist-mono-medium-underline-upper-line-height: 15.170000076293945px;
+  --heronaiapp-com-geist-mono-medium-underline-upper-font-style: normal;
+  --heronaiapp-com-geist-mono-medium-upper-font-family: "Geist Mono", Helvetica;
+  --heronaiapp-com-geist-mono-medium-upper-font-weight: 500;
+  --heronaiapp-com-geist-mono-medium-upper-font-size: 11.699999809265137px;
+  --heronaiapp-com-geist-mono-medium-upper-letter-spacing: -0.2669999897480011px;
+  --heronaiapp-com-geist-mono-medium-upper-line-height: 15.170000076293945px;
+  --heronaiapp-com-geist-mono-medium-upper-font-style: normal;
+  --heronaiapp-com-arial-bold-upper-font-family: "Arial", Helvetica;
+  --heronaiapp-com-arial-bold-upper-font-weight: 700;
+  --heronaiapp-com-arial-bold-upper-font-size: 46.70000076293945px;
+  --heronaiapp-com-arial-bold-upper-letter-spacing: -0.9330000281333923px;
+  --heronaiapp-com-arial-bold-upper-line-height: 46.66999816894531px;
+  --heronaiapp-com-arial-bold-upper-font-style: normal;
+  --heronaiapp-com-arial-regular-font-family: "Arial", Helvetica;
+  --heronaiapp-com-arial-regular-font-weight: 400;
+  --heronaiapp-com-arial-regular-font-size: 13.300000190734863px;
+  --heronaiapp-com-arial-regular-letter-spacing: -0.2669999897480011px;
+  --heronaiapp-com-arial-regular-line-height: normal;
+  --heronaiapp-com-arial-regular-font-style: normal;
+}

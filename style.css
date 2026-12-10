@@ -1,0 +1,3307 @@
+.heron-AI-desktop {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  background-image: url(./img/heron-AI-desktop-homepage.jpg);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.heron-AI-desktop .hero-and-navigation {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1071px;
+  background-image: url(./img/hero-and-navigation.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.heron-AI-desktop .top-border {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .navigation-baseline {
+  top: 62px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .hero-baseline {
+  position: absolute;
+  top: 936px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .bottom-border {
+  position: absolute;
+  top: 1068px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .left-border {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 1px;
+  height: 985px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .right-border {
+  position: absolute;
+  top: 7px;
+  left: 1433px;
+  width: 1px;
+  height: 985px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .HERON-AI {
+  top: 25px;
+  left: 72px;
+  width: 130px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  font-size: 21px;
+  letter-spacing: -1.26px;
+  line-height: 20.8px;
+  position: absolute;
+  color: #282828;
+}
+
+.heron-AI-desktop .navigation-divider {
+  top: 7px;
+  left: 720px;
+  width: 1px;
+  height: 55px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .PRODUCT {
+  position: absolute;
+  top: 21px;
+  left: 730px;
+  width: 117px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.5px;
+  letter-spacing: -0.2px;
+  line-height: 11.4px;
+}
+
+.heron-AI-desktop .div {
+  left: 857px;
+  position: absolute;
+  top: 7px;
+  width: 1px;
+  height: 55px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .PRICING {
+  position: absolute;
+  top: 21px;
+  left: 867px;
+  width: 117px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.5px;
+  letter-spacing: -0.2px;
+  line-height: 11.4px;
+}
+
+.heron-AI-desktop .navigation-divider-2 {
+  left: 994px;
+  position: absolute;
+  top: 7px;
+  width: 1px;
+  height: 55px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .RESOURCES {
+  position: absolute;
+  top: 21px;
+  left: 1004px;
+  width: 116px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.5px;
+  letter-spacing: -0.2px;
+  line-height: 11.4px;
+}
+
+.heron-AI-desktop .navigation-divider-3 {
+  left: 1130px;
+  position: absolute;
+  top: 7px;
+  width: 1px;
+  height: 55px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .ABOUT {
+  position: absolute;
+  top: 21px;
+  left: 1140px;
+  width: 117px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.5px;
+  letter-spacing: -0.2px;
+  line-height: 11.4px;
+}
+
+.heron-AI-desktop .navigation-divider-4 {
+  left: 1267px;
+  position: absolute;
+  top: 7px;
+  width: 1px;
+  height: 55px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .CONTACT-US {
+  position: absolute;
+  top: 21px;
+  left: 1277px;
+  width: 146px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #44914e;
+  font-size: 11.5px;
+  letter-spacing: -0.2px;
+  line-height: 11.4px;
+}
+
+.heron-AI-desktop .AN-AI-AGENT-THAT {
+  position: absolute;
+  top: 956px;
+  left: 33px;
+  width: 790px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #282828;
+  font-size: 49px;
+  letter-spacing: -2.94px;
+  line-height: 48.5px;
+}
+
+.heron-AI-desktop .heron-reviews-your {
+  position: absolute;
+  top: 951px;
+  left: 845px;
+  width: 433px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 14px;
+  letter-spacing: -0.6px;
+  line-height: 18px;
+}
+
+.heron-AI-desktop .DISCOVER-MORE {
+  position: absolute;
+  top: 951px;
+  left: 1301px;
+  width: 124px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #44914e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.heron-AI-desktop .description-divider {
+  position: absolute;
+  top: 937px;
+  left: 833px;
+  width: 1px;
+  height: 131px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .action-divider {
+  position: absolute;
+  top: 937px;
+  left: 1291px;
+  width: 1px;
+  height: 94px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .marquee-rule {
+  position: absolute;
+  top: 1032px;
+  left: 833px;
+  width: 600px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .FASTER-ITERATIONS {
+  position: absolute;
+  top: 1048px;
+  left: 846px;
+  width: 580px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 10.5px;
+  letter-spacing: -0.2px;
+  line-height: 10.4px;
+}
+
+.heron-AI-desktop .text-wrapper {
+  color: #44914e;
+  letter-spacing: -0.02px;
+}
+
+.heron-AI-desktop .span {
+  color: #282828;
+  letter-spacing: -0.02px;
+}
+
+.heron-AI-desktop .image {
+  position: absolute;
+  top: 7px;
+  left: 8px;
+  width: 67px;
+  height: 55px;
+  aspect-ratio: 1.21;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .img {
+  position: absolute;
+  top: 107px;
+  left: 137px;
+  width: 1198px;
+  height: 787px;
+  aspect-ratio: 1.52;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .grid-rule {
+  position: absolute;
+  top: 755px;
+  left: 588px;
+  width: 224px;
+  height: 50px;
+  background-color: #044b37;
+}
+
+.heron-AI-desktop .CONTACT-US-2 {
+  position: absolute;
+  top: 774px;
+  left: 610px;
+  font-family: "Geist Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: -0.2px;
+  line-height: 11.4px;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .group {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 743px;
+}
+
+.heron-AI-desktop .problems {
+  position: relative;
+  width: 1440px;
+  height: 743px;
+  background-image: url(./img/problems.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.heron-AI-desktop .text-wrapper-2 {
+  position: absolute;
+  top: 27px;
+  left: 33px;
+  width: 160px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .YOUR-DESIGN-TOOLS-DO {
+  position: absolute;
+  top: 58px;
+  left: 33px;
+  width: 695px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 40px;
+  letter-spacing: -2px;
+  line-height: 40px;
+}
+
+.heron-AI-desktop .design-software-is {
+  position: absolute;
+  top: 58px;
+  left: 1077px;
+  width: 323px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.67px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .grid-rule-2 {
+  top: 183px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .grid-rule-3 {
+  top: 742px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .MANUAL {
+  position: absolute;
+  top: 205px;
+  left: 33px;
+  width: 240px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .text-wrapper-3 {
+  top: 205px;
+  left: 308px;
+  width: 55px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .EVERY-CHANGE-IS-ON {
+  position: absolute;
+  top: 558px;
+  left: 33px;
+  width: 315px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 23.3px;
+  letter-spacing: -1.16px;
+  line-height: 23.3px;
+}
+
+.heron-AI-desktop .you-make-each-edit {
+  position: absolute;
+  top: 671px;
+  left: 33px;
+  width: 305px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.67px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .grid-rule-4 {
+  top: 183px;
+  left: 363px;
+  width: 1px;
+  height: 559px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .DISJOINTED {
+  position: absolute;
+  top: 205px;
+  left: 390px;
+  width: 240px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .text-wrapper-4 {
+  top: 205px;
+  left: 665px;
+  width: 55px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .AI-HELP-SITS-OUTSIDE {
+  position: absolute;
+  top: 558px;
+  left: 390px;
+  width: 315px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 23.3px;
+  letter-spacing: -1.16px;
+  line-height: 23.3px;
+}
+
+.heron-AI-desktop .generic-AI-tools-can {
+  position: absolute;
+  top: 671px;
+  left: 390px;
+  width: 305px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.67px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .grid-rule-5 {
+  top: 183px;
+  left: 719px;
+  width: 1px;
+  height: 559px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .BLIND {
+  position: absolute;
+  top: 205px;
+  left: 746px;
+  width: 240px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .text-wrapper-5 {
+  top: 205px;
+  left: 1021px;
+  width: 55px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .NOTHING-WATCHES-FOR {
+  position: absolute;
+  top: 558px;
+  left: 746px;
+  width: 315px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 23.3px;
+  letter-spacing: -1.16px;
+  line-height: 23.3px;
+}
+
+.heron-AI-desktop .issues-sit-quietly {
+  position: absolute;
+  top: 671px;
+  left: 746px;
+  width: 305px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.67px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .grid-rule-6 {
+  top: 183px;
+  left: 1076px;
+  width: 1px;
+  height: 559px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .SLOW {
+  position: absolute;
+  top: 205px;
+  left: 1103px;
+  width: 240px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .text-wrapper-6 {
+  top: 205px;
+  left: 1378px;
+  width: 55px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .SMALL-TASKS-PILE-UP {
+  position: absolute;
+  top: 558px;
+  left: 1103px;
+  width: 315px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 23.3px;
+  letter-spacing: -1.16px;
+  line-height: 23.3px;
+}
+
+.heron-AI-desktop .the-fiddly-work-that {
+  position: absolute;
+  top: 671px;
+  left: 1103px;
+  width: 305px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.67px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .image-2 {
+  position: absolute;
+  top: 145px;
+  left: 0;
+  width: 336px;
+  height: 452px;
+  aspect-ratio: 0.77;
+}
+
+.heron-AI-desktop .image-3 {
+  position: absolute;
+  top: 145px;
+  left: 397px;
+  width: 300px;
+  height: 452px;
+  aspect-ratio: 0.66;
+}
+
+.heron-AI-desktop .image-4 {
+  position: absolute;
+  top: 146px;
+  left: 764px;
+  width: 305px;
+  height: 452px;
+  aspect-ratio: 0.67;
+}
+
+.heron-AI-desktop .image-5 {
+  position: absolute;
+  top: 145px;
+  left: 1112px;
+  width: 305px;
+  height: 452px;
+  aspect-ratio: 0.67;
+}
+
+.heron-AI-desktop .introduction-and {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 723px;
+  overflow: hidden;
+}
+
+.heron-AI-desktop .grid-rule-7 {
+  top: 0;
+  left: 720px;
+  width: 1px;
+  height: 723px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .grid-rule-8 {
+  top: 565px;
+  left: 720px;
+  width: 713px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .grid-rule-9 {
+  top: 602px;
+  left: 720px;
+  width: 713px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .grid-rule-10 {
+  top: 722px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .CLIENTS {
+  position: absolute;
+  top: 577px;
+  left: 746px;
+  width: 250px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .client-divider {
+  position: absolute;
+  top: 607px;
+  left: 863px;
+  width: 1px;
+  height: 109px;
+}
+
+.heron-AI-desktop .client-divider-2 {
+  left: 1006px;
+  position: absolute;
+  top: 607px;
+  width: 1px;
+  height: 109px;
+}
+
+.heron-AI-desktop .client-divider-3 {
+  left: 1149px;
+  position: absolute;
+  top: 607px;
+  width: 1px;
+  height: 109px;
+}
+
+.heron-AI-desktop .client-divider-4 {
+  left: 1292px;
+  position: absolute;
+  top: 607px;
+  width: 1px;
+  height: 109px;
+}
+
+.heron-AI-desktop .material-honesty {
+  position: absolute;
+  top: 630px;
+  left: 883px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10.5px;
+  letter-spacing: -0.2px;
+  line-height: 10.4px;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .PURPOSEFUL-SPACES {
+  position: absolute;
+  top: 630px;
+  left: 740px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10.5px;
+  letter-spacing: -0.2px;
+  line-height: 10.4px;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .timeless-aesthetics {
+  position: absolute;
+  top: 630px;
+  left: 1018px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10.5px;
+  letter-spacing: -0.2px;
+  line-height: 10.4px;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .thoughtful-details {
+  position: absolute;
+  top: 630px;
+  left: 1171px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10.5px;
+  letter-spacing: -0.2px;
+  line-height: 10.4px;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .lasting {
+  position: absolute;
+  top: 630px;
+  left: 1303px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10.5px;
+  letter-spacing: -0.2px;
+  line-height: 10.4px;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .image-6 {
+  position: absolute;
+  top: 646px;
+  left: 764px;
+  width: 57px;
+  height: 70px;
+  aspect-ratio: 0.81;
+}
+
+.heron-AI-desktop .image-7 {
+  position: absolute;
+  top: 646px;
+  left: 908px;
+  width: 54px;
+  height: 70px;
+  aspect-ratio: 0.77;
+}
+
+.heron-AI-desktop .image-8 {
+  position: absolute;
+  top: 646px;
+  left: 1052px;
+  width: 51px;
+  height: 70px;
+  aspect-ratio: 0.73;
+}
+
+.heron-AI-desktop .image-9 {
+  position: absolute;
+  top: 647px;
+  left: 1194px;
+  width: 54px;
+  height: 70px;
+  aspect-ratio: 0.77;
+}
+
+.heron-AI-desktop .image-10 {
+  position: absolute;
+  top: 647px;
+  left: 1340px;
+  width: 54px;
+  height: 70px;
+  aspect-ratio: 0.77;
+}
+
+.heron-AI-desktop .image-11 {
+  position: absolute;
+  top: 0;
+  left: 718px;
+  width: 722px;
+  height: 565px;
+  aspect-ratio: 1.26;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .rectangle {
+  top: -33px;
+  left: -315px;
+  background:
+    linear-gradient(0deg,
+      rgba(255, 255, 255, 0.5) 0%,
+      rgba(255, 255, 255, 0.5) 100%),
+    linear-gradient(0deg,
+      rgba(248, 238, 224, 1) 0%,
+      rgba(248, 238, 224, 1) 100%);
+  opacity: 0.8;
+  position: absolute;
+  width: 629px;
+  height: 538px;
+  filter: blur(2px);
+}
+
+.heron-AI-desktop .THE-REPETITIVE-PARTS {
+  position: absolute;
+  top: 132px;
+  left: 147px;
+  width: 475px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 24px;
+  letter-spacing: -1.87px;
+  line-height: 34px;
+}
+
+.heron-AI-desktop .observe-advise-act {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 2469px;
+  overflow: hidden;
+  background-image: url(./img/observe-advise-act-learn.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.heron-AI-desktop .rectangle-2 {
+  position: absolute;
+  top: 2131px;
+  left: -270px;
+  width: 629px;
+  height: 538px;
+  filter: blur(2px);
+  background:
+    linear-gradient(0deg,
+      rgba(255, 255, 255, 0.5) 0%,
+      rgba(255, 255, 255, 0.5) 100%),
+    linear-gradient(0deg,
+      rgba(202, 165, 105, 1) 0%,
+      rgba(202, 165, 105, 1) 100%);
+  opacity: 0.4;
+}
+
+.heron-AI-desktop .rectangle-3 {
+  top: 116px;
+  left: 1032px;
+  background:
+    linear-gradient(0deg,
+      rgba(255, 255, 255, 0.5) 0%,
+      rgba(255, 255, 255, 0.5) 100%),
+    linear-gradient(0deg, rgba(3, 74, 54, 1) 0%, rgba(3, 74, 54, 1) 100%);
+  opacity: 0.4;
+  position: absolute;
+  width: 629px;
+  height: 538px;
+  filter: blur(2px);
+}
+
+.heron-AI-desktop .text-wrapper-7 {
+  position: absolute;
+  top: 115px;
+  left: 33px;
+  width: 160px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .BUILT-TO-WORK-THE {
+  position: absolute;
+  top: 145px;
+  left: 33px;
+  width: 500px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 40px;
+  letter-spacing: -2px;
+  line-height: 42px;
+}
+
+.heron-AI-desktop .heron-fits-into-your {
+  position: absolute;
+  top: 140px;
+  left: 996px;
+  width: 398px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.67px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .text-wrapper-8 {
+  position: absolute;
+  top: 214px;
+  left: 996px;
+  width: 260px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .workflow-rule {
+  position: absolute;
+  top: 296px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-9 {
+  top: 460px;
+  left: 849px;
+  width: 100px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .OBSERVE {
+  position: absolute;
+  top: 497px;
+  left: 849px;
+  width: 450px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 40px;
+  letter-spacing: -2px;
+  line-height: 42px;
+}
+
+.heron-AI-desktop .heron-watches-your {
+  position: absolute;
+  top: 562px;
+  left: 849px;
+  width: 400px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 26.7px;
+  letter-spacing: -1.34px;
+  line-height: 28px;
+}
+
+.heron-AI-desktop .workflow-rule-2 {
+  top: 686px;
+  left: 849px;
+  width: 464px;
+  position: absolute;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-10 {
+  top: 978px;
+  left: 127px;
+  width: 100px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .ADVISE {
+  position: absolute;
+  top: 1014px;
+  left: 127px;
+  width: 450px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 40px;
+  letter-spacing: -2px;
+  line-height: 42px;
+}
+
+.heron-AI-desktop .it-flags-issues-and {
+  position: absolute;
+  top: 1080px;
+  left: 127px;
+  width: 400px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 26.7px;
+  letter-spacing: -1.34px;
+  line-height: 28px;
+}
+
+.heron-AI-desktop .workflow-rule-3 {
+  top: 1204px;
+  left: 127px;
+  width: 464px;
+  position: absolute;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-11 {
+  top: 1495px;
+  left: 849px;
+  width: 100px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .ACT {
+  position: absolute;
+  top: 1532px;
+  left: 849px;
+  width: 450px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #282828;
+  font-size: 40px;
+  letter-spacing: -2px;
+  line-height: 42px;
+}
+
+.heron-AI-desktop .with-your-approval {
+  position: absolute;
+  top: 1597px;
+  left: 849px;
+  width: 400px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 26.7px;
+  letter-spacing: -1.34px;
+  line-height: 28px;
+}
+
+.heron-AI-desktop .workflow-rule-4 {
+  top: 1721px;
+  left: 849px;
+  width: 464px;
+  position: absolute;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-12 {
+  top: 2012px;
+  left: 127px;
+  width: 100px;
+  color: #282828;
+  font-size: 11.6px;
+  line-height: 15.1px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .LEARN {
+  position: absolute;
+  top: 2050px;
+  left: 127px;
+  width: 450px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 40px;
+  letter-spacing: -2px;
+  line-height: 42px;
+}
+
+.heron-AI-desktop .it-picks-up-your {
+  position: absolute;
+  top: 2114px;
+  left: 127px;
+  width: 400px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 26.7px;
+  letter-spacing: -1.34px;
+  line-height: 28px;
+}
+
+.heron-AI-desktop .workflow-rule-5 {
+  top: 2238px;
+  left: 127px;
+  width: 464px;
+  position: absolute;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .workflow-rule-6 {
+  top: 2468px;
+  left: 7px;
+  width: 1426px;
+  position: absolute;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .frame {
+  width: 476px;
+  align-items: center;
+  gap: 681px;
+  top: 497px;
+  left: 89px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+}
+
+.heron-AI-desktop .image-12 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .image-13 {
+  position: relative;
+  width: 386px;
+  height: 386px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .frame-2 {
+  top: 896px;
+  left: 800px;
+  width: 464px;
+  height: 1446px;
+  gap: 602px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+}
+
+.heron-AI-desktop .act-illustration-5 {
+  margin-left: 27px;
+  width: 395px;
+  height: 395px;
+  mix-blend-mode: multiply;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .image-14 {
+  width: 449px;
+  height: 449px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .contact {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 698px;
+  background-image: url(./img/contact.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.heron-AI-desktop .contact-grid-rule {
+  position: absolute;
+  top: 0;
+  left: 364px;
+  width: 1px;
+  height: 698px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .contact-grid-rule-2 {
+  position: absolute;
+  top: 0;
+  left: 1077px;
+  width: 1px;
+  height: 698px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .contact-grid-rule-3 {
+  position: absolute;
+  top: 53px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .contact-grid-rule-4 {
+  position: absolute;
+  top: 310px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .contact-grid-rule-5 {
+  position: absolute;
+  top: 697px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .SEE-WHAT-HERON-CAN {
+  position: absolute;
+  top: 107px;
+  left: 471px;
+  width: 500px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #282828;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: -2px;
+  line-height: 40px;
+}
+
+.heron-AI-desktop .book-a-demo-and-we {
+  position: absolute;
+  top: 200px;
+  left: 471px;
+  width: 500px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  text-align: center;
+  letter-spacing: -0.67px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .contact-grid-rule-6 {
+  position: absolute;
+  top: 244px;
+  left: 647px;
+  width: 172px;
+  height: 50px;
+  background-color: #044b37;
+}
+
+.heron-AI-desktop .CONTACT-US-3 {
+  position: absolute;
+  top: 262px;
+  left: 660px;
+  font-family: "Roboto Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .text-wrapper-17 {
+  top: 259px;
+  left: 791px;
+  width: 20px;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 20px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .image-15 {
+  position: absolute;
+  top: 311px;
+  left: 475px;
+  width: 516px;
+  height: 387px;
+  aspect-ratio: 1.33;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .footer {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 413px;
+  background-color: transparent;
+  overflow: hidden;
+  background-image: url(./img/footer.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.heron-AI-desktop .text-wrapper-18 {
+  position: absolute;
+  top: 215px;
+  left: 20px;
+  width: 300px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .want-to-see-more {
+  position: absolute;
+  top: 246px;
+  left: 20px;
+  width: 320px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .text-wrapper-19 {
+  position: absolute;
+  top: 312px;
+  left: 33px;
+  width: 250px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .text-wrapper-20 {
+  top: 305px;
+  left: 314px;
+  width: 25px;
+  color: #282828;
+  font-size: 20px;
+  line-height: 20px;
+  position: absolute;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+}
+
+.heron-AI-desktop .footer-grid-rule {
+  position: absolute;
+  top: 300px;
+  left: 20px;
+  width: 323px;
+  height: 1px;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .footer-grid-rule-2 {
+  top: 340px;
+  left: 20px;
+  width: 323px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-21 {
+  position: absolute;
+  top: 13px;
+  left: 377px;
+  width: 220px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .text-wrapper-22 {
+  position: absolute;
+  top: 50px;
+  left: 377px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .text-wrapper-23 {
+  position: absolute;
+  top: 81px;
+  left: 377px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .text-wrapper-24 {
+  position: absolute;
+  top: 111px;
+  left: 377px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .footer-grid-rule-3 {
+  top: 0;
+  left: 363px;
+  width: 1px;
+  height: 355px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-25 {
+  position: absolute;
+  top: 13px;
+  left: 615px;
+  width: 220px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .heron-chat-widget {
+  position: absolute;
+  top: 50px;
+  left: 615px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .heron-dashboard {
+  top: 81px;
+  left: 615px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+  position: absolute;
+  color: #282828;
+}
+
+.heron-AI-desktop .pricing {
+  top: 111px;
+  position: absolute;
+  left: 615px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .pricing-2 {
+  top: 142px;
+  position: absolute;
+  left: 615px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .footer-grid-rule-4 {
+  top: 0;
+  left: 601px;
+  width: 1px;
+  height: 355px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-26 {
+  position: absolute;
+  top: 13px;
+  left: 853px;
+  width: 220px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .insights {
+  position: absolute;
+  top: 50px;
+  left: 853px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .AI-practices {
+  position: absolute;
+  top: 81px;
+  left: 853px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .design-workflows {
+  position: absolute;
+  top: 111px;
+  left: 853px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .design-workflows-2 {
+  position: absolute;
+  top: 142px;
+  left: 853px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .footer-grid-rule-5 {
+  top: 0;
+  left: 839px;
+  width: 1px;
+  height: 355px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .text-wrapper-27 {
+  position: absolute;
+  top: 216px;
+  left: 377px;
+  width: 220px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .element-martin-pl-sydney {
+  position: absolute;
+  top: 248px;
+  left: 377px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .NEW-BUSINESS {
+  position: absolute;
+  top: 216px;
+  left: 615px;
+  width: 220px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .business-bear-plus {
+  position: absolute;
+  top: 248px;
+  left: 615px;
+  width: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .GENERAL-INQUIRIES {
+  position: absolute;
+  top: 292px;
+  left: 615px;
+  width: 230px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .text-wrapper-28 {
+  position: absolute;
+  top: 216px;
+  left: 853px;
+  width: 220px;
+  font-family: "Geist Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.2px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .website {
+  position: absolute;
+  top: 263px;
+  left: 853px;
+  width: 112px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .FWA {
+  position: absolute;
+  top: 294px;
+  left: 853px;
+  width: 112px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .instagram {
+  position: absolute;
+  top: 324px;
+  left: 853px;
+  width: 112px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .footer-grid-rule-6 {
+  top: 195px;
+  left: 7px;
+  width: 1070px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .footer-grid-rule-7 {
+  top: 355px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .footer-grid-rule-8 {
+  top: 356px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .footer-grid-rule-9 {
+  top: 710px;
+  left: 7px;
+  width: 1426px;
+  height: 1px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .footer-grid-rule-10 {
+  top: 0;
+  left: 1077px;
+  width: 1px;
+  height: 355px;
+  position: absolute;
+  background-color: #b2b2ad;
+}
+
+.heron-AI-desktop .element-HERON-AI-all {
+  position: absolute;
+  top: 370px;
+  left: 33px;
+  width: 730px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 11.6px;
+  letter-spacing: -0.46px;
+  line-height: 15.1px;
+}
+
+.heron-AI-desktop .text-wrapper-29 {
+  position: absolute;
+  top: 368px;
+  left: 1059px;
+  width: 110px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .terms-conditions {
+  position: absolute;
+  top: 368px;
+  left: 1178px;
+  width: 147px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .text-wrapper-30 {
+  position: absolute;
+  top: 368px;
+  left: 1334px;
+  width: 100px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #282828;
+  font-size: 13.3px;
+  letter-spacing: -0.53px;
+  line-height: 17.3px;
+}
+
+.heron-AI-desktop .image-16 {
+  position: absolute;
+  top: 0;
+  left: 1015px;
+  width: 425px;
+  height: 384px;
+  aspect-ratio: 1.21;
+  object-fit: cover;
+}
+
+.heron-AI-desktop .p {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  width: 310px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #282828;
+  font-size: 26.7px;
+  letter-spacing: -1.07px;
+  line-height: 26.7px;
+}
+
+html,
+body {
+  overflow-x: clip;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f6;
+}
+
+/* Keep the 1440px Figma desktop layout aligned & free of horizontal overflow */
+body > div.heron-AI-desktop {
+  overflow-x: clip;
+}
+
+@media (min-width: 1200px) and (max-width: 1439px) {
+  body > div.heron-AI-desktop {
+    width: 1440px;
+    max-width: none;
+    margin: 0;
+    zoom: calc(100vw / 1440);
+  }
+}
+
+/* =========================================================
+   PROJECTS SECTION — Mitti Oak Portfolio
+   ========================================================= */
+
+[data-scroll-target] {
+  cursor: pointer;
+}
+
+[data-scroll-target]:hover {
+  color: #044b37;
+}
+
+.projects-section {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #f7f7f2;
+  border-top: 1px solid #b2b2ad;
+  border-bottom: 1px solid #b2b2ad;
+  color: #282828;
+  padding: 72px 24px 88px;
+  box-sizing: border-box;
+}
+
+.projects-inner {
+  max-width: 1392px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.projects-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 32px;
+  align-items: end;
+  padding-bottom: 36px;
+  border-bottom: 1px solid #b2b2ad;
+  margin-bottom: 40px;
+}
+
+.projects-eyebrow {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-weight: 400;
+  font-size: 11.7px;
+  letter-spacing: -0.27px;
+  line-height: 15.17px;
+  color: #282828;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.projects-heading {
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: clamp(28px, 3.2vw, 46.7px);
+  letter-spacing: -0.93px;
+  line-height: 1.04;
+  color: #282828;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.projects-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.projects-intro {
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.55;
+  letter-spacing: -0.2px;
+  color: #282828;
+  margin: 0;
+  max-width: 480px;
+}
+
+.projects-meta-tag {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11.7px;
+  letter-spacing: -0.27px;
+  color: #044b37;
+  text-transform: uppercase;
+}
+
+/* 6 Category Cards Grid */
+.projects-categories-view,
+.projects-gallery-view {
+  animation: projectsFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes projectsFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.projects-category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-category-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #b2b2ad;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.25s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+  overflow: hidden;
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.project-category-card:hover {
+  border-color: #044b37;
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(40, 40, 40, 0.08);
+}
+
+.project-category-card:focus-visible {
+  outline: 2px solid #044b37 !important;
+  outline-offset: 2px;
+}
+
+.project-category-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #e9e7e0;
+  border-bottom: 1px solid #b2b2ad;
+}
+
+.project-category-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-category-card:hover .project-category-media img {
+  transform: scale(1.05);
+}
+
+.project-category-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(40, 40, 40, 0) 50%, rgba(20, 20, 18, 0.45) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 16px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-category-card:hover .project-category-overlay {
+  opacity: 1;
+}
+
+.project-category-cta {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #044b37;
+  padding: 7px 12px;
+}
+
+.project-category-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.project-category-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  letter-spacing: -0.25px;
+  color: #5c5c56;
+  text-transform: uppercase;
+}
+
+.project-category-title {
+  font-family: "Inter-Medium", "Inter", Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: -0.45px;
+  line-height: 1.2;
+  color: #282828;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.project-category-subs {
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #5c5c56;
+  margin: 0;
+}
+
+/* Expanded Gallery View */
+.projects-gallery-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #b2b2ad;
+}
+
+.projects-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11.7px;
+  letter-spacing: -0.2px;
+  text-transform: uppercase;
+  color: #282828;
+  background-color: #ffffff;
+  border: 1px solid #b2b2ad;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.projects-back-btn:hover {
+  background-color: #044b37;
+  border-color: #044b37;
+  color: #ffffff;
+}
+
+.projects-gallery-title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.projects-gallery-index,
+.projects-gallery-count {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11.7px;
+  color: #5c5c56;
+  text-transform: uppercase;
+}
+
+.projects-gallery-title {
+  font-family: "Inter-Medium", "Inter", Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: clamp(22px, 2.2vw, 30px);
+  letter-spacing: -0.6px;
+  color: #282828;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.projects-subcategory-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.projects-filter-pill {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: -0.2px;
+  padding: 8px 14px;
+  border: 1px solid #b2b2ad;
+  background-color: transparent;
+  color: #282828;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.projects-filter-pill:hover {
+  border-color: #282828;
+}
+
+.projects-filter-pill.is-active {
+  background-color: #044b37;
+  border-color: #044b37;
+  color: #ffffff;
+}
+
+.projects-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-photo-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #b2b2ad;
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: border-color 0.25s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.project-photo-card:hover {
+  border-color: #044b37;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(40, 40, 40, 0.08);
+}
+
+.project-photo-media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #e9e7e0;
+  border-bottom: 1px solid #b2b2ad;
+}
+
+.project-photo-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-photo-card:hover .project-photo-media img {
+  transform: scale(1.04);
+}
+
+.project-photo-meta {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.project-photo-sub {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: -0.2px;
+  color: #044b37;
+}
+
+.project-photo-title {
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #282828;
+}
+
+/* Lightbox Modal */
+.projects-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(20, 20, 18, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 72px;
+  box-sizing: border-box;
+}
+
+.projects-lightbox[hidden] {
+  display: none;
+}
+
+.projects-lightbox-figure {
+  margin: 0;
+  max-width: 1100px;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.projects-lightbox-img {
+  max-width: 100%;
+  max-height: calc(88vh - 52px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background-color: #161614;
+}
+
+.projects-lightbox-caption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.projects-lightbox-tag {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  background-color: #044b37;
+  color: #ffffff;
+}
+
+.projects-lightbox-title {
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-size: 14px;
+  color: #f4f4ef;
+}
+
+.projects-lightbox-close,
+.projects-lightbox-nav {
+  position: fixed;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.projects-lightbox-close:hover,
+.projects-lightbox-nav:hover {
+  background-color: #044b37;
+  border-color: #044b37;
+}
+
+.projects-lightbox-close {
+  top: 20px;
+  right: 20px;
+  width: 42px;
+  height: 42px;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.projects-lightbox-nav {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  font-size: 18px;
+}
+
+.projects-lightbox-prev {
+  left: 20px;
+}
+
+.projects-lightbox-next {
+  right: 20px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .projects-header {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .projects-category-grid,
+  .projects-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .projects-section {
+    padding: 48px 16px 64px;
+  }
+
+  .projects-category-grid,
+  .projects-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .projects-gallery-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .projects-lightbox {
+    padding: 16px;
+  }
+
+  .projects-lightbox-nav {
+    top: auto;
+    bottom: 16px;
+    transform: none;
+  }
+}
+
+/* =========================================================
+   TABLET & MOBILE RESPONSIVENESS (<= 1199px)
+   Preserves desktop (>= 1200px) design untouched
+   ========================================================= */
+
+@media (max-width: 1199px) {
+  .heron-AI-desktop {
+    background-image: none;
+    background-color: #f9f9f6;
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  .heron-AI-desktop img {
+    max-width: 100%;
+  }
+
+  /* Hide fixed-pixel desktop drafting lines & markers */
+  .heron-AI-desktop .top-border,
+  .heron-AI-desktop .navigation-baseline,
+  .heron-AI-desktop .hero-baseline,
+  .heron-AI-desktop .bottom-border,
+  .heron-AI-desktop .left-border,
+  .heron-AI-desktop .right-border,
+  .heron-AI-desktop .navigation-divider,
+  .heron-AI-desktop .navigation-divider-2,
+  .heron-AI-desktop .navigation-divider-3,
+  .heron-AI-desktop .navigation-divider-4,
+  .heron-AI-desktop .description-divider,
+  .heron-AI-desktop .action-divider,
+  .heron-AI-desktop .marquee-rule,
+  .heron-AI-desktop [class^="grid-rule"],
+  .heron-AI-desktop [class^="client-divider"],
+  .heron-AI-desktop [class^="workflow-rule"],
+  .heron-AI-desktop [class^="contact-grid-rule"],
+  .heron-AI-desktop [class^="footer-grid-rule"] {
+    display: none !important;
+  }
+
+  /* Reset all absolute-positioned section children to flow layout */
+  .heron-AI-desktop .hero-and-navigation,
+  .heron-AI-desktop .group,
+  .heron-AI-desktop .problems,
+  .heron-AI-desktop .introduction-and,
+  .heron-AI-desktop .observe-advise-act,
+  .heron-AI-desktop .contact,
+  .heron-AI-desktop .footer {
+    height: auto !important;
+    min-height: 0 !important;
+    background-image: none !important;
+    width: 100% !important;
+    position: relative !important;
+  }
+
+  .heron-AI-desktop .hero-and-navigation > *,
+  .heron-AI-desktop .problems > *,
+  .heron-AI-desktop .introduction-and > *,
+  .heron-AI-desktop .observe-advise-act > *,
+  .heron-AI-desktop .contact > *,
+  .heron-AI-desktop .footer > * {
+    position: static !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0;
+  }
+
+  /* ---- 1. HERO & NAVIGATION ---- */
+  .heron-AI-desktop .hero-and-navigation {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background-color: #f9f9f6;
+    border-bottom: 1px solid #b2b2ad;
+    padding: 0;
+  }
+
+  .heron-AI-desktop .image {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 22px !important;
+    height: 22px !important;
+    margin: 16px 0 16px 20px !important;
+    align-self: center;
+    justify-self: start;
+    object-fit: contain;
+  }
+
+  .heron-AI-desktop .HERON-AI {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin: 16px 20px 16px 52px !important;
+    align-self: center;
+    font-size: 16px !important;
+    line-height: 20px !important;
+    letter-spacing: -0.4px !important;
+    padding-bottom: 0;
+  }
+
+  .heron-AI-desktop .PRODUCT,
+  .heron-AI-desktop .PRICING,
+  .heron-AI-desktop .RESOURCES,
+  .heron-AI-desktop .ABOUT,
+  .heron-AI-desktop .CONTACT-US {
+    border-top: 1px solid #b2b2ad;
+    padding: 12px 14px;
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 44px;
+  }
+
+  .heron-AI-desktop .PRODUCT,
+  .heron-AI-desktop .PRICING {
+    border-right: 1px solid #b2b2ad;
+  }
+
+  .heron-AI-desktop .ABOUT {
+    grid-column: 1 / 2;
+    border-right: 1px solid #b2b2ad;
+    border-bottom: 1px solid #b2b2ad;
+  }
+
+  .heron-AI-desktop .CONTACT-US {
+    grid-column: 2 / 4;
+    border-bottom: 1px solid #b2b2ad;
+    color: #044b37 !important;
+    font-weight: 500;
+  }
+
+  .heron-AI-desktop .img {
+    grid-column: 1 / -1;
+    width: calc(100% - 40px) !important;
+    max-width: 680px !important;
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin: 24px auto 0 !important;
+    display: block;
+    border: 1px solid #e2e0d8;
+  }
+
+  .heron-AI-desktop .CONTACT-US-2 {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(100% - 40px) !important;
+    max-width: 320px !important;
+    margin: 20px auto 0 !important;
+    padding: 14px 20px !important;
+    background-color: #044b37 !important;
+    color: #ffffff !important;
+    text-align: center;
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .heron-AI-desktop .AN-AI-AGENT-THAT {
+    grid-column: 1 / -1;
+    margin: 28px 20px 0 !important;
+    font-size: clamp(32px, 5vw, 48px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -1px !important;
+  }
+
+  .heron-AI-desktop .heron-reviews-your {
+    grid-column: 1 / -1;
+    margin: 16px 20px 0 !important;
+    max-width: 680px !important;
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+  }
+
+  .heron-AI-desktop .DISCOVER-MORE {
+    grid-column: 1 / -1;
+    margin: 18px 20px 0 !important;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #b2b2ad;
+    font-size: 12px !important;
+    color: #044b37 !important;
+  }
+
+  .heron-AI-desktop .FASTER-ITERATIONS {
+    grid-column: 1 / -1;
+    padding: 16px 20px;
+    font-size: 11px !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.02em !important;
+    white-space: normal !important;
+  }
+
+  /* ---- 2. PROBLEMS / 4-STEP PROCESS ---- */
+  .heron-AI-desktop .problems {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background-color: #f9f9f6;
+    border-bottom: 1px solid #b2b2ad;
+    padding: 40px 20px 48px;
+    column-gap: 0;
+    row-gap: 0;
+  }
+
+  .heron-AI-desktop .text-wrapper-2 {
+    grid-column: 1 / -1;
+    margin-bottom: 10px !important;
+    font-size: 11.7px !important;
+  }
+
+  .heron-AI-desktop .YOUR-DESIGN-TOOLS-DO {
+    grid-column: 1 / -1;
+    margin-bottom: 16px !important;
+    font-size: clamp(26px, 4.2vw, 40px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.7px !important;
+  }
+
+  .heron-AI-desktop .design-software-is {
+    grid-column: 1 / -1;
+    margin-bottom: 28px !important;
+    max-width: 640px !important;
+    font-size: 13.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Step 01 (col 1, rows 4-7) */
+  .heron-AI-desktop .MANUAL { grid-column: 1; grid-row: 4; padding: 14px 14px 6px 0; border-top: 1px solid #b2b2ad; border-right: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .text-wrapper-3 { grid-column: 1; grid-row: 4; justify-self: end; padding: 14px 14px 6px 0; font-size: 11px !important; }
+  .heron-AI-desktop .image-2 { grid-column: 1; grid-row: 5; width: 100% !important; max-width: 140px !important; height: 100px !important; object-fit: contain; margin: 12px auto !important; padding-right: 14px; border-right: 1px solid #b2b2ad; }
+  .heron-AI-desktop .EVERY-CHANGE-IS-ON { grid-column: 1; grid-row: 6; padding: 8px 14px 6px 0; border-right: 1px solid #b2b2ad; font-size: 15px !important; line-height: 1.2 !important; }
+  .heron-AI-desktop .you-make-each-edit { grid-column: 1; grid-row: 7; padding: 0 14px 20px 0; border-right: 1px solid #b2b2ad; font-size: 12.5px !important; line-height: 1.45 !important; }
+
+  /* Step 02 (col 2, rows 4-7) */
+  .heron-AI-desktop .DISJOINTED { grid-column: 2; grid-row: 4; padding: 14px 0 6px 14px; border-top: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .text-wrapper-4 { grid-column: 2; grid-row: 4; justify-self: end; padding: 14px 0 6px 0; font-size: 11px !important; }
+  .heron-AI-desktop .image-3 { grid-column: 2; grid-row: 5; width: 100% !important; max-width: 140px !important; height: 100px !important; object-fit: contain; margin: 12px auto !important; padding-left: 14px; }
+  .heron-AI-desktop .AI-HELP-SITS-OUTSIDE { grid-column: 2; grid-row: 6; padding: 8px 0 6px 14px; font-size: 15px !important; line-height: 1.2 !important; }
+  .heron-AI-desktop .generic-AI-tools-can { grid-column: 2; grid-row: 7; padding: 0 0 20px 14px; font-size: 12.5px !important; line-height: 1.45 !important; }
+
+  /* Step 03 (col 1, rows 8-11) */
+  .heron-AI-desktop .BLIND { grid-column: 1; grid-row: 8; padding: 14px 14px 6px 0; border-top: 1px solid #b2b2ad; border-right: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .text-wrapper-5 { grid-column: 1; grid-row: 8; justify-self: end; padding: 14px 14px 6px 0; font-size: 11px !important; }
+  .heron-AI-desktop .image-4 { grid-column: 1; grid-row: 9; width: 100% !important; max-width: 140px !important; height: 100px !important; object-fit: contain; margin: 12px auto !important; padding-right: 14px; border-right: 1px solid #b2b2ad; }
+  .heron-AI-desktop .NOTHING-WATCHES-FOR { grid-column: 1; grid-row: 10; padding: 8px 14px 6px 0; border-right: 1px solid #b2b2ad; font-size: 15px !important; line-height: 1.2 !important; }
+  .heron-AI-desktop .issues-sit-quietly { grid-column: 1; grid-row: 11; padding: 0 14px 16px 0; border-right: 1px solid #b2b2ad; font-size: 12.5px !important; line-height: 1.45 !important; }
+
+  /* Step 04 (col 2, rows 8-11) */
+  .heron-AI-desktop .SLOW { grid-column: 2; grid-row: 8; padding: 14px 0 6px 14px; border-top: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .text-wrapper-6 { grid-column: 2; grid-row: 8; justify-self: end; padding: 14px 0 6px 0; font-size: 11px !important; }
+  .heron-AI-desktop .image-5 { grid-column: 2; grid-row: 9; width: 100% !important; max-width: 140px !important; height: 100px !important; object-fit: contain; margin: 12px auto !important; padding-left: 14px; }
+  .heron-AI-desktop .SMALL-TASKS-PILE-UP { grid-column: 2; grid-row: 10; padding: 8px 0 6px 14px; font-size: 15px !important; line-height: 1.2 !important; }
+  .heron-AI-desktop .the-fiddly-work-that { grid-column: 2; grid-row: 11; padding: 0 0 16px 14px; font-size: 12.5px !important; line-height: 1.45 !important; }
+
+  /* ---- 3. STUDIO & DESIGN PRINCIPLES ---- */
+  .heron-AI-desktop .introduction-and {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    background-color: #f9f9f6;
+    border-bottom: 1px solid #b2b2ad;
+  }
+
+  .heron-AI-desktop .rectangle {
+    display: none !important;
+  }
+
+  .heron-AI-desktop .THE-REPETITIVE-PARTS {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    background-color: #f2ece4;
+    padding: 36px 20px !important;
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    border-bottom: 1px solid #b2b2ad;
+  }
+
+  .heron-AI-desktop .image-11 {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 440px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #b2b2ad;
+  }
+
+  .heron-AI-desktop .CLIENTS {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    padding: 20px 20px 14px;
+    font-size: 11.7px !important;
+    border-bottom: 1px solid #b2b2ad;
+  }
+
+  .heron-AI-desktop .material-honesty,
+  .heron-AI-desktop .PURPOSEFUL-SPACES,
+  .heron-AI-desktop .timeless-aesthetics,
+  .heron-AI-desktop .thoughtful-details,
+  .heron-AI-desktop .lasting {
+    grid-row: 4;
+    padding: 14px 8px 6px;
+    font-size: 11px !important;
+    line-height: 1.25 !important;
+    text-align: center;
+    border-right: 1px solid #e2e0d8;
+  }
+
+  .heron-AI-desktop .lasting {
+    border-right: none;
+  }
+
+  .heron-AI-desktop .image-6,
+  .heron-AI-desktop .image-7,
+  .heron-AI-desktop .image-8,
+  .heron-AI-desktop .image-9,
+  .heron-AI-desktop .image-10 {
+    grid-row: 5;
+    width: 28px !important;
+    height: 28px !important;
+    object-fit: contain;
+    margin: 6px auto 20px !important;
+    justify-self: center;
+  }
+
+  /* ---- 4. WHY US / BUILT AROUND THE WAY YOU LIVE ---- */
+  .heron-AI-desktop .observe-advise-act {
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: #f9f9f6;
+    padding: 0;
+  }
+
+  .heron-AI-desktop .rectangle-2 {
+    display: none !important;
+  }
+
+  .heron-AI-desktop .rectangle-3 {
+    display: none !important;
+  }
+
+  .heron-AI-desktop .text-wrapper-7,
+  .heron-AI-desktop .BUILT-TO-WORK-THE,
+  .heron-AI-desktop .heron-fits-into-your,
+  .heron-AI-desktop .text-wrapper-8 {
+    background-color: #c9d4d0;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .heron-AI-desktop .text-wrapper-7 { padding-top: 32px; font-size: 11.7px !important; }
+  .heron-AI-desktop .BUILT-TO-WORK-THE { padding-top: 10px; font-size: clamp(26px, 4.2vw, 40px) !important; line-height: 1.08 !important; }
+  .heron-AI-desktop .heron-fits-into-your { padding-top: 14px; font-size: 13.5px !important; line-height: 1.55 !important; }
+  .heron-AI-desktop .text-wrapper-8 { padding-top: 16px; padding-bottom: 28px; font-size: 11px !important; border-bottom: 1px solid #b2b2ad; }
+
+  .heron-AI-desktop .text-wrapper-9,
+  .heron-AI-desktop .text-wrapper-10,
+  .heron-AI-desktop .text-wrapper-11,
+  .heron-AI-desktop .text-wrapper-12 {
+    padding: 28px 20px 6px;
+    font-size: 11.7px !important;
+  }
+
+  .heron-AI-desktop .OBSERVE,
+  .heron-AI-desktop .ADVISE,
+  .heron-AI-desktop .ACT,
+  .heron-AI-desktop .LEARN {
+    padding: 0 20px 8px;
+    font-size: clamp(22px, 3.2vw, 28px) !important;
+    line-height: 1.15 !important;
+  }
+
+  .heron-AI-desktop .heron-watches-your,
+  .heron-AI-desktop .it-flags-issues-and,
+  .heron-AI-desktop .with-your-approval,
+  .heron-AI-desktop .it-picks-up-your {
+    padding: 0 20px 20px;
+    font-size: 13.5px !important;
+    line-height: 1.5 !important;
+    max-width: 600px !important;
+  }
+
+  .heron-AI-desktop .frame,
+  .heron-AI-desktop .frame-2 {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px 28px;
+    border-bottom: 1px solid #b2b2ad;
+  }
+
+  .heron-AI-desktop .frame .image-12,
+  .heron-AI-desktop .frame-2 .act-illustration-5 {
+    display: none !important;
+  }
+
+  .heron-AI-desktop .frame .image-13,
+  .heron-AI-desktop .frame-2 .image-14 {
+    width: 100% !important;
+    max-width: 360px !important;
+    height: auto !important;
+    object-fit: contain;
+  }
+
+  .heron-AI-desktop .text-wrapper-12,
+  .heron-AI-desktop .LEARN,
+  .heron-AI-desktop .it-picks-up-your,
+  .heron-AI-desktop .frame-2 {
+    background-color: #efe7dc;
+  }
+
+  /* ---- 5. CTA / CONTACT SECTION ---- */
+  .heron-AI-desktop .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #f9f9f6;
+    padding: 48px 20px 40px;
+    border-bottom: 1px solid #b2b2ad;
+    gap: 16px;
+  }
+
+  .heron-AI-desktop .SEE-WHAT-HERON-CAN {
+    font-size: clamp(26px, 4vw, 40px) !important;
+    line-height: 1.08 !important;
+    max-width: 560px !important;
+  }
+
+  .heron-AI-desktop .book-a-demo-and-we {
+    font-size: 13.5px !important;
+    line-height: 1.55 !important;
+    max-width: 500px !important;
+  }
+
+  .heron-AI-desktop .CONTACT-US-3 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #044b37;
+    color: #ffffff !important;
+    padding: 14px 28px;
+    font-size: 12px !important;
+    border-radius: 4px;
+    width: 100% !important;
+    max-width: 300px !important;
+    margin-top: 8px !important;
+  }
+
+  .heron-AI-desktop .text-wrapper-17 {
+    display: none !important;
+  }
+
+  .heron-AI-desktop .image-15 {
+    width: 100% !important;
+    max-width: 520px !important;
+    height: auto !important;
+    margin-top: 12px !important;
+    object-fit: contain;
+  }
+
+  /* ---- 6. FOOTER ---- */
+  .heron-AI-desktop .footer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background-color: #f9f9f6;
+    padding: 36px 20px 28px;
+    row-gap: 12px;
+    column-gap: 16px;
+  }
+
+  .heron-AI-desktop .p {
+    grid-column: 1 / 3;
+    grid-row: 1;
+    font-size: 20px !important;
+    line-height: 1.15 !important;
+    align-self: center;
+  }
+
+  .heron-AI-desktop .image-16 {
+    grid-column: 3 / 4;
+    grid-row: 1;
+    width: 56px !important;
+    height: 50px !important;
+    justify-self: end;
+    align-self: center;
+    object-fit: contain;
+  }
+
+  .heron-AI-desktop .text-wrapper-18 { grid-column: 1 / -1; grid-row: 2; padding-top: 20px; border-top: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .want-to-see-more { grid-column: 1 / -1; grid-row: 3; font-size: 13px !important; line-height: 1.45 !important; }
+  .heron-AI-desktop .text-wrapper-19 { grid-column: 1 / 3; grid-row: 4; padding: 10px 0 12px; border-bottom: 1px solid #b2b2ad; font-size: 13px !important; }
+  .heron-AI-desktop .text-wrapper-20 { grid-column: 3 / 4; grid-row: 4; padding: 10px 0 12px; border-bottom: 1px solid #b2b2ad; justify-self: end; width: 100% !important; text-align: right; }
+
+  /* 3-column link directory */
+  .heron-AI-desktop .text-wrapper-21 { grid-column: 1; grid-row: 5; padding-top: 16px; font-size: 11px !important; }
+  .heron-AI-desktop .text-wrapper-22 { grid-column: 1; grid-row: 6; font-size: 13px !important; }
+  .heron-AI-desktop .text-wrapper-23 { grid-column: 1; grid-row: 7; font-size: 13px !important; }
+  .heron-AI-desktop .text-wrapper-24 { grid-column: 1; grid-row: 8; font-size: 13px !important; }
+
+  .heron-AI-desktop .text-wrapper-25 { grid-column: 2; grid-row: 5; padding-top: 16px; font-size: 11px !important; }
+  .heron-AI-desktop .heron-chat-widget { grid-column: 2; grid-row: 6; font-size: 13px !important; }
+  .heron-AI-desktop .heron-dashboard { grid-column: 2; grid-row: 7; font-size: 13px !important; }
+  .heron-AI-desktop .pricing { grid-column: 2; grid-row: 8; font-size: 13px !important; }
+  .heron-AI-desktop .pricing-2 { grid-column: 2; grid-row: 9; font-size: 13px !important; }
+
+  .heron-AI-desktop .text-wrapper-26 { grid-column: 3; grid-row: 5; padding-top: 16px; font-size: 11px !important; }
+  .heron-AI-desktop .insights { grid-column: 3; grid-row: 6; font-size: 13px !important; }
+  .heron-AI-desktop .AI-practices { grid-column: 3; grid-row: 7; font-size: 13px !important; }
+  .heron-AI-desktop .design-workflows { grid-column: 3; grid-row: 8; font-size: 13px !important; }
+  .heron-AI-desktop .design-workflows-2 { grid-column: 3; grid-row: 9; font-size: 13px !important; }
+
+  /* Address & New Projects */
+  .heron-AI-desktop .text-wrapper-27 { grid-column: 1; grid-row: 10; padding-top: 20px; border-top: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .element-martin-pl-sydney { grid-column: 1; grid-row: 11; font-size: 13px !important; line-height: 1.4 !important; }
+
+  .heron-AI-desktop .NEW-BUSINESS { grid-column: 2 / 4; grid-row: 10; padding-top: 20px; border-top: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .business-bear-plus { grid-column: 2 / 4; grid-row: 11; font-size: 13px !important; line-height: 1.4 !important; }
+  .heron-AI-desktop .GENERAL-INQUIRIES { grid-column: 2 / 4; grid-row: 12; font-size: 13px !important; color: #044b37 !important; }
+
+  /* Social */
+  .heron-AI-desktop .text-wrapper-28 { grid-column: 1 / -1; grid-row: 13; padding-top: 20px; border-top: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .website { grid-column: 1; grid-row: 14; font-size: 13px !important; }
+  .heron-AI-desktop .FWA { grid-column: 2; grid-row: 14; font-size: 13px !important; }
+  .heron-AI-desktop .instagram { grid-column: 3; grid-row: 14; font-size: 13px !important; }
+
+  /* Legal */
+  .heron-AI-desktop .element-HERON-AI-all { grid-column: 1 / -1; grid-row: 15; padding-top: 20px; border-top: 1px solid #b2b2ad; font-size: 11px !important; }
+  .heron-AI-desktop .text-wrapper-29 { grid-column: 1; grid-row: 16; font-size: 12px !important; }
+  .heron-AI-desktop .terms-conditions { grid-column: 2; grid-row: 16; font-size: 12px !important; }
+  .heron-AI-desktop .text-wrapper-30 { grid-column: 3; grid-row: 16; font-size: 12px !important; }
+}
+
+@media (max-width: 640px) {
+  .heron-AI-desktop .introduction-and {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .heron-AI-desktop .material-honesty,
+  .heron-AI-desktop .PURPOSEFUL-SPACES,
+  .heron-AI-desktop .timeless-aesthetics,
+  .heron-AI-desktop .thoughtful-details,
+  .heron-AI-desktop .lasting,
+  .heron-AI-desktop .image-6,
+  .heron-AI-desktop .image-7,
+  .heron-AI-desktop .image-8,
+  .heron-AI-desktop .image-9,
+  .heron-AI-desktop .image-10 {
+    grid-row: auto !important;
+    border-right: none;
+  }
+
+  .heron-AI-desktop .material-honesty { grid-column: 1; grid-row: 4 !important; }
+  .heron-AI-desktop .image-6 { grid-column: 1; grid-row: 5 !important; }
+  .heron-AI-desktop .PURPOSEFUL-SPACES { grid-column: 2; grid-row: 4 !important; }
+  .heron-AI-desktop .image-7 { grid-column: 2; grid-row: 5 !important; }
+  .heron-AI-desktop .timeless-aesthetics { grid-column: 1; grid-row: 6 !important; }
+  .heron-AI-desktop .image-8 { grid-column: 1; grid-row: 7 !important; }
+  .heron-AI-desktop .thoughtful-details { grid-column: 2; grid-row: 6 !important; }
+  .heron-AI-desktop .image-9 { grid-column: 2; grid-row: 7 !important; }
+  .heron-AI-desktop .lasting { grid-column: 1 / -1; grid-row: 8 !important; }
+  .heron-AI-desktop .image-10 { grid-column: 1 / -1; grid-row: 9 !important; }
+
+  .projects-filter-pill {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================================
+   CONSULTATION MODAL — Mitti Oak
+   ========================================================= */
+
+[data-open-consultation] {
+  cursor: pointer;
+}
+
+.consultation-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background-color: rgba(24, 24, 22, 0.72);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.consultation-modal[hidden] {
+  display: none;
+}
+
+.consultation-dialog {
+  width: 100%;
+  max-width: 640px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  background-color: #f9f9f6;
+  border: 1px solid #b2b2ad;
+  padding: 32px;
+  box-sizing: border-box;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
+  animation: projectsFadeIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.consultation-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #b2b2ad;
+}
+
+.consultation-eyebrow {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  letter-spacing: -0.25px;
+  color: #044b37;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.consultation-title {
+  font-family: "Inter-Medium", "Inter", Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: clamp(22px, 2.5vw, 28px);
+  letter-spacing: -0.6px;
+  line-height: 1.15;
+  color: #282828;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.consultation-close {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: 1px solid #b2b2ad;
+  background-color: #ffffff;
+  color: #282828;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.consultation-close:hover {
+  background-color: #044b37;
+  border-color: #044b37;
+  color: #ffffff;
+}
+
+.consultation-subtitle {
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #5c5c56;
+  margin: 16px 0 22px;
+}
+
+.consultation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.consultation-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.consultation-field-full {
+  grid-column: 1 / -1;
+}
+
+.consultation-field label {
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: -0.2px;
+  color: #282828;
+  text-transform: uppercase;
+}
+
+.consultation-optional {
+  color: #777770;
+}
+
+.consultation-field input[type="text"],
+.consultation-field input[type="email"],
+.consultation-field input[type="tel"],
+.consultation-field select,
+.consultation-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border: 1px solid #b2b2ad;
+  padding: 11px 12px;
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-size: 13.5px;
+  color: #282828;
+  border-radius: 0;
+  transition: border-color 0.2s ease;
+}
+
+.consultation-field input:focus,
+.consultation-field select:focus,
+.consultation-field textarea:focus {
+  outline: none;
+  border-color: #044b37;
+}
+
+.consultation-field input.is-invalid,
+.consultation-field select.is-invalid,
+.consultation-field textarea.is-invalid {
+  border-color: #b42318;
+}
+
+.consultation-checkbox-label {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start;
+  gap: 10px;
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif !important;
+  font-size: 12.5px !important;
+  line-height: 1.45;
+  text-transform: none !important;
+  color: #282828;
+  cursor: pointer;
+  padding-top: 4px;
+}
+
+.consultation-checkbox-label input[type="checkbox"] {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+  accent-color: #044b37;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.consultation-error {
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-size: 12px;
+  color: #b42318;
+  min-height: 0;
+}
+
+.consultation-error:empty {
+  display: none;
+}
+
+.consultation-status {
+  margin-top: 16px;
+  padding: 12px 14px;
+  font-family: "Inter-Regular", "Inter", Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  border: 1px solid #b2b2ad;
+}
+
+.consultation-status.is-error {
+  background-color: #fef3f2;
+  border-color: #f04438;
+  color: #912018;
+}
+
+.consultation-status.is-success {
+  background-color: #ecfdf3;
+  border-color: #044b37;
+  color: #044b37;
+}
+
+.consultation-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.consultation-submit {
+  background-color: #044b37;
+  color: #ffffff;
+  border: 1px solid #044b37;
+  padding: 13px 24px;
+  font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: -0.2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.consultation-submit:hover:not(:disabled) {
+  background-color: #033a2b;
+}
+
+.consultation-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .consultation-modal {
+    padding: 12px;
+    align-items: flex-start;
+  }
+
+  .consultation-dialog {
+    padding: 20px 16px;
+    max-height: calc(100vh - 24px);
+    margin: auto 0;
+  }
+
+  .consultation-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .consultation-submit {
+    width: 100%;
+  }
+}
