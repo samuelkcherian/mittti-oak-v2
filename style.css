@@ -4277,7 +4277,7 @@ body #top.heron-AI-desktop img.image-5 {
 /* Fit 1440px desktop layout edge-to-edge on all desktop/laptop viewports */
 @media (min-width: 901px) {
   body {
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   .heron-AI-desktop {
@@ -5080,4 +5080,322 @@ body #top.heron-AI-desktop img.image-5 {
 .heron-AI-desktop .problems[data-hover-col="3"] .issues-sit-quietly,
 .heron-AI-desktop .problems[data-hover-col="4"] .the-fiddly-work-that {
   transform: translateY(-3px);
+}
+
+/* ==========================================================================
+   OUR PHILOSOPHY — 4-STAGE SMOOTH ACCORDION
+   ========================================================================== */
+.philosophy-accordion-section {
+  width: 100%;
+  background-color: #F8F7F4;
+  color: #1C1C1C;
+  padding: 88px 56px 48px;
+  box-sizing: border-box;
+  font-family: 'Manrope', 'Inter', sans-serif;
+}
+
+.pa-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.pa-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin: 0 0 36px;
+  text-align: left;
+}
+
+.pa-header-left {
+  min-width: 0;
+}
+
+.pa-process-label {
+  flex: 0 0 auto;
+  margin: 0 0 4px 24px;
+  color: #77746C;
+  font-family: 'Geist Mono', 'Roboto Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.pa-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #5A5A56;
+  margin-bottom: 8px;
+}
+
+.pa-heading-mask {
+  overflow: hidden;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+.pa-heading {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: #1f1d18;
+  will-change: transform, opacity;
+}
+
+.pa-accordion {
+  border-top: 1px solid #D8D6CE;
+}
+
+.pa-item {
+  border-bottom: 1px solid #D8D6CE;
+}
+
+.pa-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+}
+
+.pa-stage-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #1C1C1C;
+  transition: color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pa-stage-index {
+  font-family: 'Geist Mono', monospace, sans-serif;
+  font-size: 12px;
+  color: #5A5A56;
+  transition: color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pa-item.is-open .pa-stage-title,
+.pa-item.is-open .pa-stage-index {
+  color: #064E3B;
+}
+
+.pa-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pa-item.is-open .pa-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.pa-panel-inner {
+  overflow: hidden;
+}
+
+.pa-panel-content {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 36px;
+  align-items: center;
+  padding: 4px 0 32px;
+}
+
+.pa-panel-headline {
+  margin: 0 0 12px;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: #1C1C1C;
+}
+
+.pa-panel-desc {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #5A5A56;
+  max-width: 560px;
+}
+
+.pa-icon-tile {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  background-color: rgba(28, 25, 20, 0.04);
+  border: 1px solid rgba(28, 25, 20, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.pa-icon-label {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  z-index: 1;
+  color: #77746C;
+  font-family: 'Geist Mono', 'Roboto Mono', monospace;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+#philosophyStack .pa-icon-tile img {
+  width: auto;
+  height: 150%;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  filter: contrast(1.22) brightness(1.02);
+  will-change: transform, opacity;
+}
+
+@media (max-width: 900px) {
+  .philosophy-accordion-section {
+    padding: 56px 24px 32px;
+  }
+
+  .pa-header {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 36px;
+  }
+
+  .pa-process-label {
+    align-self: flex-end;
+    margin: 12px 0 0;
+  }
+
+  .pa-heading {
+    font-size: clamp(34px, 8vw, 42px);
+  }
+
+  .pa-panel-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+}
+
+/* ==========================================================================
+   OUR PHILOSOPHY — STICKY STACKING CARDS
+   ========================================================================== */
+.pa-stack {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-bottom: 300px;
+}
+
+.pa-stack-card {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: #F7F5F0;
+  opacity: 1;
+  border: 0;
+  border-top: 1px solid #D8D6CE;
+  height: 440px;
+  padding: 0 24px 24px;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: 48px minmax(0, 1fr);
+  gap: 0;
+  box-shadow: 0 -10px 30px rgba(28, 25, 20, 0.05);
+  transform-origin: center top;
+}
+
+#philosophyStack .pa-stack-card:nth-child(2) {
+  background-color: #F2EDE2;
+  top: 48px;
+  z-index: 2;
+}
+
+#philosophyStack .pa-stack-card:nth-child(3) {
+  background-color: #ECE5D6;
+  top: 96px;
+  z-index: 3;
+}
+
+#philosophyStack .pa-stack-card:nth-child(4) {
+  background-color: #E6DEC9;
+  top: 144px;
+  z-index: 4;
+}
+
+.pa-card-top {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+}
+
+.pa-card-body {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 36px;
+  align-items: stretch;
+  min-height: 0;
+  transform-origin: center top;
+  will-change: transform, opacity;
+}
+
+.pa-card-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 0;
+  padding-top: 8px;
+}
+
+.pa-card-text .pa-panel-headline {
+  font-weight: 600;
+}
+
+.pa-card-deliverables {
+  margin: 0;
+  color: #77746C;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .pa-stack-card {
+    height: auto;
+    min-height: 500px;
+    padding: 0 16px 16px;
+  }
+
+  .pa-card-body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 220px;
+    gap: 18px;
+  }
+
+  .pa-icon-tile {
+    padding: 16px;
+  }
 }
