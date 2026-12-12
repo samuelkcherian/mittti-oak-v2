@@ -4,6 +4,9 @@
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="globals.css">
 <link rel="stylesheet" href="styleguide.css">
 <link rel="stylesheet" href="style.css">
@@ -15,6 +18,7 @@
 <div class="bottom-border" ></div>
 <div class="left-border" ></div>
 <div class="right-border" ></div>
+<img class="image" src="img/image-15-2.png" alt="Mittti Oak logo" />
 <div class="HERON-AI" data-scroll-target="top" role="button" tabindex="0">MITTTI OAK</div>
 <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
   <span></span>
@@ -30,23 +34,57 @@
 <div class="navigation-divider-3" ></div>
 <div class="ABOUT" data-scroll-target="studio" role="button" tabindex="0">OUR STUDIO</div>
 <div class="navigation-divider-4" ></div>
-<div class="CONTACT-US" data-scroll-target="contact" role="button" tabindex="0">LET&#39;S TALK ↗</div>
-<div class="AN-AI-AGENT-THAT" >Beyond interiors. Into living.</div>
-<p class="heron-reviews-your" >At Mittti Oak, we bring together thoughtful design, refined materials and meticulous craftsmanship to create homes that feel personal, functional and timeless. From the first idea to the final detail, every space is designed around the way you live.</p>
-<div class="DISCOVER-MORE" data-scroll-target="services" role="button" tabindex="0">EXPLORE OUR APPROACH ↗</div>
-<div class="description-divider" ></div>
-<div class="action-divider" ></div>
-<div class="marquee-rule" ></div>
-<p class="FASTER-ITERATIONS" ><span class="text-wrapper" >◇</span>
-<span class="span" > THOUGHTFUL DESIGN&nbsp;&nbsp; </span>
-<span class="text-wrapper" >◇</span>
-<span class="span" > PERSONAL SPACES&nbsp;&nbsp;</span>
-<span class="text-wrapper" > ◇</span>
-<span class="span" > TIMELESS&nbsp;LIVING</span></p>
-<img class="image" src="img/image-15-2.png" />
-<img class="img" src="img/image-25.png" />
-<div class="grid-rule" ></div>
-<div class="CONTACT-US-2" data-open-consultation role="button" tabindex="0">Book a consultation</div></div>
+<div class="CONTACT-US" data-scroll-target="contact" role="button" tabindex="0">LET&#39;S TALK <span class="nav-arrow" aria-hidden="true">↗</span></div>
+
+<div class="hero-immersive-wrap">
+  <div class="hero-left">
+    <div class="hero-kicker">MITTTI OAK &middot; ARCHITECTURE &amp; INTERIORS</div>
+    <h1 class="hero-editorial-title" id="heroEditorialTitle">
+      <span class="hero-line hero-line--roman">Spaces that</span><br />
+      <span class="hero-line hero-line--italic"><em>tell stories.</em></span>
+    </h1>
+    <p class="hero-editorial-subtitle">
+      <span class="hero-kinetic-word hero-kinetic-word--1">Thoughtfully</span> designed to <strong class="hero-kinetic-word hero-kinetic-word--2">inspire living.</strong>
+    </p>
+    <div class="hero-cta-row">
+      <button type="button" class="hero-btn-primary" data-open-consultation>Book a consultation</button>
+      <button type="button" class="hero-btn-secondary" data-scroll-target="services">EXPLORE OUR APPROACH <span class="hero-btn-arrow" aria-hidden="true">↗</span></button>
+    </div>
+    <div class="hero-scroll-cue">
+      <span class="hero-scroll-dot"></span>
+      <span class="hero-phase-note" id="heroPhaseNote">01 — Line &amp; proportion take shape.</span>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-transform-stage" id="heroTransformStage">
+      <canvas id="heroWebglCanvas" aria-label="Architectural sketch-to-photorealistic TV hall transformation"></canvas>
+      <img class="hero-layer-sketch" src="img/image-25.png" alt="Architectural pencil sketch of TV hall" />
+      <img class="hero-layer-real" src="img/tv-hall-realistic.jpg" alt="Photorealistic warmly lit TV hall" />
+    </div>
+  </div>
+</div>
+</div>
+
+<section class="editorial-strip" aria-label="Architectural Introduction">
+  <div class="editorial-strip-inner">
+    <div class="editorial-panel editorial-panel--left" data-tilt-panel>
+      <h2 class="editorial-panel-heading">Beyond interiors. Into living.</h2>
+    </div>
+    <div class="editorial-panel editorial-panel--right" data-tilt-panel>
+      <div class="editorial-panel-body">
+        <p class="editorial-panel-copy">At Mittti Oak, we bring together thoughtful design, refined materials and meticulous craftsmanship to create homes that feel personal, functional and timeless. From the first idea to the final detail, every space is designed around the way you live.</p>
+        <button type="button" class="editorial-panel-link" data-scroll-target="services">EXPLORE OUR APPROACH <span class="editorial-link-arrow" aria-hidden="true">↗</span></button>
+      </div>
+      <div class="editorial-panel-tags">
+        <span class="editorial-tag"><span class="editorial-tag-diamond">◇</span> THOUGHTFUL DESIGN</span>
+        <span class="editorial-tag"><span class="editorial-tag-diamond">◇</span> PERSONAL SPACES</span>
+        <span class="editorial-tag"><span class="editorial-tag-diamond">◇</span> TIMELESS LIVING</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <div class="group" id="services"><div class="problems" ><div class="text-wrapper-2" >OUR PHILOSOPHY</div>
 <p class="YOUR-DESIGN-TOOLS-DO" >SPACES THAT TELL YOUR STORY, DESIGNED AROUND YOUR LIFE.</p>
 <p class="design-software-is" >Every space has a story, and every client has a unique way of living. At Mittti Oak, we bring these together through thoughtful design, carefully selected materials and a deep understanding of your vision.<br /><br />From the first conversation to the final finishing touch, we create spaces that feel personal, timeless and truly yours.</p>
@@ -97,34 +135,86 @@
 <img class="image-11" src="img/image-2.jpg" />
 <div class="rectangle" ></div>
 <p class="THE-REPETITIVE-PARTS" >A HOME SHOULD BE MORE THAN BEAUTIFUL. IT SHOULD FEEL RIGHT.<br/><br/>At Mittti Oak, we believe great design begins with understanding people. The way they live, the spaces they need, the details they appreciate and the moments they create.<br/><br/>We bring together thoughtful planning, considered materials and refined craftsmanship to create spaces that feel effortless, personal and timeless.</p></div>
-<div class="observe-advise-act" id="studio"><div class="rectangle-2" ></div>
-<div class="rectangle-3" ></div>
-<div class="text-wrapper-7" >WHY US</div>
-<p class="BUILT-TO-WORK-THE" >BUILT AROUND THE WAY YOU LIVE.</p>
-<p class="heron-fits-into-your" >Every home is different, and so is the way we approach it. Our design process brings together thoughtful consultation, creative design and seamless execution to create spaces that are uniquely yours.</p>
-<div class="text-wrapper-8" >[SCROLL TO CONTINUE]</div>
-<div class="workflow-rule" ></div>
-<div class="text-wrapper-9" >[01]</div>
-<div class="OBSERVE" >CONSULTATION</div>
-<p class="heron-watches-your" >We begin by understanding your lifestyle, preferences, requirements and aspirations.</p>
-<div class="workflow-rule-2" ></div>
-<div class="text-wrapper-10" >[02]</div>
-<div class="ADVISE" >DESIGN</div>
-<p class="it-flags-issues-and" >We translate your vision into thoughtful layouts, concepts, materials and 3D visualisations.</p>
-<div class="workflow-rule-3" ></div>
-<div class="text-wrapper-11" >[03]</div>
-<div class="ACT" >EXECUTION</div>
-<p class="with-your-approval" >We bring every detail together through technical drawings, material selections and coordinated execution.</p>
-<div class="workflow-rule-4" ></div>
-<div class="text-wrapper-12" >[04]</div>
-<div class="LEARN" >READY TO MOVE</div>
-<p class="it-picks-up-your" >Your vision becomes reality. A thoughtfully completed home, ready for you to experience and enjoy.</p>
-<div class="workflow-rule-5" ></div>
-<div class="workflow-rule-6" ></div>
-<div class="frame" ><img class="image-12" src="img/image-18.png" />
-<img class="image-13" src="img/image-19.png" /></div>
-<div class="frame-2" ><img class="act-illustration-5" src="img/act-illustration-4.png" />
-<img class="image-14" src="img/image-21.png" /></div></div>
+<section class="approach-section" id="studio" aria-label="Our Approach">
+  <div class="approach-inner">
+    <div class="approach-header">
+      <div class="approach-header-left">
+        <div class="approach-eyebrow">
+          <span>OUR APPROACH</span>
+          <span class="approach-eyebrow-line" aria-hidden="true"></span>
+        </div>
+        <h2 class="approach-heading">Designed Around<br />The Way You Live</h2>
+      </div>
+      <div class="approach-header-right">
+        <p class="approach-intro">A collaborative, transparent and detail-driven process that takes your space from idea to a thoughtfully designed home.</p>
+        <a href="#approach-steps" class="approach-cta">
+          <span>EXPLORE OUR PROCESS</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="approach-timeline" id="approach-steps">
+      <div class="approach-timeline-line" aria-hidden="true"></div>
+
+      <!-- Step 01: Image Left, Text Right -->
+      <div class="approach-row">
+        <div class="approach-col approach-media">
+          <img src="img/image-18.png" alt="Architectural elevation sketch for consultation" loading="lazy" />
+        </div>
+        <div class="approach-dot" aria-hidden="true"></div>
+        <div class="approach-col approach-content">
+          <div class="approach-step-num">01</div>
+          <h3 class="approach-step-title">Consultation</h3>
+          <p class="approach-step-desc">We understand your lifestyle, space, aspirations and requirements.</p>
+          <div class="approach-step-rule" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Step 02: Text Left, Image Right -->
+      <div class="approach-row approach-row--reverse">
+        <div class="approach-col approach-content">
+          <div class="approach-step-num">02</div>
+          <h3 class="approach-step-title">Design</h3>
+          <p class="approach-step-desc">We explore layouts, materials and design possibilities that suit your vision.</p>
+          <div class="approach-step-rule" aria-hidden="true"></div>
+        </div>
+        <div class="approach-dot" aria-hidden="true"></div>
+        <div class="approach-col approach-media">
+          <img src="img/image-19.png" alt="Detailed floor plan layout" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Step 03: Image Left, Text Right -->
+      <div class="approach-row">
+        <div class="approach-col approach-media">
+          <img src="img/act-illustration-4.png" alt="Material palette and finishes selection" loading="lazy" />
+        </div>
+        <div class="approach-dot" aria-hidden="true"></div>
+        <div class="approach-col approach-content">
+          <div class="approach-step-num">03</div>
+          <h3 class="approach-step-title">Execution</h3>
+          <p class="approach-step-desc">We translate the approved design into reality through detailing, coordination and on-site execution.</p>
+          <div class="approach-step-rule" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Step 04: Text Left, Image Right -->
+      <div class="approach-row approach-row--reverse">
+        <div class="approach-col approach-content">
+          <div class="approach-step-num">04</div>
+          <h3 class="approach-step-title">Ready to Move</h3>
+          <p class="approach-step-desc">The final details come together to create a home that&#39;s ready for you to live, enjoy and make your own.</p>
+          <div class="approach-step-rule" aria-hidden="true"></div>
+        </div>
+        <div class="approach-dot" aria-hidden="true"></div>
+        <div class="approach-col approach-media">
+          <img src="img/image-21.png" alt="Completed interior craftsmanship detail" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="projects" class="projects-section" aria-label="Projects Portfolio">
   <div class="projects-inner">
     <div class="projects-header">
@@ -302,6 +392,248 @@
     </form>
   </div>
 </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+  (function () {
+    if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Layered split-depth masked reveal
+    var heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+
+    heroTl.fromTo(
+      '.hero-kicker',
+      { clipPath: 'inset(0 100% 0 0)', opacity: 0 },
+      { clipPath: 'inset(0 0% 0 0)', opacity: 1, duration: 0.7 }
+    ).fromTo(
+      '.hero-line--roman',
+      { clipPath: 'inset(100% 0 0 0)', scale: 1.04, opacity: 0 },
+      { clipPath: 'inset(0% 0 0 0)', scale: 1, opacity: 1, duration: 0.9 },
+      '-=0.45'
+    ).fromTo(
+      '.hero-line--italic',
+      { clipPath: 'inset(0 100% 0 0)', x: -14, opacity: 0 },
+      { clipPath: 'inset(0 0% 0 0)', x: 0, opacity: 1, duration: 0.95 },
+      '-=0.55'
+    ).fromTo(
+      '.hero-editorial-subtitle',
+      { clipPath: 'inset(0 100% 0 0)', opacity: 0 },
+      { clipPath: 'inset(0 0% 0 0)', opacity: 1, duration: 0.75 },
+      '-=0.45'
+    ).fromTo(
+      '.hero-cta-row, .hero-scroll-cue',
+      { opacity: 0, y: 10 },
+      { opacity: 1, y: 0, duration: 0.6, stagger: 0.1 },
+      '-=0.4'
+    );
+
+    // Subtle 3D tilt, magnetic lift & multi-depth parallax for editorial presentation panels
+    var tiltPanels = document.querySelectorAll('[data-tilt-panel]');
+    tiltPanels.forEach(function (panel) {
+      var primaryInner = panel.querySelector('.editorial-panel-heading, .editorial-panel-body');
+      var secondaryInner = panel.querySelector('.editorial-panel-tags');
+
+      panel.addEventListener('mousemove', function (e) {
+        var r = panel.getBoundingClientRect();
+        var px = e.clientX - r.left;
+        var py = e.clientY - r.top;
+        panel.style.setProperty('--mx', px + 'px');
+        panel.style.setProperty('--my', py + 'px');
+        var nx = px / r.width - 0.5;
+        var ny = py / r.height - 0.5;
+        var sx = (-nx * 14).toFixed(1);
+        var sy = (10 - ny * 10).toFixed(1);
+        gsap.to(panel, {
+          x: Math.round(nx * 4),
+          y: Math.round(ny * 4) - 2,
+          boxShadow: sx + 'px ' + sy + 'px 16px rgba(31, 29, 24, 0.08)',
+          force3D: false,
+          duration: 0.35,
+          ease: 'power2.out'
+        });
+        if (primaryInner) {
+          gsap.to(primaryInner, {
+            x: Math.round(nx * 6),
+            y: Math.round(ny * 6),
+            force3D: false,
+            duration: 0.35,
+            ease: 'power2.out'
+          });
+        }
+        if (secondaryInner) {
+          gsap.to(secondaryInner, {
+            x: Math.round(nx * 3),
+            y: Math.round(ny * 3),
+            force3D: false,
+            duration: 0.35,
+            ease: 'power2.out'
+          });
+        }
+      });
+      panel.addEventListener('mouseleave', function () {
+        gsap.to(panel, {
+          x: 0,
+          y: 0,
+          boxShadow: 'none',
+          force3D: false,
+          duration: 0.55,
+          ease: 'power3.out',
+          clearProps: 'transform'
+        });
+        if (primaryInner) {
+          gsap.to(primaryInner, { x: 0, y: 0, duration: 0.55, ease: 'power3.out', clearProps: 'transform' });
+        }
+        if (secondaryInner) {
+          gsap.to(secondaryInner, { x: 0, y: 0, duration: 0.55, ease: 'power3.out', clearProps: 'transform' });
+        }
+      });
+    });
+
+    // OUR PHILOSOPHY: 1. Header entrance, 2. 4-column grid stagger, 3. Interactive hover states
+    var problemsSection = document.querySelector('.heron-AI-desktop .problems');
+    var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (problemsSection) {
+      var colGroups = [
+        { els: ['.MANUAL', '.text-wrapper-3', '.EVERY-CHANGE-IS-ON', '.you-make-each-edit', '.image-2'], img: '.image-2' },
+        { els: ['.DISJOINTED', '.text-wrapper-4', '.AI-HELP-SITS-OUTSIDE', '.generic-AI-tools-can', '.image-3'], img: '.image-3' },
+        { els: ['.BLIND', '.text-wrapper-5', '.NOTHING-WATCHES-FOR', '.issues-sit-quietly', '.image-4'], img: '.image-4' },
+        { els: ['.SLOW', '.text-wrapper-6', '.SMALL-TASKS-PILE-UP', '.the-fiddly-work-that', '.image-5'], img: '.image-5' }
+      ];
+
+      colGroups.forEach(function (col, idx) {
+        var colNum = String(idx + 1);
+        col.els.forEach(function (sel) {
+          var el = problemsSection.querySelector(sel);
+          if (!el) return;
+          el.addEventListener('mouseenter', function () {
+            problemsSection.setAttribute('data-hover-col', colNum);
+          });
+          el.addEventListener('mouseleave', function () {
+            problemsSection.removeAttribute('data-hover-col');
+          });
+        });
+      });
+
+      if (!prefersReduced && typeof ScrollTrigger !== 'undefined') {
+        var phTl = gsap.timeline({
+          scrollTrigger: {
+            trigger: problemsSection,
+            start: 'top 78%',
+            once: true
+          }
+        });
+
+        // 1. Header entrance (masked label + word-by-word headline + 0.15s staggered right description)
+        var phHeadline = problemsSection.querySelector('.YOUR-DESIGN-TOOLS-DO');
+        if (phHeadline) {
+          var phWords = phHeadline.textContent.trim().split(/\s+/);
+          phHeadline.innerHTML = phWords.map(function (w) {
+            return '<span style="display:inline-block;overflow:hidden;vertical-align:bottom;margin-right:0.26em;"><span class="ph-word" style="display:inline-block;">' + w + '</span></span>';
+          }).join('');
+        }
+
+        phTl.fromTo(
+          '.problems .text-wrapper-2',
+          { clipPath: 'inset(0 0 100% 0)', y: 14, opacity: 0 },
+          { clipPath: 'inset(0 0 0% 0)', y: 0, opacity: 1, duration: 0.6, ease: 'power3.out', force3D: false, clearProps: 'transform,clipPath' }
+        ).fromTo(
+          '.problems .ph-word',
+          { yPercent: 110, opacity: 0 },
+          { yPercent: 0, opacity: 1, duration: 0.65, stagger: 0.035, ease: 'power3.out', force3D: false, clearProps: 'transform' },
+          '-=0.4'
+        ).fromTo(
+          '.problems .design-software-is',
+          { opacity: 0, y: 12 },
+          { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out', force3D: false, clearProps: 'transform' },
+          '-=0.45'
+        );
+
+        // 2. Grid divider lines drawing outward
+        phTl.fromTo(
+          ['.problems .grid-rule-2', '.problems .grid-rule-3', '.problems .grid-rule-4', '.problems .grid-rule-5', '.problems .grid-rule-6'],
+          { scaleX: 0, transformOrigin: 'left center' },
+          { scaleX: 1, duration: 0.65, stagger: 0.06, ease: 'power2.out', clearProps: 'transform' },
+          '-=0.4'
+        );
+
+        // 3. 4-column sequential stagger (0.12s delay between each card)
+        colGroups.forEach(function (col, idx) {
+          var textEls = col.els.filter(function (s) { return s !== col.img; })
+            .map(function (s) { return problemsSection.querySelector(s); }).filter(Boolean);
+          var imgEl = problemsSection.querySelector(col.img);
+
+          if (textEls.length) {
+            phTl.fromTo(
+              textEls,
+              { opacity: 0, y: 12 },
+              { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out', force3D: false, clearProps: 'transform' },
+              0.35 + idx * 0.12
+            );
+          }
+          if (imgEl) {
+            phTl.fromTo(
+              imgEl,
+              { opacity: 0, scale: 0.95 },
+              { opacity: 1, scale: 1, duration: 0.6, ease: 'power3.out', force3D: false, clearProps: 'transform' },
+              0.35 + idx * 0.12
+            );
+          }
+        });
+      }
+    }
+
+    var lastPhase = -1;
+    var phases = [
+      '01 — Line & proportion take shape.',
+      '02 — Oak, plaster & natural sunlight.',
+      '03 — The exact space, brought to life.'
+    ];
+
+    // Continuous, organic sketch-to-realistic loop with subtle depth
+    gsap.fromTo(
+      realLayer,
+      { opacity: 0, scale: 1.018, filter: 'blur(4px) saturate(0.45) contrast(1.05)' },
+      {
+        opacity: 1,
+        scale: 1,
+        filter: 'blur(0px) saturate(1) contrast(1)',
+        duration: 4.2,
+        delay: 0.5,
+        ease: 'sine.inOut',
+        repeat: -1,
+        yoyo: true,
+        repeatDelay: 1.4,
+        onUpdate: function () {
+          if (!phaseNote) return;
+          var p = this.progress();
+          var idx = p < 0.34 ? 0 : p < 0.72 ? 1 : 2;
+          if (idx !== lastPhase) {
+            lastPhase = idx;
+            phaseNote.textContent = phases[idx];
+          }
+        }
+      }
+    );
+  })();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="hero-webgl.js"></script>
 <script src="consultation.js"></script>
+<script>
+  (function () {
+    function fitDesktop() {
+      var el = document.querySelector('.heron-AI-desktop');
+      if (!el) return;
+      if (window.innerWidth > 900) {
+        el.style.zoom = (document.documentElement.clientWidth / 1440).toString();
+      } else {
+        el.style.zoom = '';
+      }
+    }
+    fitDesktop();
+    window.addEventListener('resize', fitDesktop);
+  })();
+</script>
 </body>
 </html>

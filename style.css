@@ -305,6 +305,38 @@
   height: 787px;
   aspect-ratio: 1.52;
   object-fit: cover;
+  filter: grayscale(100%) contrast(1.22) brightness(0.97);
+}
+
+.heron-AI-desktop .hero-tagline {
+  position: absolute;
+  top: 235px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 460px;
+  text-align: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.heron-AI-desktop .hero-tagline-title {
+  margin: 0 0 10px;
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-size: 38px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: #26241f;
+}
+
+.heron-AI-desktop .hero-tagline-subtitle {
+  margin: 0;
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #4a473f;
 }
 
 .heron-AI-desktop .grid-rule {
@@ -4019,4 +4051,1033 @@ body #top.heron-AI-desktop img.image-5 {
     height: 210px !important;
     max-height: 210px !important;
   }
+}
+
+
+/* ==========================================================================
+   OUR APPROACH SECTION
+   ========================================================================== */
+.approach-section {
+  width: 100%;
+  background-color: #fcfbf9;
+  color: #2c2a25;
+  padding: 96px 48px 112px;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.approach-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* Header */
+.approach-header {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 72px;
+}
+
+.approach-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #4f4b42;
+  margin-bottom: 18px;
+}
+
+.approach-eyebrow-line {
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  background-color: #b89552;
+}
+
+.approach-heading {
+  margin: 0;
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-size: clamp(38px, 4.2vw, 54px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: #26241f;
+}
+
+.approach-header-right {
+  padding-top: 18px;
+  max-width: 440px;
+}
+
+.approach-intro {
+  margin: 0 0 24px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #4a473f;
+}
+
+.approach-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 22px;
+  background-color: #f3ece0;
+  border: 1px solid #8f8474;
+  color: #26241f;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.approach-cta:hover {
+  background-color: #eadfce;
+  border-color: #26241f;
+  transform: translateY(-1px);
+}
+
+/* Timeline Grid */
+.approach-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.approach-timeline-line {
+  position: absolute;
+  top: 28px;
+  bottom: 28px;
+  left: 50%;
+  width: 1px;
+  background-color: #cbbba0;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.approach-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 48px 1fr;
+  align-items: center;
+  gap: 0;
+}
+
+.approach-col {
+  min-width: 0;
+}
+
+.approach-media {
+  padding: 0 28px;
+}
+
+.approach-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.approach-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #9b7225;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 0 0 5px #fcfbf9;
+}
+
+.approach-content {
+  padding: 0 28px;
+}
+
+.approach-step-num {
+  font-size: 17px;
+  font-weight: 700;
+  color: #9b7225;
+  margin-bottom: 10px;
+  letter-spacing: 0.04em;
+}
+
+.approach-step-title {
+  margin: 0 0 14px;
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #26241f;
+}
+
+.approach-step-desc {
+  margin: 0 0 24px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4a473f;
+  max-width: 420px;
+}
+
+.approach-step-rule {
+  width: 100%;
+  max-width: 420px;
+  height: 1px;
+  background-color: #cbbba0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .approach-section {
+    padding: 64px 24px 72px;
+  }
+
+  .approach-header {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 48px;
+  }
+
+  .approach-header-right {
+    padding-top: 0;
+  }
+
+  .approach-timeline {
+    gap: 48px;
+  }
+
+  .approach-timeline-line,
+  .approach-dot {
+    display: none;
+  }
+
+  .approach-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .approach-row--reverse .approach-media {
+    order: -1;
+  }
+
+  .approach-media,
+  .approach-content {
+    padding: 0;
+  }
+}
+
+/* Fit 1440px desktop layout edge-to-edge on all desktop/laptop viewports */
+@media (min-width: 901px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .heron-AI-desktop {
+    width: 1440px;
+    max-width: none;
+    zoom: calc(100vw / 1440);
+  }
+}
+
+
+/* ==========================================================================
+   IMMERSIVE ARCHITECTURAL HERO (SKETCH-TO-REALISTIC SCROLLTRANSFORM)
+   ========================================================================== */
+.heron-AI-desktop .hero-and-navigation {
+  height: auto !important;
+  min-height: 0;
+  background-color: #fcfbf9;
+  background-image: none !important;
+  padding-bottom: 16px;
+  overflow: visible;
+  box-sizing: border-box;
+}
+
+.heron-AI-desktop .hero-baseline,
+.heron-AI-desktop .bottom-border {
+  display: none;
+}
+
+.hero-immersive-wrap {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  align-items: center;
+  gap: 44px;
+  margin: 64px auto 0;
+  padding: 32px 56px 36px;
+  max-width: 1440px;
+  box-sizing: border-box;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-right: 12px;
+}
+
+.hero-kicker {
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #7c6844;
+  margin-bottom: 20px;
+}
+
+.hero-editorial-title {
+  margin: 0 0 18px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(56px, 5.8vw, 86px);
+  font-weight: 500;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  color: #1f1d18;
+}
+
+.hero-editorial-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: #5c4b2c;
+}
+
+.hero-line {
+  display: inline-block;
+  will-change: transform, opacity, clip-path;
+}
+
+.hero-line--roman {
+  background: linear-gradient(
+    110deg,
+    #1f1d18 0%,
+    #1f1d18 42%,
+    #8c7243 50%,
+    #1f1d18 58%,
+    #1f1d18 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heroLightSweep 6.5s ease-in-out 1.2s infinite;
+}
+
+.hero-line--italic em {
+  background: linear-gradient(
+    110deg,
+    #5c4b2c 0%,
+    #5c4b2c 42%,
+    #a88a52 50%,
+    #5c4b2c 58%,
+    #5c4b2c 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heroLightSweep 6.5s ease-in-out 1.6s infinite;
+}
+
+@keyframes heroLightSweep {
+  0% { background-position: 120% 0; }
+  50% { background-position: -120% 0; }
+  100% { background-position: -120% 0; }
+}
+
+.hero-editorial-subtitle {
+  margin: 0 0 36px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #4f4a40;
+  min-height: 26px;
+}
+
+.hero-typewriter {
+  color: #1f1d18;
+  font-weight: 500;
+}
+
+.hero-type-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  color: #9b7225;
+  animation: heroCursorBlink 1s step-end infinite;
+}
+
+@keyframes heroCursorBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.hero-editorial-intro {
+  margin: 0 0 36px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.72;
+  color: #4a473f;
+  max-width: 470px;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.hero-btn-primary {
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: #fcfbf9;
+  background-color: #034a36;
+  border: 1px solid #034a36;
+  padding: 15px 28px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.hero-btn-primary:hover {
+  background-color: #023627;
+  transform: translateY(-1px);
+}
+
+.hero-btn-secondary {
+  position: relative;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #26241f;
+  background: transparent;
+  border: 1px solid #b5ab99;
+  padding: 15px 22px;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.hero-btn-secondary::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 1px solid #26241f;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.hero-btn-secondary:hover {
+  background-color: #f3ece0;
+}
+
+.hero-btn-secondary:hover::after {
+  clip-path: inset(0 0% 0 0);
+}
+
+.hero-btn-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-btn-secondary:hover .hero-btn-arrow {
+  transform: translate(3px, -3px);
+}
+
+.hero-scroll-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: #7b7568;
+}
+
+.hero-scroll-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #9b7225;
+  animation: heroPulse 2s infinite ease-in-out;
+}
+
+@keyframes heroPulse {
+  0%, 100% { opacity: 0.4; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.25); }
+}
+
+/* Right Architectural Transformation Stage */
+.hero-right {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-transform-stage {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #f4f1ea;
+  border: 1px solid #d8d0c3;
+  box-shadow: 0 24px 60px rgba(31, 29, 24, 0.08);
+}
+
+#heroWebglCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 3;
+}
+
+.hero-layer-sketch,
+.hero-layer-real {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: opacity, transform, clip-path;
+}
+
+.hero-layer-sketch {
+  z-index: 1;
+  filter: grayscale(100%) contrast(1.22) brightness(0.98);
+}
+
+.hero-layer-real {
+  z-index: 2;
+  opacity: 0;
+}
+
+.hero-divider-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0%;
+  width: 2px;
+  z-index: 3;
+  background: linear-gradient(180deg, rgba(252, 251, 249, 0.4) 0%, #fcfbf9 50%, rgba(252, 251, 249, 0.4) 100%);
+  box-shadow: 0 0 18px rgba(252, 251, 249, 0.85), 0 0 6px rgba(155, 114, 37, 0.45);
+  pointer-events: none;
+}
+
+.hero-stage-badge {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  z-index: 3;
+  background-color: rgba(252, 251, 249, 0.9);
+  backdrop-filter: blur(6px);
+  border: 1px solid #cfc6b6;
+  padding: 7px 14px;
+}
+
+.hero-stage-label {
+  font-family: 'Manrope', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #26241f;
+}
+
+@media (max-width: 900px) {
+  .hero-immersive-wrap {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 92px 24px 36px;
+  }
+
+  .hero-editorial-intro {
+    margin-bottom: 24px;
+  }
+
+  .hero-cta-row {
+    margin-bottom: 20px;
+  }
+}
+
+/* ==========================================================================
+   NAVBAR HOVER INTERACTIONS
+   ========================================================================== */
+.heron-AI-desktop .PRODUCT,
+.heron-AI-desktop .PRICING,
+.heron-AI-desktop .RESOURCES,
+.heron-AI-desktop .ABOUT,
+.heron-AI-desktop .CONTACT-US {
+  width: max-content !important;
+  z-index: 10;
+  cursor: pointer;
+  transition: color 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heron-AI-desktop .PRODUCT::after,
+.heron-AI-desktop .PRICING::after,
+.heron-AI-desktop .RESOURCES::after,
+.heron-AI-desktop .ABOUT::after,
+.heron-AI-desktop .CONTACT-US::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background-color: #064E3B;
+  transform: scaleX(0);
+  transform-origin: center center;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.heron-AI-desktop .PRODUCT:hover,
+.heron-AI-desktop .PRICING:hover,
+.heron-AI-desktop .RESOURCES:hover,
+.heron-AI-desktop .ABOUT:hover,
+.heron-AI-desktop .CONTACT-US:hover {
+  color: #064E3B;
+  transform: translateY(-2px);
+}
+
+.heron-AI-desktop .PRODUCT:hover::after,
+.heron-AI-desktop .PRICING:hover::after,
+.heron-AI-desktop .RESOURCES:hover::after,
+.heron-AI-desktop .ABOUT:hover::after,
+.heron-AI-desktop .CONTACT-US:hover::after {
+  transform: scaleX(1);
+}
+
+.heron-AI-desktop .CONTACT-US .nav-arrow {
+  display: inline-block;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heron-AI-desktop .CONTACT-US:hover .nav-arrow {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   SUPPORTING TEXT FOREST-GREEN LIGHT SWEEP
+   ========================================================================== */
+.hero-editorial-subtitle {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.hero-editorial-subtitle::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 78, 59, 0) 0%,
+    rgba(6, 78, 59, 0.55) 50%,
+    rgba(6, 78, 59, 0) 100%
+  );
+  background-size: 55% 100%;
+  background-repeat: no-repeat;
+  animation: heroForestSweep 5.5s ease-in-out 1.4s infinite;
+  pointer-events: none;
+}
+
+@keyframes heroForestSweep {
+  0% { background-position: -60% 0; }
+  65% { background-position: 160% 0; }
+  100% { background-position: 160% 0; }
+}
+
+.hero-btn-primary {
+  transition: background-color 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-btn-primary:hover {
+  background-color: #064E3B;
+  border-color: #064E3B;
+  box-shadow: 0 0 0 1px rgba(6, 78, 59, 0.28);
+}
+
+/* ==========================================================================
+   ARCHITECTURAL EDITORIAL PANELS (BELOW HERO)
+   ========================================================================== */
+.editorial-strip {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  background-color: #fcfbf9;
+  padding: 20px 56px 52px;
+  box-sizing: border-box;
+}
+
+.editorial-strip-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.editorial-panel {
+  position: relative;
+  overflow: hidden;
+  background-color: #fcfbf9;
+  border: 1px solid #dcd5c7;
+  padding: 36px 40px;
+  box-shadow: none;
+  transition: border-color 0.35s ease;
+}
+
+.editorial-panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(155, 114, 37, 0.42) 0%,
+    rgba(155, 114, 37, 0) 70%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.editorial-panel > * {
+  position: relative;
+  z-index: 3;
+}
+
+.editorial-panel:hover::after {
+  opacity: 1;
+}
+
+.editorial-panel:hover {
+  border-color: #c2b8a5;
+}
+
+.editorial-panel--left {
+  display: flex;
+  align-items: center;
+}
+
+.editorial-panel-heading {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(32px, 3.2vw, 44px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: #1f1d18;
+}
+
+.editorial-panel--right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.editorial-panel-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.editorial-panel-copy {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #4a473f;
+  flex: 1;
+}
+
+.editorial-panel-link {
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px solid #cfc6b6;
+  padding: 12px 16px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #064E3B;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.editorial-panel-link:hover {
+  background-color: #f3ece0;
+  border-color: #064E3B;
+}
+
+.editorial-link-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-panel-link:hover .editorial-link-arrow {
+  transform: translate(3px, -3px);
+}
+
+.editorial-panel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #e6e0d4;
+}
+
+.editorial-tag {
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: #5c574d;
+  transition: color 0.25s ease, transform 0.25s ease;
+  cursor: default;
+}
+
+.editorial-tag:hover {
+  color: #064E3B;
+  transform: translateY(-1px);
+}
+
+.editorial-tag-diamond {
+  color: #9b7225;
+  margin-right: 4px;
+}
+
+@media (max-width: 900px) {
+  .editorial-strip {
+    padding: 32px 24px 40px;
+  }
+
+  .editorial-strip-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .editorial-panel {
+    padding: 28px 24px;
+  }
+
+  .editorial-panel-body {
+    flex-direction: column;
+    gap: 18px;
+  }
+}
+
+/* ==========================================================================
+   SUBTLE KINETIC EMPHASIS ON SUPPORTING TEXT WORDS
+   ========================================================================== */
+.hero-kinetic-word {
+  display: inline-block;
+  animation: heroKineticEmphasis 7s ease-in-out infinite;
+}
+
+.hero-kinetic-word--1 {
+  animation-delay: 1.4s;
+}
+
+.hero-kinetic-word--2 {
+  animation-delay: 4.9s;
+}
+
+@keyframes heroKineticEmphasis {
+  0%, 100% {
+    color: #4f4a40;
+    letter-spacing: 0em;
+  }
+  45%, 55% {
+    color: #064E3B;
+    letter-spacing: 0.022em;
+  }
+}
+
+
+
+/* ==========================================================================
+   OUR PHILOSOPHY — INTERACTIVE COLUMN HOVER STATES
+   ========================================================================== */
+.heron-AI-desktop .problems .image-2,
+.heron-AI-desktop .problems .image-3,
+.heron-AI-desktop .problems .image-4,
+.heron-AI-desktop .problems .image-5,
+.heron-AI-desktop .problems .EVERY-CHANGE-IS-ON,
+.heron-AI-desktop .problems .AI-HELP-SITS-OUTSIDE,
+.heron-AI-desktop .problems .NOTHING-WATCHES-FOR,
+.heron-AI-desktop .problems .SMALL-TASKS-PILE-UP {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heron-AI-desktop .problems .text-wrapper-3,
+.heron-AI-desktop .problems .text-wrapper-4,
+.heron-AI-desktop .problems .text-wrapper-5,
+.heron-AI-desktop .problems .text-wrapper-6 {
+  transition: color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heron-AI-desktop .problems[data-hover-col="1"] .image-2,
+.heron-AI-desktop .problems[data-hover-col="2"] .image-3,
+.heron-AI-desktop .problems[data-hover-col="3"] .image-4,
+.heron-AI-desktop .problems[data-hover-col="4"] .image-5 {
+  transform: scale(1.05);
+}
+
+.heron-AI-desktop .problems[data-hover-col="1"] .EVERY-CHANGE-IS-ON,
+.heron-AI-desktop .problems[data-hover-col="2"] .AI-HELP-SITS-OUTSIDE,
+.heron-AI-desktop .problems[data-hover-col="3"] .NOTHING-WATCHES-FOR,
+.heron-AI-desktop .problems[data-hover-col="4"] .SMALL-TASKS-PILE-UP {
+  transform: translateY(-4px);
+}
+
+.heron-AI-desktop .problems[data-hover-col="1"] .text-wrapper-3,
+.heron-AI-desktop .problems[data-hover-col="2"] .text-wrapper-4,
+.heron-AI-desktop .problems[data-hover-col="3"] .text-wrapper-5,
+.heron-AI-desktop .problems[data-hover-col="4"] .text-wrapper-6 {
+  color: #064E3B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heron-AI-desktop .problems .image-2,
+  .heron-AI-desktop .problems .image-3,
+  .heron-AI-desktop .problems .image-4,
+  .heron-AI-desktop .problems .image-5,
+  .heron-AI-desktop .problems .EVERY-CHANGE-IS-ON,
+  .heron-AI-desktop .problems .AI-HELP-SITS-OUTSIDE,
+  .heron-AI-desktop .problems .NOTHING-WATCHES-FOR,
+  .heron-AI-desktop .problems .SMALL-TASKS-PILE-UP {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* ==========================================================================
+   OUR PHILOSOPHY — INTERACTIVE ARCHITECTURAL BLUEPRINT
+   ========================================================================== */
+.heron-AI-desktop .problems .image-2,
+.heron-AI-desktop .problems .image-3,
+.heron-AI-desktop .problems .image-4,
+.heron-AI-desktop .problems .image-5 {
+  mix-blend-mode: multiply;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              filter 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heron-AI-desktop .problems .MANUAL,
+.heron-AI-desktop .problems .DISJOINTED,
+.heron-AI-desktop .problems .BLIND,
+.heron-AI-desktop .problems .SLOW,
+.heron-AI-desktop .problems .text-wrapper-3,
+.heron-AI-desktop .problems .text-wrapper-4,
+.heron-AI-desktop .problems .text-wrapper-5,
+.heron-AI-desktop .problems .text-wrapper-6,
+.heron-AI-desktop .problems .EVERY-CHANGE-IS-ON,
+.heron-AI-desktop .problems .AI-HELP-SITS-OUTSIDE,
+.heron-AI-desktop .problems .NOTHING-WATCHES-FOR,
+.heron-AI-desktop .problems .SMALL-TASKS-PILE-UP,
+.heron-AI-desktop .problems .you-make-each-edit,
+.heron-AI-desktop .problems .generic-AI-tools-can,
+.heron-AI-desktop .problems .issues-sit-quietly,
+.heron-AI-desktop .problems .the-fiddly-work-that {
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              color 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Spotlight Focus: dim non-hovered columns to 40% opacity */
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="1"]) .MANUAL,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="1"]) .text-wrapper-3,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="1"]) .EVERY-CHANGE-IS-ON,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="1"]) .you-make-each-edit,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="1"]) .image-2,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="2"]) .DISJOINTED,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="2"]) .text-wrapper-4,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="2"]) .AI-HELP-SITS-OUTSIDE,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="2"]) .generic-AI-tools-can,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="2"]) .image-3,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="3"]) .BLIND,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="3"]) .text-wrapper-5,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="3"]) .NOTHING-WATCHES-FOR,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="3"]) .issues-sit-quietly,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="3"]) .image-4,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="4"]) .SLOW,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="4"]) .text-wrapper-6,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="4"]) .SMALL-TASKS-PILE-UP,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="4"]) .the-fiddly-work-that,
+.heron-AI-desktop .problems[data-hover-col]:not([data-hover-col="4"]) .image-5 {
+  opacity: 0.4;
+}
+
+/* Active column: scale 1.08 + gentle levitating float + top accent */
+@keyframes blueprintFloat {
+  0%, 100% { transform: scale(1.08) translateY(-6px); }
+  50% { transform: scale(1.08) translateY(-10px); }
+}
+
+.heron-AI-desktop .problems[data-hover-col="1"] .image-2,
+.heron-AI-desktop .problems[data-hover-col="2"] .image-3,
+.heron-AI-desktop .problems[data-hover-col="3"] .image-4,
+.heron-AI-desktop .problems[data-hover-col="4"] .image-5 {
+  transform: scale(1.08) translateY(-6px);
+  filter: brightness(0.2) contrast(3) drop-shadow(0 12px 18px rgba(31, 29, 24, 0.08));
+  animation: blueprintFloat 3.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.heron-AI-desktop .problems[data-hover-col="1"] .text-wrapper-3,
+.heron-AI-desktop .problems[data-hover-col="2"] .text-wrapper-4,
+.heron-AI-desktop .problems[data-hover-col="3"] .text-wrapper-5,
+.heron-AI-desktop .problems[data-hover-col="4"] .text-wrapper-6 {
+  transform: translateY(-2px);
+}
+
+.heron-AI-desktop .problems[data-hover-col="1"] .grid-rule-3,
+.heron-AI-desktop .problems[data-hover-col="2"] .grid-rule-4,
+.heron-AI-desktop .problems[data-hover-col="3"] .grid-rule-5,
+.heron-AI-desktop .problems[data-hover-col="4"] .grid-rule-6 {
+  background-color: #064E3B;
+}
+
+.heron-AI-desktop .problems[data-hover-col="1"] .you-make-each-edit,
+.heron-AI-desktop .problems[data-hover-col="2"] .generic-AI-tools-can,
+.heron-AI-desktop .problems[data-hover-col="3"] .issues-sit-quietly,
+.heron-AI-desktop .problems[data-hover-col="4"] .the-fiddly-work-that {
+  transform: translateY(-3px);
 }
