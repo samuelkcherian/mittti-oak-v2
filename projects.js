@@ -189,6 +189,41 @@
   let lightboxIndex = 0;
   let lightboxLoadHandler = null;
   let lightboxErrorHandler = null;
+  const touchHoverQuery = window.matchMedia("(hover: none)");
+  const touchCardObserver = "IntersectionObserver" in window
+    ? new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle(
+          "is-touch-active",
+          entry.isIntersecting && entry.intersectionRatio >= 0.05
+        );
+      });
+    }, { threshold: 0.05, rootMargin: "0px 0px -40px 0px" })
+    : null;
+
+  function syncTouchCardObservation() {
+    if (!touchCardObserver) return;
+    document.querySelectorAll(".project-category-card, .project-photo-card").forEach((card) => {
+      if (touchHoverQuery.matches) {
+        touchCardObserver.observe(card);
+      } else {
+        touchCardObserver.unobserve(card);
+        card.classList.remove("is-touch-active");
+      }
+    });
+  }
+
+  function observeTouchCard(card) {
+    if (touchHoverQuery.matches && touchCardObserver) {
+      touchCardObserver.observe(card);
+    }
+  }
+
+  if (touchHoverQuery.addEventListener) {
+    touchHoverQuery.addEventListener("change", syncTouchCardObservation);
+  } else {
+    touchHoverQuery.addListener(syncTouchCardObservation);
+  }
 
   const CURATED_TITLES = {
     "arched-tv-wall-rattan-ceiling-living-room": "The Rattan & Arch Living Pavilion — Residence 04",
@@ -273,6 +308,7 @@
 
       card.addEventListener("click", () => openCategory(cat.id));
       categoryGrid.appendChild(card);
+      observeTouchCard(card);
     });
   }
 
@@ -428,6 +464,7 @@
 
       card.addEventListener("click", () => openLightbox(idx));
       galleryGrid.appendChild(card);
+      observeTouchCard(card);
     });
   }
 
