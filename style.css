@@ -952,6 +952,350 @@
   line-height: 34px;
 }
 
+.philosophy-story-section {
+  width: 100%;
+  background-color: #F6F3EC;
+  color: #282828;
+}
+
+.philosophy-story-track {
+  position: relative;
+  height: calc(320vh / var(--site-zoom, 1));
+}
+
+.philosophy-story-sticky {
+  position: sticky;
+  top: calc(76px / var(--site-zoom, 1));
+  display: flex;
+  height: calc((100vh - 76px) / var(--site-zoom, 1));
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.philosophy-story-sticky-inner {
+  display: flex;
+  width: 100%;
+  max-width: 1280px;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: clamp(32px, 5vh, 56px) 48px;
+  box-sizing: border-box;
+}
+
+.philosophy-story-inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 72px 48px;
+  box-sizing: border-box;
+}
+
+.philosophy-story-grid {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  gap: 48px;
+  align-items: center;
+}
+
+.philosophy-story-copy {
+  display: flex;
+  flex: 0 0 44%;
+  width: 44%;
+  max-width: 520px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.philosophy-story-eyebrow,
+.philosophy-principles-heading {
+  margin: 0;
+  color: #77746C;
+  font-family: 'Geist Mono', 'Roboto Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.philosophy-story-heading {
+  max-width: 22ch;
+  margin: 0;
+  color: #1F1D18;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.25rem, 3.4vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+.philosophy-story-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 46ch;
+}
+
+.philosophy-story-body p {
+  margin: 0;
+  color: #4F4A40;
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.philosophy-story-visual {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 64vh;
+  overflow: visible;
+  background: transparent;
+}
+
+.philosophy-story-model-view,
+.philosophy-story-model-canvas,
+.philosophy-story-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.philosophy-story-model-view {
+  pointer-events: none;
+}
+
+.philosophy-story-model-canvas {
+  display: block;
+}
+
+.philosophy-story-fallback {
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 55%, transparent 100%);
+  mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 55%, transparent 100%);
+  transition: opacity 0.5s ease;
+}
+
+.philosophy-story-visual.is-webgl-ready .philosophy-story-fallback {
+  opacity: 0;
+}
+
+@media (max-width: 768px) {
+  .philosophy-story-visual {
+    aspect-ratio: 4 / 3;
+    max-height: none;
+  }
+}
+
+.philosophy-story-fallback {
+  display: block;
+}
+
+.philosophy-story-tracker {
+  width: 100%;
+  margin-top: auto;
+  flex: 0 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(67, 59, 47, 0.18);
+}
+
+.philosophy-story-stages {
+  display: flex;
+  max-width: 480px;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.philosophy-story-stages button {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #898478;
+  cursor: pointer;
+  font: 500 12px/1.4 'Manrope', sans-serif;
+  text-align: left;
+  transition: color 0.2s ease;
+}
+
+.philosophy-story-stages button span {
+  color: #9B927F;
+  font: 9px/1.4 'Geist Mono', 'Roboto Mono', monospace;
+}
+
+.philosophy-story-stages button[aria-current="step"] {
+  color: #24221D;
+  font-weight: 700;
+}
+
+.philosophy-story-stages button[aria-current="step"] span {
+  color: #B86B43;
+}
+
+.philosophy-story-progress {
+  height: 2px;
+  overflow: hidden;
+  background: rgba(67, 59, 47, 0.16);
+}
+
+.philosophy-story-progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #B86B43;
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.philosophy-principles-section {
+  width: 100%;
+  padding: 72px 48px;
+  border-top: 1px solid #D8D6CE;
+  border-bottom: 1px solid #D8D6CE;
+  background: #FCFBF9;
+  box-sizing: border-box;
+}
+
+.philosophy-principles {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.philosophy-principles-heading {
+  margin-bottom: 36px;
+  color: #282828;
+}
+
+.philosophy-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.philosophy-principle {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 0 0 32px;
+  color: #4F4A40;
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.philosophy-principle img {
+  display: block;
+  width: 64px;
+  height: 80px;
+  padding: 8px;
+  border: 1px solid rgba(166, 138, 62, 0.22);
+  border-radius: 4px;
+  background-color: rgba(166, 138, 62, 0.045);
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: left center;
+  mix-blend-mode: multiply;
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.philosophy-principle:hover img,
+.philosophy-principle:focus-within img {
+  transform: translateY(-3px);
+  border-color: rgba(166, 138, 62, 0.58);
+  background-color: rgba(166, 138, 62, 0.08);
+}
+
+@media (max-width: 900px) {
+  .philosophy-story-inner {
+    padding: 56px 32px;
+  }
+
+  .philosophy-story-sticky-inner {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+
+  .philosophy-story-grid {
+    gap: 32px;
+  }
+
+  .philosophy-principles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .philosophy-story-track {
+    height: auto;
+  }
+
+  .philosophy-story-sticky {
+    position: relative;
+    top: auto;
+    height: auto;
+  }
+
+  .philosophy-story-sticky-inner {
+    height: auto;
+    padding: 56px 24px 32px;
+  }
+
+  .philosophy-story-inner {
+    padding: 32px 24px 56px;
+  }
+
+  .philosophy-story-grid {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .philosophy-story-copy {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .philosophy-story-tracker {
+    display: none;
+  }
+
+  .philosophy-story-heading {
+    max-width: 20ch;
+    font-size: clamp(34px, 9vw, 44px);
+  }
+
+  .philosophy-principles-section {
+    padding: 48px 24px;
+  }
+
+  .philosophy-principles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 20px;
+  }
+
+  .philosophy-principle {
+    padding-bottom: 0;
+  }
+}
+
 .heron-AI-desktop .observe-advise-act {
   position: relative;
   align-self: stretch;
@@ -1968,16 +2312,10 @@
 
 html,
 body {
-  overflow-x: clip;
   width: 100%;
   margin: 0;
   padding: 0;
   background-color: #f9f9f6;
-}
-
-/* Keep the 1440px Figma desktop layout aligned & free of horizontal overflow */
-body>div.heron-AI-desktop {
-  overflow-x: clip;
 }
 
 @media (min-width: 1200px) and (max-width: 1439px) {
@@ -2225,7 +2563,7 @@ body>div.heron-AI-desktop {
   justify-content: space-between;
   gap: 20px;
   padding-bottom: 24px;
-  margin-bottom: 32px;
+  margin-bottom: 72px;
   border-bottom: 1px solid #b2b2ad;
 }
 
@@ -3767,6 +4105,197 @@ body>div.heron-AI-desktop {
   }
 }
 
+/* Responsive glass navigation and refinements for the scroll-driven hero */
+.hero-navigation-glass {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 64px;
+  margin-bottom: 0;
+  padding: 0 clamp(20px, 3.5vw, 48px);
+  border-bottom: 1px solid rgba(26, 26, 26, 0.08);
+  background: rgba(246, 243, 236, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 6px 24px rgba(28, 25, 20, 0.12);
+  box-sizing: border-box;
+}
+
+.hero-navigation-glass .top-border,
+.hero-navigation-glass .navigation-baseline,
+.hero-navigation-glass .hero-baseline,
+.hero-navigation-glass .bottom-border,
+.hero-navigation-glass .left-border,
+.hero-navigation-glass .right-border,
+.hero-navigation-glass .navigation-divider,
+.hero-navigation-glass .navigation-divider-2,
+.hero-navigation-glass .navigation-divider-3,
+.hero-navigation-glass .navigation-divider-4,
+.hero-navigation-glass .div {
+  display: none !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass > .image {
+  position: static;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  margin: 0 12px 0 0;
+  object-fit: contain;
+}
+
+.heron-AI-desktop .hero-navigation-glass > .HERON-AI {
+  position: static;
+  flex: 0 0 auto;
+  width: auto;
+  color: #24221D;
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  line-height: 1;
+}
+
+.hero-nav-links {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.35vw, 20px);
+  margin-left: auto;
+}
+
+.heron-AI-desktop .hero-nav-links > .PRODUCT,
+.heron-AI-desktop .hero-nav-links > .PRICING,
+.heron-AI-desktop .hero-nav-links > .RESOURCES,
+.heron-AI-desktop .hero-nav-links > .ABOUT,
+.heron-AI-desktop .hero-nav-links > .CONTACT-US {
+  position: relative;
+  top: auto;
+  left: auto;
+  flex: 0 0 auto;
+  width: max-content !important;
+  padding: 10px 0;
+  color: #282720;
+  font-family: 'Geist Mono', 'Roboto Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.035em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.heron-AI-desktop .hero-nav-links > .CONTACT-US {
+  color: #064E3B;
+}
+
+.heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle {
+  display: none;
+}
+
+.hero-left::before {
+  position: absolute;
+  z-index: -1;
+  inset: -100px -90px -72px -100px;
+  background: radial-gradient(
+    ellipse at 30% 68%,
+    rgba(246, 243, 236, 0.98) 0%,
+    rgba(246, 243, 236, 0.88) 43%,
+    rgba(246, 243, 236, 0.5) 67%,
+    rgba(246, 243, 236, 0) 100%
+  );
+  content: '';
+  pointer-events: none;
+}
+
+.hero-layer-sketch,
+.hero-layer-real {
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transform: scale(1.03);
+}
+
+.hero-layer-real {
+  transform: scale(1);
+}
+
+@media (max-width: 900px) {
+  .heron-AI-desktop .hero-and-navigation {
+    display: block !important;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass {
+    position: fixed !important;
+    top: 0 !important;
+    right: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 64px !important;
+    margin-bottom: 0 !important;
+  }
+
+  .hero-navigation-glass {
+    padding: 0 20px;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle {
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    display: flex !important;
+    flex: 0 0 auto;
+    width: 40px;
+    height: 40px;
+    margin: 0 0 0 auto;
+  }
+
+  .hero-nav-links {
+    position: absolute;
+    top: 64px;
+    right: 0;
+    left: 0;
+    display: none;
+    margin: 0;
+    padding: 8px 0 10px;
+    border-bottom: 1px solid rgba(26, 26, 26, 0.08);
+    background: rgba(246, 243, 236, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links {
+    display: block;
+  }
+
+  .heron-AI-desktop .hero-nav-links > .PRODUCT,
+  .heron-AI-desktop .hero-nav-links > .PRICING,
+  .heron-AI-desktop .hero-nav-links > .RESOURCES,
+  .heron-AI-desktop .hero-nav-links > .ABOUT,
+  .heron-AI-desktop .hero-nav-links > .CONTACT-US {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    display: none;
+    width: 100% !important;
+    padding: 13px 24px;
+    border-bottom: 1px solid rgba(26, 26, 26, 0.06);
+    box-sizing: border-box;
+  }
+
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links > .PRODUCT,
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links > .PRICING,
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links > .RESOURCES,
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links > .ABOUT,
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links > .CONTACT-US {
+    display: flex;
+  }
+}
+
 /* =========================================================
    CONSULTATION MODAL — Mitti Oak
    ========================================================= */
@@ -4077,7 +4606,7 @@ body #top.heron-AI-desktop img.image-5 {
   grid-template-columns: 1.15fr 0.85fr;
   gap: 48px;
   align-items: start;
-  margin-bottom: 72px;
+  margin-bottom: 32px;
 }
 
 .approach-eyebrow {
@@ -4276,10 +4805,6 @@ body #top.heron-AI-desktop img.image-5 {
 
 /* Fit 1440px desktop layout edge-to-edge on all desktop/laptop viewports */
 @media (min-width: 901px) {
-  body {
-    overflow-x: clip;
-  }
-
   .heron-AI-desktop {
     width: 1440px;
     max-width: none;
@@ -5087,24 +5612,40 @@ body #top.heron-AI-desktop img.image-5 {
    ========================================================================== */
 .philosophy-accordion-section {
   width: 100%;
-  background-color: #F8F7F4;
-  color: #1C1C1C;
-  padding: 88px 56px 48px;
+  background-color: #0B0B0A;
+  color: #F7F5F0;
+  padding: 56px 56px 24px;
   box-sizing: border-box;
   font-family: 'Manrope', 'Inter', sans-serif;
 }
 
 .pa-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
   max-width: 1440px;
   margin: 0 auto;
 }
 
 .pa-header {
+  position: sticky;
+  top: 0;
+  align-self: start;
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  margin: 0 0 36px;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
   text-align: left;
+}
+
+.pa-header-panel {
+  width: 100%;
+  padding: clamp(24px, 3vw, 40px);
+  box-sizing: border-box;
+  background-color: transparent;
+  color: #F7F5F0;
 }
 
 .pa-header-left {
@@ -5112,9 +5653,8 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .pa-process-label {
-  flex: 0 0 auto;
-  margin: 0 0 4px 24px;
-  color: #77746C;
+  margin: 24px 0 0;
+  color: #A7A196;
   font-family: 'Geist Mono', 'Roboto Mono', monospace;
   font-size: 10px;
   font-weight: 500;
@@ -5126,7 +5666,7 @@ body #top.heron-AI-desktop img.image-5 {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: #5A5A56;
+  color: #B5AFA3;
   margin-bottom: 8px;
 }
 
@@ -5143,7 +5683,7 @@ body #top.heron-AI-desktop img.image-5 {
   font-weight: 500;
   line-height: 1.05;
   letter-spacing: -0.015em;
-  color: #1f1d18;
+  color: #F7F5F0;
   will-change: transform, opacity;
 }
 
@@ -5274,15 +5814,22 @@ body #top.heron-AI-desktop img.image-5 {
     padding: 56px 24px 32px;
   }
 
+  .pa-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
   .pa-header {
-    flex-direction: column;
-    align-items: stretch;
-    margin-bottom: 36px;
+    position: static;
+    min-height: 0;
+  }
+
+  .pa-header-panel {
+    padding: 28px 24px;
   }
 
   .pa-process-label {
-    align-self: flex-end;
-    margin: 12px 0 0;
+    margin-top: 16px;
   }
 
   .pa-heading {
@@ -5300,23 +5847,24 @@ body #top.heron-AI-desktop img.image-5 {
    OUR PHILOSOPHY — STICKY STACKING CARDS
    ========================================================================== */
 .pa-stack {
+  min-width: 0;
   position: relative;
   display: flex;
   flex-direction: column;
   gap: 0;
-  padding-bottom: 300px;
+  padding-bottom: 180px;
 }
 
 .pa-stack-card {
   position: sticky;
-  top: 0;
+  top: 100px;
   z-index: 1;
   background-color: #F7F5F0;
   opacity: 1;
   border: 0;
   border-top: 1px solid #D8D6CE;
-  height: 440px;
-  padding: 0 24px 24px;
+  height: 380px;
+  padding: 0 20px 20px;
   box-sizing: border-box;
   display: grid;
   grid-template-rows: 48px minmax(0, 1fr);
@@ -5327,19 +5875,19 @@ body #top.heron-AI-desktop img.image-5 {
 
 #philosophyStack .pa-stack-card:nth-child(2) {
   background-color: #F2EDE2;
-  top: 48px;
+  top: 124px;
   z-index: 2;
 }
 
 #philosophyStack .pa-stack-card:nth-child(3) {
   background-color: #ECE5D6;
-  top: 96px;
+  top: 148px;
   z-index: 3;
 }
 
 #philosophyStack .pa-stack-card:nth-child(4) {
   background-color: #E6DEC9;
-  top: 144px;
+  top: 172px;
   z-index: 4;
 }
 
@@ -5353,8 +5901,8 @@ body #top.heron-AI-desktop img.image-5 {
 
 .pa-card-body {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  gap: 36px;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 24px;
   align-items: stretch;
   min-height: 0;
   transform-origin: center top;
@@ -5384,6 +5932,7 @@ body #top.heron-AI-desktop img.image-5 {
 
 @media (max-width: 900px) {
   .pa-stack-card {
+    top: 80px;
     height: auto;
     min-height: 500px;
     padding: 0 16px 16px;
@@ -5397,5 +5946,305 @@ body #top.heron-AI-desktop img.image-5 {
 
   .pa-icon-tile {
     padding: 16px;
+  }
+
+  #philosophyStack .pa-stack-card:nth-child(2) {
+    top: 100px;
+  }
+
+  #philosophyStack .pa-stack-card:nth-child(3) {
+    top: 120px;
+  }
+
+  #philosophyStack .pa-stack-card:nth-child(4) {
+    top: 140px;
+  }
+}
+
+/* Full-bleed sticky hero, driven by scroll progress */
+.heron-AI-desktop {
+  --site-zoom: 1;
+}
+
+.heron-AI-desktop .hero-and-navigation {
+  padding-bottom: 0;
+  overflow: visible;
+}
+
+.heron-AI-desktop .hero-scroll-track {
+  position: relative;
+  width: 100%;
+  height: calc(320vh / var(--site-zoom, 1));
+  margin: 0;
+  overflow: visible;
+}
+
+.heron-AI-desktop .hero-immersive-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: calc(100vh / var(--site-zoom, 1));
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  background-color: #F6F3EC;
+}
+
+.heron-AI-desktop .image,
+.heron-AI-desktop .HERON-AI,
+.heron-AI-desktop .mobile-menu-toggle,
+.heron-AI-desktop .navigation-divider,
+.heron-AI-desktop .navigation-divider-2,
+.heron-AI-desktop .navigation-divider-3,
+.heron-AI-desktop .navigation-divider-4,
+.heron-AI-desktop .PRODUCT,
+.heron-AI-desktop .PRICING,
+.heron-AI-desktop .RESOURCES,
+.heron-AI-desktop .ABOUT,
+.heron-AI-desktop .CONTACT-US {
+  z-index: 30;
+}
+
+.hero-right,
+.hero-transform-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  aspect-ratio: auto;
+  border: 0;
+  box-shadow: none;
+}
+
+.hero-right {
+  z-index: 0;
+  display: block;
+}
+
+.hero-transform-stage {
+  overflow: hidden;
+  background-color: #F6F3EC;
+}
+
+.hero-transform-stage::after {
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  background: linear-gradient(
+    to top right,
+    rgba(246, 243, 236, 0.92) 0%,
+    rgba(246, 243, 236, 0.55) 45%,
+    rgba(246, 243, 236, 0.1) 100%
+  );
+  content: '';
+  pointer-events: none;
+}
+
+.hero-layer-sketch,
+.hero-layer-real {
+  z-index: 0;
+}
+
+.hero-layer-sketch {
+  filter: grayscale(100%) contrast(1.12) brightness(1.04);
+}
+
+.hero-layer-real {
+  z-index: 1;
+}
+
+#heroWebglCanvas {
+  z-index: 3;
+}
+
+.hero-left {
+  position: absolute;
+  z-index: 10;
+  left: clamp(24px, 6vw, 88px);
+  bottom: clamp(150px, 19vh, 190px);
+  width: min(680px, calc(100% - 48px));
+  padding: 0;
+}
+
+.hero-kicker {
+  margin-bottom: 18px;
+  color: #756242;
+}
+
+.hero-editorial-title {
+  margin-bottom: 14px;
+  font-size: clamp(56px, 7.2vw, 96px);
+}
+
+.hero-editorial-subtitle {
+  margin-bottom: 26px;
+  color: #4F4A40;
+}
+
+.hero-cta-row {
+  margin-bottom: 0;
+}
+
+.heron-AI-desktop .philosophy-accordion-section {
+  position: relative;
+  z-index: 20;
+  margin-top: 0;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -18px 48px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 900px) {
+  .heron-AI-desktop .hero-and-navigation > .hero-scroll-track {
+    position: relative !important;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100% !important;
+    height: calc(320vh / var(--site-zoom, 1)) !important;
+    margin: 0 !important;
+  }
+
+  .heron-AI-desktop .hero-immersive-wrap {
+    position: sticky !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .hero-left {
+    bottom: 176px;
+    width: calc(100% - 48px);
+  }
+
+  .hero-editorial-title {
+    font-size: clamp(48px, 9vw, 76px);
+  }
+
+}
+
+@media (max-width: 600px) {
+  .hero-left {
+    bottom: 214px;
+  }
+
+  .hero-kicker {
+    font-size: 9px;
+    letter-spacing: 0.15em;
+  }
+
+  .hero-editorial-title {
+    font-size: clamp(46px, 12vw, 64px);
+  }
+
+  .hero-editorial-subtitle {
+    max-width: 30ch;
+    font-size: 14px;
+  }
+
+  .hero-cta-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    padding: 12px 16px;
+  }
+
+  .heron-AI-desktop .philosophy-accordion-section {
+    border-radius: 18px 18px 0 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .heron-AI-desktop .hero-navigation-glass {
+    margin-bottom: 0 !important;
+  }
+
+  .heron-AI-desktop .hero-and-navigation > .hero-scroll-track {
+    height: auto !important;
+  }
+
+  .heron-AI-desktop .hero-immersive-wrap {
+    position: relative !important;
+    top: auto !important;
+    display: flex;
+    flex-direction: column;
+    height: auto !important;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 0 24px 28px !important;
+    overflow: visible;
+  }
+
+  .heron-AI-desktop .hero-right {
+    position: relative;
+    inset: auto;
+    order: 0;
+    width: calc(100% + 48px);
+    height: auto;
+    aspect-ratio: 4 / 3;
+    margin: 0 -24px;
+  }
+
+  .heron-AI-desktop .hero-transform-stage {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .heron-AI-desktop .hero-left {
+    position: relative;
+    inset: auto;
+    order: 1;
+    width: 100%;
+    margin-top: 26px;
+    padding: 0;
+  }
+
+  .heron-AI-desktop .hero-left::before {
+    display: none;
+  }
+
+  .heron-AI-desktop .hero-kicker {
+    margin-bottom: 12px;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+  }
+
+  .heron-AI-desktop .hero-editorial-title {
+    margin-bottom: 12px;
+    font-size: clamp(42px, 11vw, 56px);
+  }
+
+  .heron-AI-desktop .hero-editorial-subtitle {
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+
+  .heron-AI-desktop .hero-cta-row {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .heron-AI-desktop .hero-cta-row button {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .heron-AI-desktop .philosophy-accordion-section {
+    margin-top: 0;
+    border-radius: 0;
   }
 }
