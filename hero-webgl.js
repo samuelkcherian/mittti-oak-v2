@@ -127,40 +127,58 @@
       var mobileQuery = window.matchMedia('(max-width: 768px)');
       var reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
       var desktopTween = null;
-      var mobileTween = null;
       var fallbackScrollListenerAdded = false;
+      var fallbackUpdateFrame = 0;
+
+      function updateFromScroll() {
+        var rect = scrollTrack.getBoundingClientRect();
+        var travel = Math.max(1, scrollTrack.offsetHeight - window.innerHeight);
+        setProgress(Math.max(0, Math.min(1, -rect.top / travel)));
+      }
+
+      function addFallbackScrollListener() {
+        if (fallbackScrollListenerAdded) return;
+        window.addEventListener('scroll', scheduleFallbackUpdate, { passive: true });
+        window.addEventListener('touchmove', scheduleFallbackUpdate, { passive: true });
+        window.addEventListener('resize', scheduleFallbackUpdate);
+        fallbackScrollListenerAdded = true;
+        updateFromScroll();
+      }
+
+      function scheduleFallbackUpdate() {
+        if (fallbackUpdateFrame) return;
+        fallbackUpdateFrame = window.requestAnimationFrame(function () {
+          fallbackUpdateFrame = 0;
+          updateFromScroll();
+        });
+      }
+
+      function removeFallbackScrollListener() {
+        if (!fallbackScrollListenerAdded) return;
+        window.removeEventListener('scroll', scheduleFallbackUpdate);
+        window.removeEventListener('touchmove', scheduleFallbackUpdate);
+        window.removeEventListener('resize', scheduleFallbackUpdate);
+        if (fallbackUpdateFrame) {
+          window.cancelAnimationFrame(fallbackUpdateFrame);
+          fallbackUpdateFrame = 0;
+        }
+        fallbackScrollListenerAdded = false;
+      }
 
       function updateAnimationMode() {
-        if (mobileQuery.matches) {
+        var useNativeScroll = mobileQuery.matches || reducedMotionQuery.matches ||
+          typeof ScrollTrigger === 'undefined';
+
+        if (useNativeScroll) {
           if (desktopTween) {
             if (desktopTween.scrollTrigger) desktopTween.scrollTrigger.kill();
             desktopTween.kill();
             desktopTween = null;
           }
-          if (reducedMotionQuery.matches && mobileTween) {
-            mobileTween.kill();
-            mobileTween = null;
-            state.t = 0;
-          } else if (!mobileTween && !reducedMotionQuery.matches) {
-            mobileTween = gsap.fromTo(state, { t: 0 }, {
-              t: 1,
-              duration: 10,
-              ease: 'sine.inOut',
-              repeat: -1,
-              yoyo: true,
-              onUpdate: function () {
-                setProgress(state.t);
-              }
-            });
-          } else if (reducedMotionQuery.matches) {
-            state.t = 0;
-          }
+          addFallbackScrollListener();
         } else {
-          if (mobileTween) {
-            mobileTween.kill();
-            mobileTween = null;
-          }
-          if (!desktopTween && typeof ScrollTrigger !== 'undefined') {
+          removeFallbackScrollListener();
+          if (!desktopTween) {
             desktopTween = gsap.fromTo(state, { t: 0 }, {
               t: 1,
               ease: 'none',
@@ -175,16 +193,6 @@
                 invalidateOnRefresh: true
               }
             });
-          }
-          if (typeof ScrollTrigger === 'undefined' && !fallbackScrollListenerAdded) {
-            var updateFromScroll = function () {
-              var rect = scrollTrack.getBoundingClientRect();
-              var travel = Math.max(1, scrollTrack.offsetHeight - window.innerHeight);
-              setProgress(Math.max(0, Math.min(1, -rect.top / travel)));
-            };
-            window.addEventListener('scroll', updateFromScroll, { passive: true });
-            window.addEventListener('resize', updateFromScroll);
-            fallbackScrollListenerAdded = true;
           }
         }
 
@@ -209,6 +217,7 @@
         setProgress(Math.max(0, Math.min(1, -rect.top / travel)));
       };
       window.addEventListener('scroll', updateFromScroll, { passive: true });
+      window.addEventListener('touchmove', updateFromScroll, { passive: true });
       window.addEventListener('resize', updateFromScroll);
       updateFromScroll();
     }

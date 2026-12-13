@@ -51,8 +51,8 @@
     <div class="hero-left">
       <div class="hero-kicker">MITTTI OAK &middot; ARCHITECTURE &amp; INTERIORS</div>
       <h1 class="hero-editorial-title" id="heroEditorialTitle">
-        <span class="hero-line hero-line--roman">Spaces that</span><br />
-        <span class="hero-line hero-line--italic"><em>tell stories.</em></span>
+        <span class="hero-line hero-line--roman">Rooted in earth,</span><br />
+        <span class="hero-line hero-line--italic"><em>shaped for living.</em></span>
       </h1>
       <p class="hero-editorial-subtitle">
         <span class="hero-kinetic-word hero-kinetic-word--1">Thoughtfully</span> designed to <strong class="hero-kinetic-word hero-kinetic-word--2">inspire living.</strong>
@@ -173,7 +173,6 @@
             <h2 class="philosophy-story-heading">A home should be more than beautiful. It should feel right.</h2>
             <div class="philosophy-story-body">
               <p>At Mittti Oak, we believe great design begins with understanding people: the way they live, the spaces they need, the details they appreciate and the moments they create.</p>
-              <p>We bring together thoughtful planning, considered materials and refined craftsmanship to create spaces that feel effortless, personal and timeless.</p>
             </div>
           </div>
           <div class="philosophy-story-visual">
@@ -300,9 +299,9 @@
 </section>
 <section class="philosophy-principles-section" id="principles" aria-labelledby="philosophyPrinciplesHeading">
   <div class="philosophy-principles">
-    <h3 class="philosophy-principles-heading" id="philosophyPrinciplesHeading">DESIGN PRINCIPLES THAT WE FOLLOW</h3>
+    <h3 class="philosophy-principles-heading" id="philosophyPrinciplesHeading">How We Shape Space</h3>
     <ul class="philosophy-principles-grid">
-      <li class="philosophy-principle">
+      <li class="philosophy-principle" tabindex="0">
         <div class="principle-top">
           <span class="principle-index">01</span>
           <img src="img/image-6.png" alt="" loading="lazy" />
@@ -312,7 +311,7 @@
           <p>Every room is planned around natural light, movement, and daily rituals.</p>
         </div>
       </li>
-      <li class="philosophy-principle">
+      <li class="philosophy-principle" tabindex="0">
         <div class="principle-top">
           <span class="principle-index">02</span>
           <img src="img/image-7.png" alt="" loading="lazy" />
@@ -322,7 +321,7 @@
           <p>Raw timber, lime plaster, and natural stone aged with quiet dignity.</p>
         </div>
       </li>
-      <li class="philosophy-principle">
+      <li class="philosophy-principle" tabindex="0">
         <div class="principle-top">
           <span class="principle-index">03</span>
           <img src="img/image-8.png" alt="" loading="lazy" />
@@ -332,7 +331,7 @@
           <p>Balanced proportions that outlast fleeting interior trends.</p>
         </div>
       </li>
-      <li class="philosophy-principle">
+      <li class="philosophy-principle" tabindex="0">
         <div class="principle-top">
           <span class="principle-index">04</span>
           <img src="img/image-9.png" alt="" loading="lazy" />
@@ -342,7 +341,7 @@
           <p>Custom joinery, tactile hardware, and seamless spatial transitions.</p>
         </div>
       </li>
-      <li class="philosophy-principle">
+      <li class="philosophy-principle" tabindex="0">
         <div class="principle-top">
           <span class="principle-index">05</span>
           <img src="img/image-10.png" alt="" loading="lazy" />
@@ -360,7 +359,7 @@
     <div class="projects-header">
       <div class="projects-header-left">
         <div class="projects-eyebrow">PROJECTS</div>
-        <h2 class="projects-heading">CURATED SPACES,<br />TIMELESS CHARACTER.</h2>
+        <h2 class="projects-heading">Curated Spaces,<br />Timeless Character.</h2>
       </div>
       <div class="projects-header-right">
         <p class="projects-intro">Explore our architectural and interior design portfolio across six distinct design languages—each crafted around proportion, material honesty and the rhythm of everyday living.</p>
@@ -429,10 +428,6 @@
   <div class="studio-footer-main">
     <div class="studio-footer-grid">
       <div class="studio-footer-brand">
-        <a class="studio-footer-logo" href="#top" data-scroll-target="top" aria-label="Mittti Oak home">
-          <img src="img/image-15-2.png" alt="" />
-          <span>MITTTI OAK</span>
-        </a>
         <p>Spaces that feel personal.<br />Design that lasts.</p>
       </div>
       <nav class="studio-footer-column" aria-label="Studio">
@@ -444,8 +439,8 @@
       <nav class="studio-footer-column" aria-label="Explore">
         <h3>EXPLORE</h3>
         <a href="#projects" data-scroll-target="projects">Our projects</a>
-        <span class="studio-footer-static-item">Residential</span>
-        <span class="studio-footer-static-item">Renovations</span>
+        <a href="#projects" data-scroll-target="projects">Residential</a>
+        <a href="#projects" data-scroll-target="projects">Renovations</a>
       </nav>
       <div class="studio-footer-column">
         <h3>CONTACT</h3>
@@ -540,6 +535,7 @@
     </form>
   </div>
 </div>
+<script src="scroll-reveal.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
@@ -665,7 +661,8 @@
 
     // OUR PHILOSOPHY: sticky stacking-card depth effect
     var stackCards = document.querySelectorAll('#philosophyStack .pa-stack-card');
-    if (stackCards.length && typeof ScrollTrigger !== 'undefined') {
+    if (stackCards.length && typeof ScrollTrigger !== 'undefined' &&
+        !window.matchMedia('(max-width: 768px)').matches) {
       stackCards.forEach(function (card, idx) {
         var illustration = card.querySelector('.pa-icon-tile img');
         if (illustration) {
@@ -735,7 +732,17 @@
     var progressBar = track.querySelector('.philosophy-story-progress');
     var stageButtons = track.querySelectorAll('[data-story-stage]');
     var storyTrigger = null;
+    var fallbackUpdate = null;
     var resizeTimer = null;
+    var mobileQuery = window.matchMedia('(max-width: 768px)');
+    var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var mobileCycleFrame = 0;
+    var visibilityFrame = 0;
+    var mobileCycleActive = false;
+    var mobileCycleStartedAt = 0;
+    var mobileCyclePauseUntil = 0;
+    var mobileCycleLastProgress = -1;
+    var mobileCycleLegDuration = 24000;
 
     function clamp(value) {
       return Math.max(0, Math.min(1, value));
@@ -760,6 +767,61 @@
       }
     }
 
+    function stopMobileCycle() {
+      mobileCycleActive = false;
+      if (mobileCycleFrame) {
+        window.cancelAnimationFrame(mobileCycleFrame);
+        mobileCycleFrame = 0;
+      }
+    }
+
+    function animateMobileCycle(timestamp) {
+      mobileCycleFrame = 0;
+      if (!mobileCycleActive || !mobileQuery.matches || reduceMotionQuery.matches) return;
+
+      if (timestamp >= mobileCyclePauseUntil) {
+        var phase = ((timestamp - mobileCycleStartedAt) / mobileCycleLegDuration) % 2;
+        var progress = phase <= 1 ? phase : 2 - phase;
+        if (Math.abs(progress - mobileCycleLastProgress) >= 0.001) {
+          setProgress(progress);
+          mobileCycleLastProgress = progress;
+        }
+      }
+
+      mobileCycleFrame = window.requestAnimationFrame(animateMobileCycle);
+    }
+
+    function updateMobileStoryVisibility() {
+      if (!mobileQuery.matches || reduceMotionQuery.matches) {
+        stopMobileCycle();
+        return;
+      }
+
+      var bounds = track.getBoundingClientRect();
+      var visible = bounds.bottom > 0 && bounds.top < window.innerHeight - 40;
+      if (!visible) {
+        stopMobileCycle();
+        return;
+      }
+
+      if (!mobileCycleActive) {
+        mobileCycleActive = true;
+        mobileCycleStartedAt = performance.now();
+        mobileCycleLastProgress = -1;
+      }
+      if (!mobileCycleFrame) {
+        mobileCycleFrame = window.requestAnimationFrame(animateMobileCycle);
+      }
+    }
+
+    function scheduleMobileStoryVisibility() {
+      if (visibilityFrame) return;
+      visibilityFrame = window.requestAnimationFrame(function () {
+        visibilityFrame = 0;
+        updateMobileStoryVisibility();
+      });
+    }
+
     function setupScrollStages() {
       if (typeof window.resizePhilosophyModel === 'function') {
         window.resizePhilosophyModel();
@@ -770,12 +832,36 @@
         storyTrigger = null;
       }
 
-      if (window.matchMedia('(max-width: 768px)').matches) {
-        setProgress(0.9);
+      if (fallbackUpdate) {
+        window.removeEventListener('scroll', fallbackUpdate);
+        window.removeEventListener('touchmove', fallbackUpdate);
+        window.removeEventListener('resize', fallbackUpdate);
+        fallbackUpdate = null;
+      }
+
+      var reduceMotion = reduceMotionQuery.matches;
+      if (mobileQuery.matches) {
+        scheduleMobileStoryVisibility();
         return;
       }
 
-      if (typeof ScrollTrigger === 'undefined') return;
+      if (typeof ScrollTrigger === 'undefined') {
+        if (reduceMotion) {
+          setProgress(0.9);
+          return;
+        }
+
+        fallbackUpdate = function () {
+          var trackTop = window.scrollY + track.getBoundingClientRect().top;
+          var travel = Math.max(1, track.offsetHeight - window.innerHeight);
+          setProgress(clamp((window.scrollY - trackTop) / travel));
+        };
+        window.addEventListener('scroll', fallbackUpdate, { passive: true });
+        window.addEventListener('touchmove', fallbackUpdate, { passive: true });
+        window.addEventListener('resize', fallbackUpdate);
+        fallbackUpdate();
+        return;
+      }
 
       setProgress(0);
       storyTrigger = ScrollTrigger.create({
@@ -794,9 +880,30 @@
 
     for (var i = 0; i < stageButtons.length; i++) {
       stageButtons[i].addEventListener('click', function () {
-        if (!storyTrigger) return;
         var stage = Number(this.getAttribute('data-story-stage'));
         var targetProgress = (stage + 0.02) / 4;
+        if (mobileQuery.matches) {
+          updateMobileStoryVisibility();
+          setProgress(targetProgress);
+          var now = performance.now();
+          mobileCycleStartedAt = now - targetProgress * mobileCycleLegDuration;
+          mobileCyclePauseUntil = now + 8000;
+          mobileCycleLastProgress = targetProgress;
+          return;
+        }
+        if (!storyTrigger) {
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            setProgress(targetProgress);
+            return;
+          }
+          var trackTop = window.scrollY + track.getBoundingClientRect().top;
+          var travel = Math.max(1, track.offsetHeight - window.innerHeight);
+          window.scrollTo({
+            top: trackTop + travel * targetProgress,
+            behavior: 'smooth'
+          });
+          return;
+        }
         window.scrollTo({
           top: storyTrigger.start + (storyTrigger.end - storyTrigger.start) * targetProgress,
           behavior: 'smooth'
@@ -805,6 +912,14 @@
     }
 
     setupScrollStages();
+    window.addEventListener('scroll', scheduleMobileStoryVisibility, { passive: true });
+    window.addEventListener('touchmove', scheduleMobileStoryVisibility, { passive: true });
+    window.addEventListener('resize', scheduleMobileStoryVisibility);
+    if (reduceMotionQuery.addEventListener) {
+      reduceMotionQuery.addEventListener('change', scheduleMobileStoryVisibility);
+    } else {
+      reduceMotionQuery.addListener(scheduleMobileStoryVisibility);
+    }
     window.addEventListener('resize', function () {
       window.clearTimeout(resizeTimer);
       resizeTimer = window.setTimeout(setupScrollStages, 120);
@@ -823,6 +938,7 @@
     var supportsTilt = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var frameRequested = false;
+    var rowObserver = null;
 
     timeline.classList.add('is-scroll-enhanced');
 
@@ -876,11 +992,16 @@
         var rowBounds = row.getBoundingClientRect();
         var parallax = clamp((rowBounds.top + rowBounds.height / 2 - window.innerHeight / 2) / Math.max(1, window.innerHeight / 2), -1, 1) * 16;
         var revealThreshold = clamp(threshold - 50 / Math.max(1, lineBounds.height), 0, 1);
-        var reached = reduceMotion || visibleProgress >= revealThreshold;
+        var visibleBottom = Math.max(0, window.innerHeight - 40);
+        var visibleHeight = Math.max(0, Math.min(rowBounds.bottom, visibleBottom) - Math.max(rowBounds.top, 0));
+        var visibleRatio = visibleHeight / Math.max(1, rowBounds.height);
+        var reached = reduceMotion || row.classList.contains('is-revealed') ||
+          (!rowObserver && visibleRatio >= 0.05);
 
         row.style.setProperty('--approach-parallax', parallax.toFixed(2) + 'px');
         node.classList.toggle('is-passed', visibleProgress >= threshold);
-        row.classList.toggle('is-approaching', visibleProgress >= revealThreshold && visibleProgress < threshold);
+        row.classList.toggle('is-approaching',
+          (visibleRatio >= 0.025 || visibleProgress >= revealThreshold) && !reached);
         if (reached) row.classList.add('is-revealed');
         if (visibleProgress >= threshold) activeIndex = index;
       });
@@ -895,6 +1016,20 @@
       if (frameRequested) return;
       frameRequested = true;
       window.requestAnimationFrame(updateTimeline);
+    }
+
+    if ('IntersectionObserver' in window) {
+      rowObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.05) {
+            entry.target.classList.add('is-revealed');
+          }
+        });
+        scheduleUpdate();
+      }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+      rows.forEach(function (row) {
+        rowObserver.observe(row);
+      });
     }
 
     rows.forEach(function (row) {
@@ -920,6 +1055,7 @@
     });
 
     window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('touchmove', scheduleUpdate, { passive: true });
     window.addEventListener('resize', scheduleUpdate);
     window.addEventListener('load', scheduleUpdate, { once: true });
 
@@ -938,6 +1074,10 @@
 
     var principles = Array.prototype.slice.call(grid.querySelectorAll('.philosophy-principle'));
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var touchHoverQuery = window.matchMedia('(hover: none)');
+    var touchSelectedPrinciple = null;
+    var touchPointerDown = false;
+    var touchScrollFrame = 0;
 
     function clearHoveredPrinciple() {
       grid.classList.remove('has-principle-hover');
@@ -953,12 +1093,76 @@
       });
     }
 
+    function updateTouchActivePrinciple() {
+      if (!touchHoverQuery.matches) return;
+
+      var viewportBottom = Math.max(0, window.innerHeight - 40);
+      var viewportCenter = window.innerHeight / 2;
+      var selectedVisible = false;
+      var bestPrinciple = null;
+      var bestDistance = Infinity;
+
+      principles.forEach(function (principle) {
+        var bounds = principle.getBoundingClientRect();
+        var visibleWidth = Math.max(0, Math.min(bounds.right, window.innerWidth) - Math.max(bounds.left, 0));
+        var visibleHeight = Math.max(0, Math.min(bounds.bottom, viewportBottom) - Math.max(bounds.top, 0));
+        var visibleRatio = (visibleWidth * visibleHeight) / Math.max(1, bounds.width * bounds.height);
+        if (visibleRatio < 0.05) return;
+
+        if (principle === touchSelectedPrinciple) selectedVisible = true;
+        var distance = Math.abs(bounds.top + bounds.height / 2 - viewportCenter);
+        if (distance < bestDistance) {
+          bestDistance = distance;
+          bestPrinciple = principle;
+        }
+      });
+
+      if (touchSelectedPrinciple && !selectedVisible) touchSelectedPrinciple = null;
+      var activePrinciple = selectedVisible ? touchSelectedPrinciple : bestPrinciple;
+      if (activePrinciple) {
+        setHoveredPrinciple(activePrinciple);
+      } else {
+        clearHoveredPrinciple();
+      }
+    }
+
+    function scheduleTouchActivePrinciple() {
+      if (touchScrollFrame) return;
+      touchScrollFrame = window.requestAnimationFrame(function () {
+        touchScrollFrame = 0;
+        updateTouchActivePrinciple();
+      });
+    }
+
     principles.forEach(function (principle) {
-      principle.addEventListener('pointerenter', function () {
+      principle.addEventListener('pointerenter', function (event) {
+        if (event.pointerType === 'touch') return;
         setHoveredPrinciple(principle);
       });
-      principle.addEventListener('pointerleave', function () {
+      principle.addEventListener('pointerleave', function (event) {
+        if (event.pointerType === 'touch') return;
         if (!grid.matches(':hover')) clearHoveredPrinciple();
+      });
+      principle.addEventListener('pointerdown', function (event) {
+        touchPointerDown = event.pointerType === 'touch';
+      });
+      principle.addEventListener('pointercancel', function () {
+        touchPointerDown = false;
+      });
+      principle.addEventListener('click', function (event) {
+        var isTouchActivation = event.pointerType === 'touch' ||
+          touchPointerDown ||
+          window.matchMedia('(hover: none)').matches;
+        touchPointerDown = false;
+        if (!isTouchActivation) return;
+
+        if (touchSelectedPrinciple === principle) {
+          touchSelectedPrinciple = null;
+          clearHoveredPrinciple();
+        } else {
+          touchSelectedPrinciple = principle;
+          setHoveredPrinciple(principle);
+        }
       });
       principle.addEventListener('focusin', function () {
         setHoveredPrinciple(principle);
@@ -970,7 +1174,20 @@
       });
     });
 
-    grid.addEventListener('pointerleave', clearHoveredPrinciple);
+    grid.addEventListener('pointerleave', function (event) {
+      if (event.pointerType === 'touch') return;
+      clearHoveredPrinciple();
+    });
+
+    window.addEventListener('scroll', scheduleTouchActivePrinciple, { passive: true });
+    window.addEventListener('touchmove', scheduleTouchActivePrinciple, { passive: true });
+    window.addEventListener('resize', scheduleTouchActivePrinciple);
+    scheduleTouchActivePrinciple();
+    if (touchHoverQuery.addEventListener) {
+      touchHoverQuery.addEventListener('change', scheduleTouchActivePrinciple);
+    } else {
+      touchHoverQuery.addListener(scheduleTouchActivePrinciple);
+    }
 
     if (reduceMotion || !('IntersectionObserver' in window)) {
       section.classList.add('is-in-view');
@@ -984,7 +1201,7 @@
         section.classList.add('is-in-view');
         observer.unobserve(section);
       });
-    }, { threshold: 0.08, rootMargin: '0px 0px -8% 0px' });
+    }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
 
     observer.observe(section);
   })();

@@ -1378,18 +1378,20 @@
 
 @media (max-width: 768px) {
   .philosophy-story-track {
-    height: auto;
+    height: 220vh;
+    height: 220svh;
   }
 
   .philosophy-story-sticky {
-    position: relative;
-    top: auto;
-    height: auto;
+    position: sticky;
+    top: 64px;
+    height: calc(100vh - 64px);
+    height: calc(100svh - 64px);
   }
 
   .philosophy-story-sticky-inner {
-    height: auto;
-    padding: 56px 24px 32px;
+    height: 100%;
+    padding: clamp(20px, 4svh, 32px) 24px 16px;
   }
 
   .philosophy-story-inner {
@@ -1398,7 +1400,7 @@
 
   .philosophy-story-grid {
     flex-direction: column;
-    gap: 32px;
+    gap: clamp(14px, 2.4svh, 20px);
   }
 
   .philosophy-story-copy {
@@ -1407,7 +1409,14 @@
   }
 
   .philosophy-story-tracker {
-    display: none;
+    display: block;
+    margin-top: 0;
+    padding-top: 12px;
+  }
+
+  .philosophy-story-visual {
+    max-height: 32vh;
+    max-height: 32svh;
   }
 
   .philosophy-story-heading {
@@ -2739,6 +2748,7 @@ body {
   gap: 10px;
   margin-top: 8px;
   padding: 10px 0;
+  border-radius: 999px;
   border-bottom: 1px solid #a68a3e;
   color: #38352e;
   font: 10px/1.3 "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
@@ -4988,6 +4998,7 @@ body {
   background-color: #044b37;
   color: #ffffff;
   border: 1px solid #044b37;
+  border-radius: 999px;
   padding: 13px 24px;
   font-family: "Geist Mono-Regular", "Geist Mono", ui-monospace, monospace;
   font-size: 12px;
@@ -5126,6 +5137,7 @@ body #top.heron-AI-desktop img.image-5 {
   align-items: center;
   gap: 14px;
   padding: 13px 22px;
+  border-radius: 999px;
   background-color: #f3ece0;
   border: 1px solid #8f8474;
   color: #26241f;
@@ -5605,7 +5617,7 @@ body #top.heron-AI-desktop img.image-5 {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(56px, 5.8vw, 86px);
   font-weight: 500;
-  line-height: 1.0;
+  line-height: 1.12;
   letter-spacing: -0.02em;
   color: #1f1d18;
 }
@@ -5712,6 +5724,7 @@ body #top.heron-AI-desktop img.image-5 {
   color: #fcfbf9;
   background-color: #034a36;
   border: 1px solid #034a36;
+  border-radius: 999px;
   padding: 15px 28px;
   cursor: pointer;
   transition: background-color 0.25s ease, transform 0.2s ease;
@@ -5732,6 +5745,7 @@ body #top.heron-AI-desktop img.image-5 {
   color: #26241f;
   background: transparent;
   border: 1px solid #b5ab99;
+  border-radius: 999px;
   padding: 15px 22px;
   cursor: pointer;
   transition: border-color 0.25s ease, background-color 0.25s ease;
@@ -5742,6 +5756,7 @@ body #top.heron-AI-desktop img.image-5 {
   position: absolute;
   inset: -1px;
   border: 1px solid #26241f;
+  border-radius: inherit;
   clip-path: inset(0 100% 0 0);
   transition: clip-path 0.35s cubic-bezier(0.22, 1, 0.36, 1);
   pointer-events: none;
@@ -6094,6 +6109,7 @@ body #top.heron-AI-desktop img.image-5 {
   flex-shrink: 0;
   background: transparent;
   border: 1px solid #cfc6b6;
+  border-radius: 999px;
   padding: 12px 16px;
   font-family: 'Manrope', sans-serif;
   font-size: 11px;
@@ -6929,17 +6945,18 @@ body #top.heron-AI-desktop img.image-5 {
   }
 
   .heron-AI-desktop .hero-and-navigation > .hero-scroll-track {
-    height: auto !important;
+    height: 220vh !important;
+    height: 220svh !important;
   }
 
   .heron-AI-desktop .hero-immersive-wrap {
-    position: relative !important;
-    top: auto !important;
+    position: sticky !important;
+    top: 64px !important;
     display: flex;
     flex-direction: column;
-    height: auto !important;
-    min-height: 100vh;
-    min-height: 100svh;
+    height: calc(100vh - 64px) !important;
+    height: calc(100svh - 64px) !important;
+    min-height: 0;
     padding: 0 24px 28px !important;
     overflow: visible;
   }
@@ -7328,6 +7345,11 @@ body #top.heron-AI-desktop img.image-5 {
   margin-bottom: 24px;
 }
 
+.projects-heading,
+.philosophy-principles-heading {
+  text-transform: none;
+}
+
 .pa-heading {
   color: #F7F5F0;
 }
@@ -7502,6 +7524,7 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .philosophy-principle:hover,
+.philosophy-principle:active,
 .philosophy-principle:focus-within,
 .philosophy-principle.is-hovered {
   background-color: #EFE9DC;
@@ -7509,18 +7532,21 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .philosophy-principle:hover::before,
+.philosophy-principle:active::before,
 .philosophy-principle:focus-within::before,
 .philosophy-principle.is-hovered::before {
   opacity: 1;
 }
 
 .philosophy-principle:hover::after,
+.philosophy-principle:active::after,
 .philosophy-principle:focus-within::after,
 .philosophy-principle.is-hovered::after {
   transform: scaleX(1);
 }
 
 .philosophy-principle:hover .principle-top img,
+.philosophy-principle:active .principle-top img,
 .philosophy-principle:focus-within .principle-top img,
 .philosophy-principle.is-hovered .principle-top img {
   transform: scale(1.06);
@@ -7703,33 +7729,12 @@ body #top.heron-AI-desktop img.image-5 {
   padding-right: 28px;
 }
 
-.studio-footer-logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: #282828;
-  text-decoration: none;
-}
-
-.studio-footer-logo img {
-  display: block;
-  width: 40px;
-  height: 34px;
-  object-fit: contain;
-}
-
-.studio-footer-logo span {
-  font-family: 'Manrope', sans-serif;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-}
-
 .studio-footer-brand p {
-  margin: 20px 0 0;
+  margin: 0;
   color: #6D695F;
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 23px;
+  font-weight: 700;
   line-height: 1.15;
 }
 
@@ -7903,5 +7908,386 @@ body #top.heron-AI-desktop img.image-5 {
 @media (max-width: 360px) {
   .studio-footer-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.word-reveal-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding: 0.12em 0 0.2em;
+  margin: -0.12em 0 -0.2em;
+}
+
+.word-reveal-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(105%);
+  transition:
+    opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--word-reveal-delay, 0ms);
+}
+
+.hero-line--roman .word-reveal-mask,
+.hero-line--italic em .word-reveal-mask {
+  background-image: inherit;
+  background-position: inherit;
+  background-size: inherit;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: inherit;
+}
+
+.hero-line--roman .word-reveal-word,
+.hero-line--italic em .word-reveal-word {
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: inherit;
+  background-position: inherit;
+  background-size: inherit;
+  animation: inherit;
+}
+
+.word-reveal.is-word-revealed .word-reveal-word {
+  opacity: 1;
+  transform: translateY(0%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word-reveal-word {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    transition-delay: 0ms;
+  }
+}
+
+@media (max-width: 768px) {
+  .heron-AI-desktop .hero-scroll-track {
+    height: 220vh !important;
+    height: 220svh !important;
+  }
+
+  .heron-AI-desktop .hero-immersive-wrap {
+    position: sticky !important;
+    top: 0 !important;
+    display: flex;
+    min-height: 100vh;
+    min-height: 100svh;
+    height: 100vh !important;
+    height: 100svh !important;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 68px 24px 24px !important;
+    box-sizing: border-box;
+  }
+
+  .heron-AI-desktop .hero-right {
+    width: 100%;
+    height: 36vh;
+    height: 36svh;
+    max-height: 280px;
+    flex: 0 0 auto;
+    aspect-ratio: auto;
+    margin: 0;
+  }
+
+  .heron-AI-desktop .hero-transform-stage {
+    width: 100%;
+    height: 100%;
+    max-height: 280px;
+    aspect-ratio: auto;
+  }
+
+  .heron-AI-desktop .hero-left {
+    width: 100%;
+    min-height: 0;
+    flex: 1 1 auto;
+    justify-content: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .heron-AI-desktop .hero-kicker {
+    margin-bottom: 8px;
+    font-size: 8px;
+    letter-spacing: 0.1em;
+  }
+
+  .heron-AI-desktop .hero-editorial-title {
+    margin-bottom: 8px;
+    font-size: clamp(2rem, 8.5vw, 2.6rem) !important;
+    line-height: 1.04;
+  }
+
+  .heron-AI-desktop .hero-editorial-subtitle {
+    margin-bottom: 12px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .heron-AI-desktop .hero-cta-row {
+    align-items: stretch;
+    gap: 10px;
+    margin-bottom: 0;
+  }
+
+  .heron-AI-desktop .hero-cta-row button {
+    width: 100%;
+    min-height: 40px;
+    padding: 10px 14px;
+    font-size: 10px;
+  }
+
+  .hero-nav-links {
+    position: fixed !important;
+    top: 64px;
+    right: 0;
+    left: 0;
+    z-index: 1001;
+    display: none !important;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 24px;
+    border: 0;
+    border-bottom: 1px solid rgba(42, 41, 39, 0.12);
+    background: #F6F3EC;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links {
+    display: flex !important;
+    flex-direction: column;
+  }
+
+  .hero-navigation-glass .nav-link {
+    justify-content: flex-start;
+    min-height: 52px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(42, 41, 39, 0.08);
+    text-align: left;
+    opacity: 1;
+  }
+
+  .hero-navigation-glass .nav-link:last-child {
+    border-bottom: 0;
+  }
+
+  .pa-stack {
+    gap: 20px;
+    padding-bottom: 0;
+  }
+
+  #philosophyStack .pa-stack-card {
+    position: relative !important;
+    top: auto !important;
+    z-index: auto !important;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 24px 20px;
+    grid-template-rows: 48px auto;
+    box-shadow: none;
+  }
+
+  #philosophyStack .pa-card-body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 220px;
+    gap: 18px;
+  }
+
+  #philosophyStack .pa-card-text {
+    justify-content: flex-start;
+    gap: 16px;
+    padding-top: 0;
+  }
+
+  #philosophyStack .pa-icon-tile {
+    width: 100%;
+    height: 220px;
+    min-height: 0;
+    padding: 26px 12px 12px;
+  }
+
+  #philosophyStack .pa-icon-tile img {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .philosophy-story-track {
+    height: auto;
+    min-height: 0;
+  }
+
+  .philosophy-story-sticky {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 0;
+  }
+
+  .philosophy-story-sticky-inner {
+    height: auto;
+    padding: 32px 24px 36px;
+  }
+
+  .philosophy-story-grid {
+    flex: 0 0 auto;
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .philosophy-story-visual {
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+    max-height: none;
+    flex: 0 0 260px;
+    aspect-ratio: auto;
+  }
+
+  .philosophy-story-tracker {
+    display: block;
+    margin-top: 0;
+    padding-top: 16px;
+  }
+
+  .philosophy-story-stages {
+    gap: 4px;
+  }
+
+  .philosophy-story-stages button {
+    flex: 1 1 0;
+    gap: 4px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  .studio-footer-column a,
+  .studio-footer-meta a {
+    display: flex;
+    width: 100%;
+    min-height: 44px;
+    align-items: center;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .studio-footer-column a:hover,
+  .studio-footer-column a:active,
+  .studio-footer-column a:focus-visible,
+  .studio-footer-meta a:hover,
+  .studio-footer-meta a:active,
+  .studio-footer-meta a:focus-visible {
+    color: #8C6D37;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+.philosophy-principle:focus-visible {
+  outline: 2px solid #A68A3E;
+  outline-offset: -2px;
+}
+
+@media (hover: none) {
+  .philosophy-principle:active,
+  .philosophy-principle:focus-visible,
+  .philosophy-principle.is-hovered {
+    background-color: #EFE9DC;
+    opacity: 1;
+  }
+
+  .philosophy-principle:active::before,
+  .philosophy-principle:focus-visible::before,
+  .philosophy-principle.is-hovered::before {
+    opacity: 1;
+  }
+
+  .philosophy-principle:active::after,
+  .philosophy-principle:focus-visible::after,
+  .philosophy-principle.is-hovered::after {
+    transform: scaleX(1);
+  }
+
+  .philosophy-principle:active .principle-top img,
+  .philosophy-principle:focus-visible .principle-top img,
+  .philosophy-principle.is-hovered .principle-top img {
+    transform: scale(1.06);
+    filter: sepia(0.2) saturate(1.15);
+  }
+
+  .project-category-card {
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+  }
+
+  .project-category-card:active,
+  .project-category-card:focus-visible,
+  .project-category-card.is-touch-active {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(58, 46, 26, 0.14);
+  }
+
+  .project-category-card:active .project-category-media img.is-loaded,
+  .project-category-card:focus-visible .project-category-media img.is-loaded,
+  .project-category-card.is-touch-active .project-category-media img.is-loaded,
+  .project-photo-card:active .project-photo-media img.is-loaded,
+  .project-photo-card:focus-visible .project-photo-media img.is-loaded,
+  .project-photo-card.is-touch-active .project-photo-media img.is-loaded {
+    filter: sepia(0.08) saturate(1.04) contrast(0.98);
+    transform: scale(1.04);
+  }
+
+  .project-category-card:active .project-category-overlay,
+  .project-category-card:focus-visible .project-category-overlay,
+  .project-category-card.is-touch-active .project-category-overlay {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .project-category-card:active .project-category-banner-cta,
+  .project-category-card:focus-visible .project-category-banner-cta,
+  .project-category-card.is-touch-active .project-category-banner-cta {
+    gap: 15px;
+    color: #A68A3E;
+  }
+
+  .project-photo-card:active,
+  .project-photo-card:focus-visible,
+  .project-photo-card.is-touch-active {
+    transform: translateY(-3px);
+  }
+
+  .project-category-media::after,
+  .project-photo-media::after {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: radial-gradient(circle at 50% 0%, rgba(166, 138, 62, 0.2), transparent 70%);
+    content: '';
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+
+  .project-category-card:active .project-category-media::after,
+  .project-category-card:focus-visible .project-category-media::after,
+  .project-category-card.is-touch-active .project-category-media::after,
+  .project-photo-card:active .project-photo-media::after,
+  .project-photo-card:focus-visible .project-photo-media::after,
+  .project-photo-card.is-touch-active .project-photo-media::after {
+    opacity: 1;
   }
 }
