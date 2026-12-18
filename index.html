@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="globals.css">
 <link rel="stylesheet" href="styleguide.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="material-associations.css">
+<link rel="stylesheet" href="philosophy-wireframe.css">
 </head>
 <body>
 <div class="heron-AI-desktop" id="top"><div class="hero-and-navigation">
@@ -164,37 +166,69 @@
   </div>
 </section>
 <section class="philosophy-story-section" id="studio" aria-label="About Mittti Oak">
-  <div class="philosophy-story-track">
-    <div class="philosophy-story-sticky">
-      <div class="philosophy-story-sticky-inner">
-        <div class="philosophy-story-grid">
-          <div class="philosophy-story-copy">
-            <div class="philosophy-story-eyebrow">ABOUT MITTTI OAK</div>
-            <h2 class="philosophy-story-heading">A home should be more than beautiful. It should feel right.</h2>
-            <div class="philosophy-story-body">
-              <p>At Mittti Oak, we believe great design begins with understanding people: the way they live, the spaces they need, the details they appreciate and the moments they create.</p>
-            </div>
-          </div>
-          <div class="philosophy-story-visual">
-            <img class="philosophy-story-fallback" src="img/image-2.jpg" alt="Architectural study of a light-filled courtyard home" loading="lazy" />
-            <div class="philosophy-story-model-view" role="img" aria-label="Interactive 3D model of a contemporary architectural courtyard house">
-              <canvas class="philosophy-story-model-canvas" aria-hidden="true"></canvas>
-            </div>
-          </div>
-        </div>
-        <div class="philosophy-story-tracker" role="group" aria-label="Architectural study stages">
-          <div class="philosophy-story-stages">
-            <button type="button" data-story-stage="0" aria-current="step"><span>01</span> Sketch</button>
-            <button type="button" data-story-stage="1"><span>02</span> Model</button>
-            <button type="button" data-story-stage="2"><span>03</span> Materials</button>
-            <button type="button" data-story-stage="3"><span>04</span> Light</button>
-          </div>
-          <div class="philosophy-story-progress" role="progressbar" aria-label="Architectural study progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-            <span></span>
-          </div>
-        </div>
+  <div class="philosophy-story-grid">
+    <div class="philosophy-story-copy">
+      <div class="philosophy-story-eyebrow">ABOUT MITTTI OAK</div>
+      <h2 class="philosophy-story-heading">A home should be more than beautiful. It should feel right.</h2>
+      <div class="philosophy-story-body">
+        <p>At Mittti Oak, we believe great design begins with understanding people: the way they live, the spaces they need, the details they appreciate and the moments they create.</p>
       </div>
     </div>
+    <div class="philosophy-story-visual">
+      <svg class="architectural-elevation" viewBox="0 0 420 380" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="architecturalElevationTitle architecturalElevationDescription" preserveAspectRatio="xMidYMid meet">
+        <title id="architecturalElevationTitle">Arched doorway architectural elevation</title>
+        <desc id="architecturalElevationDescription">A symmetric arched doorway over a subtle architectural floorplan grid with baseline, dimension ticks, and door-swing arc.</desc>
+        <g class="architectural-elevation__grid" stroke="#2C2C2C" stroke-opacity="0.12" stroke-width="1">
+          <path d="M56 88H364"/>
+          <path d="M56 136H364"/>
+          <path d="M56 184H364"/>
+          <path d="M56 232H364"/>
+          <path d="M56 276H364"/>
+          <path d="M70 62V322"/>
+          <path d="M120 62V322"/>
+          <path d="M170 62V322"/>
+          <path d="M210 62V322"/>
+          <path d="M250 62V322"/>
+          <path d="M300 62V322"/>
+          <path d="M350 62V322"/>
+          <path d="M40 300H380"/>
+          <path d="M70 300V336"/>
+          <path d="M350 300V336"/>
+          <path d="M62 328L78 336"/>
+          <path d="M342 336L358 328"/>
+        </g>
+        <g class="architectural-elevation__doorway" stroke="#2C2C2C" stroke-opacity="0.6" stroke-width="1.25">
+          <path class="architectural-elevation__outer-arch" d="M120 300V205A90 90 0 0 1 300 205V300"/>
+          <path class="architectural-elevation__inner-arch" d="M140 300V210A70 70 0 0 1 280 210V300"/>
+          <path class="architectural-elevation__threshold" d="M110 300H310"/>
+          <path class="architectural-elevation__door-swing" d="M210 300A80 80 0 0 1 290 220" stroke-dasharray="4 4" stroke-opacity="0.35"/>
+        </g>
+        <g class="architectural-elevation__detail" stroke="#2C2C2C" stroke-opacity="0.25" stroke-width="1">
+          <path d="M202 115H218"/>
+          <path d="M210 107V123"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="philosophy-story-stats" role="group" aria-label="Mittti Oak practice highlights">
+    <ul class="philosophy-story-stats-list">
+      <li class="philosophy-story-stat">
+        <strong>145+</strong>
+        <span>PROJECTS DELIVERED</span>
+      </li>
+      <li class="philosophy-story-stat">
+        <strong>21</strong>
+        <span>YEARS OF PRACTICE</span>
+      </li>
+      <li class="philosophy-story-stat">
+        <strong>36</strong>
+        <span>DESIGN HONORS</span>
+      </li>
+      <li class="philosophy-story-stat">
+        <strong>14</strong>
+        <span>COUNTRIES SERVED</span>
+      </li>
+    </ul>
   </div>
 </section>
 <section class="editorial-strip" aria-label="Architectural Introduction">
@@ -399,6 +433,161 @@
   </div>
 </section>
 
+<section class="material-associations" id="material-associations" aria-labelledby="materialAssociationsHeading">
+  <div class="material-associations-inner">
+    <header class="material-associations-header">
+      <h2 class="material-associations-heading" id="materialAssociationsHeading">OUR MATERIAL ASSOCIATIONS</h2>
+      <p class="material-associations-subtitle">Carefully selected materials. Trusted names. Thoughtful design.</p>
+    </header>
+    <ul class="material-associations-list">
+      <li class="material-associations-row">
+        <h3 class="material-associations-category">WOOD &amp; BOARDS</h3>
+        <div class="material-associations-marquee" aria-label="Wood and boards brand logos">
+          <div class="material-associations-marquee-track">
+            <div class="material-associations-marquee-group" role="group" aria-label="Wood and boards brands">
+              <img src="img/logos/centuryply.svg" alt="CenturyPly" loading="lazy" />
+              <img src="img/logos/Greenply.svg" alt="Greenply" loading="lazy" />
+              <img src="img/logos/Archidply.png" alt="Archidply" loading="lazy" />
+              <img src="img/logos/action%20tesa.png" alt="Action TESA" loading="lazy" />
+              <img src="img/logos/E3%20Group.jpeg" alt="E3 Group" loading="lazy" />
+            </div>
+            <div class="material-associations-marquee-group" aria-hidden="true">
+              <img src="img/logos/centuryply.svg" alt="" loading="lazy" />
+              <img src="img/logos/Greenply.svg" alt="" loading="lazy" />
+              <img src="img/logos/Archidply.png" alt="" loading="lazy" />
+              <img src="img/logos/action%20tesa.png" alt="" loading="lazy" />
+              <img src="img/logos/E3%20Group.jpeg" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="material-associations-row">
+        <h3 class="material-associations-category">SURFACES &amp; FINISHES</h3>
+        <div class="material-associations-marquee" aria-label="Surfaces and finishes brand logos">
+          <div class="material-associations-marquee-track">
+            <div class="material-associations-marquee-group" role="group" aria-label="Surfaces and finishes brands">
+              <img src="img/logos/Greenlam.png" alt="Greenlam" loading="lazy" />
+              <img src="img/logos/Merino.png" alt="Merino" loading="lazy" />
+              <img src="img/logos/Royale%20Touche.png" alt="Royale Touche" loading="lazy" />
+              <img src="img/logos/Stylam.png" alt="Stylam" loading="lazy" />
+              <img src="img/logos/Fundermax.png" alt="Fundermax" loading="lazy" />
+              <img src="img/logos/Euro%20Pratik.jpg" alt="Euro Pratik" loading="lazy" />
+              <img src="img/logos/ICA%20Pidilite.svg" alt="ICA Pidilite" loading="lazy" />
+              <img src="img/logos/REHAU.png" alt="REHAU" loading="lazy" />
+            </div>
+            <div class="material-associations-marquee-group" aria-hidden="true">
+              <img src="img/logos/Greenlam.png" alt="" loading="lazy" />
+              <img src="img/logos/Merino.png" alt="" loading="lazy" />
+              <img src="img/logos/Royale%20Touche.png" alt="" loading="lazy" />
+              <img src="img/logos/Stylam.png" alt="" loading="lazy" />
+              <img src="img/logos/Fundermax.png" alt="" loading="lazy" />
+              <img src="img/logos/Euro%20Pratik.jpg" alt="" loading="lazy" />
+              <img src="img/logos/ICA%20Pidilite.svg" alt="" loading="lazy" />
+              <img src="img/logos/REHAU.png" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="material-associations-row">
+        <h3 class="material-associations-category">HARDWARE &amp; FITTINGS</h3>
+        <div class="material-associations-marquee" aria-label="Hardware and fittings brand logos">
+          <div class="material-associations-marquee-track">
+            <div class="material-associations-marquee-group" role="group" aria-label="Hardware and fittings brands">
+              <img src="img/logos/H%C3%A4fele.png" alt="Häfele" loading="lazy" />
+              <img src="img/logos/Hettich.svg" alt="Hettich" loading="lazy" />
+              <img src="img/logos/Blum.svg" alt="Blum" loading="lazy" />
+            </div>
+            <div class="material-associations-marquee-group" aria-hidden="true">
+              <img src="img/logos/H%C3%A4fele.png" alt="" loading="lazy" />
+              <img src="img/logos/Hettich.svg" alt="" loading="lazy" />
+              <img src="img/logos/Blum.svg" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="material-associations-row">
+        <h3 class="material-associations-category">TILES &amp; STONE</h3>
+        <div class="material-associations-marquee" aria-label="Tiles and stone brand logos">
+          <div class="material-associations-marquee-track">
+            <div class="material-associations-marquee-group" role="group" aria-label="Tiles and stone brands">
+              <img src="img/logos/Kajaria.svg" alt="Kajaria" loading="lazy" />
+              <img src="img/logos/Somany.svg" alt="Somany" loading="lazy" />
+              <img src="img/logos/Simpolo.png" alt="Simpolo" loading="lazy" />
+              <img src="img/logos/RAK%20Ceramics.svg" alt="RAK Ceramics" loading="lazy" />
+              <img src="img/logos/Pacific%20Surfaces.png" alt="Pacific Surfaces" loading="lazy" />
+            </div>
+            <div class="material-associations-marquee-group" aria-hidden="true">
+              <img src="img/logos/Kajaria.svg" alt="" loading="lazy" />
+              <img src="img/logos/Somany.svg" alt="" loading="lazy" />
+              <img src="img/logos/Simpolo.png" alt="" loading="lazy" />
+              <img src="img/logos/RAK%20Ceramics.svg" alt="" loading="lazy" />
+              <img src="img/logos/Pacific%20Surfaces.png" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="material-associations-row">
+        <h3 class="material-associations-category">BATH &amp; SANITARY</h3>
+        <div class="material-associations-marquee" aria-label="Bath and sanitary brand logos">
+          <div class="material-associations-marquee-track">
+            <div class="material-associations-marquee-group" role="group" aria-label="Bath and sanitary brands">
+              <img src="img/logos/Jaquar.svg" alt="Jaquar" loading="lazy" />
+              <img src="img/logos/kohler.svg" alt="Kohler" loading="lazy" />
+              <img src="img/logos/grohe.svg" alt="Grohe" loading="lazy" />
+              <img src="img/logos/cera.jpeg" alt="CERA" loading="lazy" />
+              <img src="img/logos/hindware.svg" alt="Hindware" loading="lazy" />
+              <img src="img/logos/hansgrohe.svg" alt="Hansgrohe" loading="lazy" />
+            </div>
+            <div class="material-associations-marquee-group" aria-hidden="true">
+              <img src="img/logos/Jaquar.svg" alt="" loading="lazy" />
+              <img src="img/logos/kohler.svg" alt="" loading="lazy" />
+              <img src="img/logos/grohe.svg" alt="" loading="lazy" />
+              <img src="img/logos/cera.jpeg" alt="" loading="lazy" />
+              <img src="img/logos/hindware.svg" alt="" loading="lazy" />
+              <img src="img/logos/hansgrohe.svg" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="material-associations-row">
+        <h3 class="material-associations-category">LIGHTING &amp; ELECTRICAL</h3>
+        <div class="material-associations-marquee" aria-label="Lighting and electrical brand logos">
+          <div class="material-associations-marquee-track">
+            <div class="material-associations-marquee-group" role="group" aria-label="Lighting and electrical brands">
+              <img src="img/logos/philips.svg" alt="Philips" loading="lazy" />
+              <img src="img/logos/wipro.svg" alt="Wipro" loading="lazy" />
+              <img src="img/logos/havells.svg" alt="Havells" loading="lazy" />
+            </div>
+            <div class="material-associations-marquee-group" aria-hidden="true">
+              <img src="img/logos/philips.svg" alt="" loading="lazy" />
+              <img src="img/logos/wipro.svg" alt="" loading="lazy" />
+              <img src="img/logos/havells.svg" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="material-associations-row">
+        <h3 class="material-associations-category">PAINTS &amp; WALL FINISHES</h3>
+        <div class="material-associations-marquee" aria-label="Paints and wall finishes brand logos">
+          <div class="material-associations-marquee-track">
+            <div class="material-associations-marquee-group" role="group" aria-label="Paints and wall finishes brands">
+              <img src="img/logos/asian%20paints.svg" alt="Asian Paints" loading="lazy" />
+              <img src="img/logos/berger.png" alt="Berger" loading="lazy" />
+              <img src="img/logos/dulux.jpg" alt="Dulux" loading="lazy" />
+            </div>
+            <div class="material-associations-marquee-group" aria-hidden="true">
+              <img src="img/logos/asian%20paints.svg" alt="" loading="lazy" />
+              <img src="img/logos/berger.png" alt="" loading="lazy" />
+              <img src="img/logos/dulux.jpg" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <div class="material-associations-divider" aria-hidden="true"></div>
+  </div>
+</section>
+
 <!-- Lightbox Modal -->
 <div class="projects-lightbox" id="projectsLightbox" hidden role="dialog" aria-modal="true" aria-label="Project image preview">
   <button type="button" class="projects-lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
@@ -462,6 +651,7 @@
   </div>
 </footer></div>
 <script src="projects.js"></script>
+<script src="material-associations.js"></script>
 <div class="consultation-modal" id="consultationModal" hidden role="dialog" aria-modal="true" aria-labelledby="consultationModalTitle">
   <div class="consultation-dialog">
     <div class="consultation-dialog-header">
@@ -704,7 +894,7 @@
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="hero-webgl.js"></script>
-<script src="philosophy-3d.js"></script>
+<script src="philosophy-wireframe.js"></script>
 <script src="consultation.js"></script>
 <script>
   (function () {
@@ -722,208 +912,6 @@
     }
     fitDesktop();
     window.addEventListener('resize', fitDesktop);
-  })();
-</script>
-<script>
-  (function () {
-    var track = document.querySelector('.philosophy-story-track');
-    if (!track) return;
-
-    var progressBar = track.querySelector('.philosophy-story-progress');
-    var stageButtons = track.querySelectorAll('[data-story-stage]');
-    var storyTrigger = null;
-    var fallbackUpdate = null;
-    var resizeTimer = null;
-    var mobileQuery = window.matchMedia('(max-width: 768px)');
-    var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-    var mobileCycleFrame = 0;
-    var visibilityFrame = 0;
-    var mobileCycleActive = false;
-    var mobileCycleStartedAt = 0;
-    var mobileCyclePauseUntil = 0;
-    var mobileCycleLastProgress = -1;
-    var mobileCycleLegDuration = 24000;
-
-    function clamp(value) {
-      return Math.max(0, Math.min(1, value));
-    }
-
-    function setProgress(progress) {
-      var value = clamp(progress);
-      var activeStage = Math.min(3, Math.floor(value * 4));
-
-      if (typeof window.updatePhilosophyModel === 'function') {
-        window.updatePhilosophyModel(value);
-      }
-      progressBar.firstElementChild.style.transform = 'scaleX(' + value + ')';
-      progressBar.setAttribute('aria-valuenow', String(Math.round(value * 100)));
-
-      for (var i = 0; i < stageButtons.length; i++) {
-        if (i === activeStage) {
-          stageButtons[i].setAttribute('aria-current', 'step');
-        } else {
-          stageButtons[i].removeAttribute('aria-current');
-        }
-      }
-    }
-
-    function stopMobileCycle() {
-      mobileCycleActive = false;
-      if (mobileCycleFrame) {
-        window.cancelAnimationFrame(mobileCycleFrame);
-        mobileCycleFrame = 0;
-      }
-    }
-
-    function animateMobileCycle(timestamp) {
-      mobileCycleFrame = 0;
-      if (!mobileCycleActive || !mobileQuery.matches || reduceMotionQuery.matches) return;
-
-      if (timestamp >= mobileCyclePauseUntil) {
-        var phase = ((timestamp - mobileCycleStartedAt) / mobileCycleLegDuration) % 2;
-        var progress = phase <= 1 ? phase : 2 - phase;
-        if (Math.abs(progress - mobileCycleLastProgress) >= 0.001) {
-          setProgress(progress);
-          mobileCycleLastProgress = progress;
-        }
-      }
-
-      mobileCycleFrame = window.requestAnimationFrame(animateMobileCycle);
-    }
-
-    function updateMobileStoryVisibility() {
-      if (!mobileQuery.matches || reduceMotionQuery.matches) {
-        stopMobileCycle();
-        return;
-      }
-
-      var bounds = track.getBoundingClientRect();
-      var visible = bounds.bottom > 0 && bounds.top < window.innerHeight - 40;
-      if (!visible) {
-        stopMobileCycle();
-        return;
-      }
-
-      if (!mobileCycleActive) {
-        mobileCycleActive = true;
-        mobileCycleStartedAt = performance.now();
-        mobileCycleLastProgress = -1;
-      }
-      if (!mobileCycleFrame) {
-        mobileCycleFrame = window.requestAnimationFrame(animateMobileCycle);
-      }
-    }
-
-    function scheduleMobileStoryVisibility() {
-      if (visibilityFrame) return;
-      visibilityFrame = window.requestAnimationFrame(function () {
-        visibilityFrame = 0;
-        updateMobileStoryVisibility();
-      });
-    }
-
-    function setupScrollStages() {
-      if (typeof window.resizePhilosophyModel === 'function') {
-        window.resizePhilosophyModel();
-      }
-
-      if (storyTrigger) {
-        storyTrigger.kill();
-        storyTrigger = null;
-      }
-
-      if (fallbackUpdate) {
-        window.removeEventListener('scroll', fallbackUpdate);
-        window.removeEventListener('touchmove', fallbackUpdate);
-        window.removeEventListener('resize', fallbackUpdate);
-        fallbackUpdate = null;
-      }
-
-      var reduceMotion = reduceMotionQuery.matches;
-      if (mobileQuery.matches) {
-        scheduleMobileStoryVisibility();
-        return;
-      }
-
-      if (typeof ScrollTrigger === 'undefined') {
-        if (reduceMotion) {
-          setProgress(0.9);
-          return;
-        }
-
-        fallbackUpdate = function () {
-          var trackTop = window.scrollY + track.getBoundingClientRect().top;
-          var travel = Math.max(1, track.offsetHeight - window.innerHeight);
-          setProgress(clamp((window.scrollY - trackTop) / travel));
-        };
-        window.addEventListener('scroll', fallbackUpdate, { passive: true });
-        window.addEventListener('touchmove', fallbackUpdate, { passive: true });
-        window.addEventListener('resize', fallbackUpdate);
-        fallbackUpdate();
-        return;
-      }
-
-      setProgress(0);
-      storyTrigger = ScrollTrigger.create({
-        trigger: track,
-        start: 'top top',
-        end: 'bottom bottom',
-        onUpdate: function (self) {
-          setProgress(self.progress);
-        },
-        onRefresh: function (self) {
-          setProgress(self.progress);
-        }
-      });
-
-    }
-
-    for (var i = 0; i < stageButtons.length; i++) {
-      stageButtons[i].addEventListener('click', function () {
-        var stage = Number(this.getAttribute('data-story-stage'));
-        var targetProgress = (stage + 0.02) / 4;
-        if (mobileQuery.matches) {
-          updateMobileStoryVisibility();
-          setProgress(targetProgress);
-          var now = performance.now();
-          mobileCycleStartedAt = now - targetProgress * mobileCycleLegDuration;
-          mobileCyclePauseUntil = now + 8000;
-          mobileCycleLastProgress = targetProgress;
-          return;
-        }
-        if (!storyTrigger) {
-          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            setProgress(targetProgress);
-            return;
-          }
-          var trackTop = window.scrollY + track.getBoundingClientRect().top;
-          var travel = Math.max(1, track.offsetHeight - window.innerHeight);
-          window.scrollTo({
-            top: trackTop + travel * targetProgress,
-            behavior: 'smooth'
-          });
-          return;
-        }
-        window.scrollTo({
-          top: storyTrigger.start + (storyTrigger.end - storyTrigger.start) * targetProgress,
-          behavior: 'smooth'
-        });
-      });
-    }
-
-    setupScrollStages();
-    window.addEventListener('scroll', scheduleMobileStoryVisibility, { passive: true });
-    window.addEventListener('touchmove', scheduleMobileStoryVisibility, { passive: true });
-    window.addEventListener('resize', scheduleMobileStoryVisibility);
-    if (reduceMotionQuery.addEventListener) {
-      reduceMotionQuery.addEventListener('change', scheduleMobileStoryVisibility);
-    } else {
-      reduceMotionQuery.addListener(scheduleMobileStoryVisibility);
-    }
-    window.addEventListener('resize', function () {
-      window.clearTimeout(resizeTimer);
-      resizeTimer = window.setTimeout(setupScrollStages, 120);
-    });
   })();
 </script>
 <script>
