@@ -11,7 +11,6 @@
 <link rel="stylesheet" href="styleguide.css">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="material-associations.css">
-<link rel="stylesheet" href="philosophy-wireframe.css">
 </head>
 <body>
 <div class="heron-AI-desktop" id="top"><div class="hero-and-navigation">
@@ -175,39 +174,10 @@
       </div>
     </div>
     <div class="philosophy-story-visual">
-      <svg class="architectural-elevation" viewBox="0 0 420 380" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="architecturalElevationTitle architecturalElevationDescription" preserveAspectRatio="xMidYMid meet">
-        <title id="architecturalElevationTitle">Arched doorway architectural elevation</title>
-        <desc id="architecturalElevationDescription">A symmetric arched doorway over a subtle architectural floorplan grid with baseline, dimension ticks, and door-swing arc.</desc>
-        <g class="architectural-elevation__grid" stroke="#2C2C2C" stroke-opacity="0.12" stroke-width="1">
-          <path d="M56 88H364"/>
-          <path d="M56 136H364"/>
-          <path d="M56 184H364"/>
-          <path d="M56 232H364"/>
-          <path d="M56 276H364"/>
-          <path d="M70 62V322"/>
-          <path d="M120 62V322"/>
-          <path d="M170 62V322"/>
-          <path d="M210 62V322"/>
-          <path d="M250 62V322"/>
-          <path d="M300 62V322"/>
-          <path d="M350 62V322"/>
-          <path d="M40 300H380"/>
-          <path d="M70 300V336"/>
-          <path d="M350 300V336"/>
-          <path d="M62 328L78 336"/>
-          <path d="M342 336L358 328"/>
-        </g>
-        <g class="architectural-elevation__doorway" stroke="#2C2C2C" stroke-opacity="0.6" stroke-width="1.25">
-          <path class="architectural-elevation__outer-arch" d="M120 300V205A90 90 0 0 1 300 205V300"/>
-          <path class="architectural-elevation__inner-arch" d="M140 300V210A70 70 0 0 1 280 210V300"/>
-          <path class="architectural-elevation__threshold" d="M110 300H310"/>
-          <path class="architectural-elevation__door-swing" d="M210 300A80 80 0 0 1 290 220" stroke-dasharray="4 4" stroke-opacity="0.35"/>
-        </g>
-        <g class="architectural-elevation__detail" stroke="#2C2C2C" stroke-opacity="0.25" stroke-width="1">
-          <path d="M202 115H218"/>
-          <path d="M210 107V123"/>
-        </g>
-      </svg>
+      <img class="philosophy-story-fallback" src="img/image-2.jpg" alt="Architectural study of a light-filled courtyard home" loading="lazy" />
+      <div class="philosophy-story-model-view" role="img" aria-label="Interactive 3D model of a contemporary architectural courtyard house">
+        <canvas class="philosophy-story-model-canvas" aria-hidden="true"></canvas>
+      </div>
     </div>
   </div>
   <div class="philosophy-story-stats" role="group" aria-label="Mittti Oak practice highlights">
@@ -894,7 +864,7 @@
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="hero-webgl.js"></script>
-<script src="philosophy-wireframe.js"></script>
+<script src="philosophy-3d.js"></script>
 <script src="consultation.js"></script>
 <script>
   (function () {
