@@ -103,6 +103,40 @@
   transition: filter 0.3s ease, opacity 0.3s ease;
 }
 
+.material-associations-marquee img[src*="centuryply.svg"] { aspect-ratio: 2000 / 1024; }
+.material-associations-marquee img[src*="Greenply.svg"] { aspect-ratio: 155 / 97; }
+.material-associations-marquee img[src*="Archidply.png"] { aspect-ratio: 195 / 67; }
+.material-associations-marquee img[src*="action%20tesa.png"] { aspect-ratio: 2139 / 832; }
+.material-associations-marquee img[src*="E3%20Group.jpeg"] { aspect-ratio: 400 / 400; }
+.material-associations-marquee img[src*="Greenlam.png"] { aspect-ratio: 90 / 118; }
+.material-associations-marquee img[src*="Merino.png"] { aspect-ratio: 65 / 53; }
+.material-associations-marquee img[src*="Royale%20Touche.png"] { aspect-ratio: 400 / 50; }
+.material-associations-marquee img[src*="Stylam.png"] { aspect-ratio: 1746 / 987; }
+.material-associations-marquee img[src*="Fundermax.png"] { aspect-ratio: 1033 / 221; }
+.material-associations-marquee img[src*="Euro%20Pratik.jpg"] { aspect-ratio: 512 / 512; }
+.material-associations-marquee img[src*="ICA%20Pidilite.svg"] { aspect-ratio: 1310.118 / 698.975; }
+.material-associations-marquee img[src*="REHAU.png"] { aspect-ratio: 180 / 180; }
+.material-associations-marquee img[src*="H%C3%A4fele.png"] { aspect-ratio: 150 / 24; }
+.material-associations-marquee img[src*="Hettich.svg"] { aspect-ratio: 145.09088 / 90.501389; }
+.material-associations-marquee img[src*="Blum.svg"] { aspect-ratio: 100 / 50; }
+.material-associations-marquee img[src*="Kajaria.svg"] { aspect-ratio: 158 / 42; }
+.material-associations-marquee img[src*="Somany.svg"] { aspect-ratio: 140 / 23; }
+.material-associations-marquee img[src*="Simpolo.png"] { aspect-ratio: 400 / 252; }
+.material-associations-marquee img[src*="RAK%20Ceramics.svg"] { aspect-ratio: 90.170119 / 52.096457; }
+.material-associations-marquee img[src*="Pacific%20Surfaces.png"] { aspect-ratio: 384 / 85; }
+.material-associations-marquee img[src*="Jaquar.svg"] { aspect-ratio: 163 / 60; }
+.material-associations-marquee img[src*="kohler.svg"] { aspect-ratio: 211.1 / 65; }
+.material-associations-marquee img[src*="grohe.svg"] { aspect-ratio: 138 / 106; }
+.material-associations-marquee img[src*="cera.jpeg"] { aspect-ratio: 400 / 400; }
+.material-associations-marquee img[src*="hindware.svg"] { aspect-ratio: 198 / 44; }
+.material-associations-marquee img[src*="hansgrohe.svg"] { aspect-ratio: 826.78 / 127.2; }
+.material-associations-marquee img[src*="philips.svg"] { aspect-ratio: 350.6 / 64; }
+.material-associations-marquee img[src*="wipro.svg"] { aspect-ratio: 172 / 76; }
+.material-associations-marquee img[src*="havells.svg"] { aspect-ratio: 300 / 198; }
+.material-associations-marquee img[src*="asian%20paints.svg"] { aspect-ratio: 284.37305 / 51.586533; }
+.material-associations-marquee img[src*="berger.png"] { aspect-ratio: 256 / 175; }
+.material-associations-marquee img[src*="dulux.jpg"] { aspect-ratio: 736 / 736; }
+
 .material-associations-marquee img:hover {
   filter: grayscale(0);
   opacity: 1;

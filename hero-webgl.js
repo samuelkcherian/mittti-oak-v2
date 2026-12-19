@@ -47,8 +47,8 @@
     if (loaded === 2) initScene();
   }
 
-  texSketch = loader.load('img/image-25.png', onTexLoaded);
-  texReal = loader.load('img/tv-hall-realistic.jpg', onTexLoaded);
+  texSketch = loader.load('img/image-25.webp', onTexLoaded);
+  texReal = loader.load('img/tv-hall-realistic.webp', onTexLoaded);
 
   function initScene() {
     texSketch.minFilter = THREE.LinearFilter;

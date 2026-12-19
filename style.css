@@ -6,7 +6,7 @@
   width: 100%;
   max-width: 1440px;
   margin: 0 auto;
-  background-image: url(./img/heron-AI-desktop-homepage.jpg);
+  background-image: url(./img/heron-AI-desktop-homepage.webp);
   background-size: cover;
   background-position: 50% 50%;
 }
@@ -16,7 +16,7 @@
   align-self: stretch;
   width: 100%;
   height: 1071px;
-  background-image: url(./img/hero-and-navigation.png);
+  background-image: url(./img/hero-and-navigation.webp);
   background-size: cover;
   background-position: 50% 50%;
 }
@@ -372,7 +372,7 @@
   position: relative;
   width: 1440px;
   height: 743px;
-  background-image: url(./img/problems.png);
+  background-image: url(./img/problems.webp);
   background-size: cover;
   background-position: 50% 50%;
 }
@@ -1363,7 +1363,7 @@
   width: 100%;
   height: 2469px;
   overflow: hidden;
-  background-image: url(./img/observe-advise-act-learn.png);
+  background-image: url(./img/observe-advise-act-learn.webp);
   background-size: cover;
   background-position: 50% 50%;
 }
@@ -1720,7 +1720,7 @@
   align-self: stretch;
   width: 100%;
   height: 698px;
-  background-image: url(./img/contact.png);
+  background-image: url(./img/contact.webp);
   background-size: cover;
   background-position: 50% 50%;
 }
@@ -1850,7 +1850,7 @@
   height: 413px;
   background-color: transparent;
   overflow: hidden;
-  background-image: url(./img/footer.png);
+  background-image: url(./img/footer.webp);
   background-size: cover;
   background-position: 50% 50%;
 }
