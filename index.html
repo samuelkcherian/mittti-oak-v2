@@ -100,6 +100,21 @@
     width: 100%;
   }
 }
+
+@media (max-width: 768px) {
+  .faq-layout {
+    grid-template-columns: 1fr;
+    gap: 32px 0;
+    column-gap: 0;
+    padding-top: 24px;
+    padding-left: 0;
+  }
+
+  .faq-contact-card {
+    width: 100%;
+    max-width: none;
+  }
+}
 </style>
 </head>
 <body>
@@ -516,7 +531,7 @@
     </div>
   </div>
   <div class="seasonal-greeting" role="status">
-    <span>Season's greetings from Mittti Oak.</span>
+    <span>Christmas greetings from Mittti Oak.</span>
     <button class="seasonal-greeting-dismiss" type="button" aria-label="Dismiss seasonal greeting">&times;</button>
   </div>
 </footer></div>
