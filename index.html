@@ -10,7 +10,97 @@
 <link rel="stylesheet" href="globals.css">
 <link rel="stylesheet" href="styleguide.css">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="material-associations.css">
+<style>
+.faq-section,
+.faq-section * {
+  font-family: 'Manrope', sans-serif;
+}
+
+.faq-heading {
+  font-size: clamp(1.5rem, 2.1vw, 2rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.faq-layout {
+  grid-template-columns: 260px minmax(0, 1fr);
+  column-gap: clamp(64px, 27vw, 380px);
+  padding-top: 48px;
+  padding-left: 18px;
+  box-sizing: border-box;
+}
+
+.faq-contact-card {
+  width: 240px;
+  max-width: 240px;
+}
+
+.faq-heading {
+  padding-bottom: 24px;
+}
+
+.faq-question {
+  font-size: clamp(0.84rem, 0.92vw, 0.94rem);
+  line-height: 1.4;
+  padding-block: 16px;
+}
+
+.faq-answer-inner p {
+  max-width: 58ch;
+  font-size: clamp(0.8rem, 0.86vw, 0.88rem);
+  line-height: 1.55;
+}
+
+.faq-answer {
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-answer-inner {
+  opacity: 0;
+  transform: translateY(-4px);
+  transition:
+    opacity 0.24s ease 0.06s,
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item.is-open .faq-answer {
+  grid-template-rows: 1fr;
+}
+
+.faq-item.is-open .faq-answer-inner {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.faq-icon {
+  transition: transform 0.28s ease;
+}
+
+.faq-question[aria-expanded="true"] .faq-icon {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-icon,
+  .faq-answer,
+  .faq-answer-inner {
+    transition: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .faq-layout {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 24px;
+    padding-left: 0;
+  }
+
+  .faq-contact-card {
+    width: 100%;
+  }
+}
+</style>
 </head>
 <body>
 <noscript><style>.hero-entry-overlay { display: none !important; }</style></noscript>
@@ -275,327 +365,162 @@
     </div>
   </div>
 </section>
-<section class="philosophy-principles-section" id="principles" aria-labelledby="philosophyPrinciplesHeading">
-  <div class="philosophy-principles">
-    <h3 class="philosophy-principles-heading" id="philosophyPrinciplesHeading">How We Shape Space</h3>
-    <ul class="philosophy-principles-grid">
-      <li class="philosophy-principle" tabindex="0">
-        <div class="principle-top">
-          <span class="principle-index">01</span>
-          <img src="img/image-6.webp" alt="" loading="lazy" decoding="async" width="1920" height="2358" />
-        </div>
-        <div class="principle-copy">
-          <h4>Purposeful Spaces</h4>
-          <p>Every room is planned around natural light, movement, and daily rituals.</p>
-        </div>
-      </li>
-      <li class="philosophy-principle" tabindex="0">
-        <div class="principle-top">
-          <span class="principle-index">02</span>
-          <img src="img/image-7.webp" alt="" loading="lazy" decoding="async" width="1920" height="2489" />
-        </div>
-        <div class="principle-copy">
-          <h4>Material Honesty</h4>
-          <p>Raw timber, lime plaster, and natural stone aged with quiet dignity.</p>
-        </div>
-      </li>
-      <li class="philosophy-principle" tabindex="0">
-        <div class="principle-top">
-          <span class="principle-index">03</span>
-          <img src="img/image-8.webp" alt="" loading="lazy" decoding="async" width="1920" height="2636" />
-        </div>
-        <div class="principle-copy">
-          <h4>Timeless Aesthetics</h4>
-          <p>Balanced proportions that outlast fleeting interior trends.</p>
-        </div>
-      </li>
-      <li class="philosophy-principle" tabindex="0">
-        <div class="principle-top">
-          <span class="principle-index">04</span>
-          <img src="img/image-9.webp" alt="" loading="lazy" decoding="async" width="1920" height="2489" />
-        </div>
-        <div class="principle-copy">
-          <h4>Thoughtful Details</h4>
-          <p>Custom joinery, tactile hardware, and seamless spatial transitions.</p>
-        </div>
-      </li>
-      <li class="philosophy-principle" tabindex="0">
-        <div class="principle-top">
-          <span class="principle-index">05</span>
-          <img src="img/image-10.webp" alt="" loading="lazy" decoding="async" width="1920" height="2489" />
-        </div>
-        <div class="principle-copy">
-          <h4>Lasting Craftsmanship</h4>
-          <p>Built in close collaboration with skilled local artisans.</p>
-        </div>
-      </li>
-    </ul>
+<section class="faq-section" aria-labelledby="faqHeading">
+  <div class="faq-inner">
+    <h2 class="faq-heading" id="faqHeading">Questions worth asking</h2>
+    <div class="faq-layout">
+      <aside class="faq-contact-card" aria-label="Contact Mittti Oak">
+        <h3>Can't find what you're looking for?</h3>
+        <p>We're just a message away - real answers from real people, no bots, no waiting</p>
+        <a class="faq-contact-button" href="#contact">
+          <span>Let's talk</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1" id="faq-question-1">
+              <span>What does your interior design process look like?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+            <div class="faq-answer-inner">
+              <p>We start with a detailed consultation to understand your space, lifestyle, and vision. Then comes concept development, material selection, and execution — all with you involved at every key stage.</p>
+            </div>
+          </div>
+        </article>
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+              <span>Do you provide 3D renders before execution?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+            <div class="faq-answer-inner">
+              <p>Yes. Before anything is touched, we present detailed 3D visualisations of your space so you can see, feel, and approve the design with complete confidence before execution begins.</p>
+            </div>
+          </div>
+        </article>
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">
+              <span>Do you handle sourcing materials and furniture?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3">
+            <div class="faq-answer-inner">
+              <p>Absolutely. We manage everything — from handpicking materials and furniture to coordinating with vendors. You don't need to chase anyone. We handle it all, so you only see the result.</p>
+            </div>
+          </div>
+        </article>
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">
+              <span>Can you work with the furniture I already own?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4">
+            <div class="faq-answer-inner">
+              <p>Yes — and we love doing it. Pieces with history add character no catalogue can replicate. We honestly assess what stays, what goes, and design thoughtfully around what matters to you.</p>
+            </div>
+          </div>
+        </article>
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">
+              <span>How many design revisions do we get?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5">
+            <div class="faq-answer-inner">
+              <p>We typically work through two to three revision rounds. In our experience, that's all we ever need — because we listen carefully before we design, not after. The first concept usually lands close.</p>
+            </div>
+          </div>
+        </article>
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6" id="faq-question-6">
+              <span>Do you also manage on-site execution and contractors?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-question-6">
+            <div class="faq-answer-inner">
+              <p>Yes. We oversee the entire execution — coordinating contractors, supervising work, and ensuring every detail matches the approved design. You stay informed without having to manage anything yourself.</p>
+            </div>
+          </div>
+        </article>
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-7" id="faq-question-7">
+              <span>What spaces do you design — only homes or commercial too?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-7" role="region" aria-labelledby="faq-question-7">
+            <div class="faq-answer-inner">
+              <p>Both. We work across residential homes, apartments, offices, studios, and retail spaces. Each comes with its own demands — and we bring the same level of care and intention to every one.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
-<section id="projects" class="projects-section" aria-label="Projects Portfolio">
-  <div class="projects-inner">
-    <div class="projects-header">
-      <div class="projects-header-left">
-        <div class="projects-eyebrow">PROJECTS</div>
-        <h2 class="projects-heading">Curated Spaces,<br />Timeless Character.</h2>
-      </div>
-      <div class="projects-header-right">
-        <p class="projects-intro">Explore our architectural and interior design portfolio across six distinct design languages—each crafted around proportion, material honesty and the rhythm of everyday living.</p>
-        <div class="projects-meta-tag" id="projectsMetaTag">[06 COLLECTIONS &middot; 74 SPACES]</div>
-      </div>
-    </div>
-
-    <!-- 6 Category Cards View -->
-    <div class="projects-categories-view" id="projectsCategoriesView">
-      <nav class="projects-filter-bar" id="projectsFilterBar" aria-label="Filter project collections">
-        <button type="button" class="projects-category-filter is-active" data-project-filter="all" aria-pressed="true">ALL <span>[74]</span></button>
-        <button type="button" class="projects-category-filter" data-project-filter="traditional" aria-pressed="false">TRADITIONAL</button>
-        <button type="button" class="projects-category-filter" data-project-filter="contemporary" aria-pressed="false">CONTEMPORARY</button>
-        <button type="button" class="projects-category-filter" data-project-filter="minimalist" aria-pressed="false">MINIMALIST</button>
-        <button type="button" class="projects-category-filter" data-project-filter="luxury" aria-pressed="false">LUXURY</button>
-        <button type="button" class="projects-category-filter" data-project-filter="lifestyle" aria-pressed="false">LIFESTYLE</button>
-        <button type="button" class="projects-category-filter" data-project-filter="character-heritage" aria-pressed="false">HERITAGE</button>
-      </nav>
-      <div class="projects-category-grid" id="projectsCategoryGrid"></div>
-    </div>
-
-    <!-- Expanded Category Gallery View -->
-    <div class="projects-gallery-view" id="projectsGalleryView" hidden>
-      <div class="projects-gallery-toolbar">
-        <button type="button" class="projects-back-btn" id="projectsBackBtn">
-          <span aria-hidden="true">&larr;</span> ALL CATEGORIES
-        </button>
-        <div class="projects-gallery-title-wrap">
-          <span class="projects-gallery-index" id="projectsGalleryIndex">[01]</span>
-          <h3 class="projects-gallery-title" id="projectsGalleryTitle">TRADITIONAL</h3>
-          <span class="projects-gallery-count" id="projectsGalleryCount">16 PROJECTS</span>
-        </div>
-        <div class="projects-subcategory-filters" id="projectsSubcategoryFilters" role="tablist" aria-label="Filter by subcategory"></div>
-      </div>
-      <div class="projects-gallery-grid" id="projectsGalleryGrid"></div>
-    </div>
+<footer class="studio-footer" id="contact" data-seasonal="christmas">
+  <div class="studio-footer-banner">
+    <img src="img/footer-background.webp" alt="" loading="lazy" decoding="async" />
+    <aside class="studio-footer-intro-card" aria-label="Studio introduction">
+      <h2>Build your dream space with us</h2>
+      <p>Thoughtful interiors shaped around light, natural materials, and the everyday routines of your home or workspace.</p>
+      <a class="studio-footer-contact" href="#contact">
+        <span>Contact us</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </aside>
   </div>
-</section>
-
-<section class="material-associations" id="material-associations" aria-labelledby="materialAssociationsHeading">
-  <div class="material-associations-inner">
-    <header class="material-associations-header">
-      <h2 class="material-associations-heading" id="materialAssociationsHeading">OUR MATERIAL ASSOCIATIONS</h2>
-      <p class="material-associations-subtitle">Carefully selected materials. Trusted names. Thoughtful design.</p>
-    </header>
-    <ul class="material-associations-list">
-      <li class="material-associations-row">
-        <h3 class="material-associations-category">WOOD &amp; BOARDS</h3>
-        <div class="material-associations-marquee" aria-label="Wood and boards brand logos">
-          <div class="material-associations-marquee-track">
-            <div class="material-associations-marquee-group" role="group" aria-label="Wood and boards brands">
-              <img src="img/logos/centuryply.svg" alt="CenturyPly" loading="lazy" decoding="async" />
-              <img src="img/logos/Greenply.svg" alt="Greenply" loading="lazy" decoding="async" />
-              <img src="img/logos/Archidply.png" alt="Archidply" loading="lazy" decoding="async" />
-              <img src="img/logos/action%20tesa.png" alt="Action TESA" loading="lazy" decoding="async" />
-              <img src="img/logos/E3%20Group.jpeg" alt="E3 Group" loading="lazy" decoding="async" />
-            </div>
-            <div class="material-associations-marquee-group" aria-hidden="true">
-              <img src="img/logos/centuryply.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Greenply.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Archidply.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/action%20tesa.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/E3%20Group.jpeg" alt="" loading="lazy" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="material-associations-row">
-        <h3 class="material-associations-category">SURFACES &amp; FINISHES</h3>
-        <div class="material-associations-marquee" aria-label="Surfaces and finishes brand logos">
-          <div class="material-associations-marquee-track">
-            <div class="material-associations-marquee-group" role="group" aria-label="Surfaces and finishes brands">
-              <img src="img/logos/Greenlam.png" alt="Greenlam" loading="lazy" decoding="async" />
-              <img src="img/logos/Merino.png" alt="Merino" loading="lazy" decoding="async" />
-              <img src="img/logos/Royale%20Touche.png" alt="Royale Touche" loading="lazy" decoding="async" />
-              <img src="img/logos/Stylam.png" alt="Stylam" loading="lazy" decoding="async" />
-              <img src="img/logos/Fundermax.png" alt="Fundermax" loading="lazy" decoding="async" />
-              <img src="img/logos/Euro%20Pratik.jpg" alt="Euro Pratik" loading="lazy" decoding="async" />
-              <img src="img/logos/ICA%20Pidilite.svg" alt="ICA Pidilite" loading="lazy" decoding="async" />
-              <img src="img/logos/REHAU.png" alt="REHAU" loading="lazy" decoding="async" />
-            </div>
-            <div class="material-associations-marquee-group" aria-hidden="true">
-              <img src="img/logos/Greenlam.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Merino.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Royale%20Touche.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Stylam.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Fundermax.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Euro%20Pratik.jpg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/ICA%20Pidilite.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/REHAU.png" alt="" loading="lazy" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="material-associations-row">
-        <h3 class="material-associations-category">HARDWARE &amp; FITTINGS</h3>
-        <div class="material-associations-marquee" aria-label="Hardware and fittings brand logos">
-          <div class="material-associations-marquee-track">
-            <div class="material-associations-marquee-group" role="group" aria-label="Hardware and fittings brands">
-              <img src="img/logos/H%C3%A4fele.png" alt="Häfele" loading="lazy" decoding="async" />
-              <img src="img/logos/Hettich.svg" alt="Hettich" loading="lazy" decoding="async" />
-              <img src="img/logos/Blum.svg" alt="Blum" loading="lazy" decoding="async" />
-            </div>
-            <div class="material-associations-marquee-group" aria-hidden="true">
-              <img src="img/logos/H%C3%A4fele.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Hettich.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Blum.svg" alt="" loading="lazy" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="material-associations-row">
-        <h3 class="material-associations-category">TILES &amp; STONE</h3>
-        <div class="material-associations-marquee" aria-label="Tiles and stone brand logos">
-          <div class="material-associations-marquee-track">
-            <div class="material-associations-marquee-group" role="group" aria-label="Tiles and stone brands">
-              <img src="img/logos/Kajaria.svg" alt="Kajaria" loading="lazy" decoding="async" />
-              <img src="img/logos/Somany.svg" alt="Somany" loading="lazy" decoding="async" />
-              <img src="img/logos/Simpolo.png" alt="Simpolo" loading="lazy" decoding="async" />
-              <img src="img/logos/RAK%20Ceramics.svg" alt="RAK Ceramics" loading="lazy" decoding="async" />
-              <img src="img/logos/Pacific%20Surfaces.png" alt="Pacific Surfaces" loading="lazy" decoding="async" />
-            </div>
-            <div class="material-associations-marquee-group" aria-hidden="true">
-              <img src="img/logos/Kajaria.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Somany.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Simpolo.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/RAK%20Ceramics.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/Pacific%20Surfaces.png" alt="" loading="lazy" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="material-associations-row">
-        <h3 class="material-associations-category">BATH &amp; SANITARY</h3>
-        <div class="material-associations-marquee" aria-label="Bath and sanitary brand logos">
-          <div class="material-associations-marquee-track">
-            <div class="material-associations-marquee-group" role="group" aria-label="Bath and sanitary brands">
-              <img src="img/logos/Jaquar.svg" alt="Jaquar" loading="lazy" decoding="async" />
-              <img src="img/logos/kohler.svg" alt="Kohler" loading="lazy" decoding="async" />
-              <img src="img/logos/grohe.svg" alt="Grohe" loading="lazy" decoding="async" />
-              <img src="img/logos/cera.jpeg" alt="CERA" loading="lazy" decoding="async" />
-              <img src="img/logos/hindware.svg" alt="Hindware" loading="lazy" decoding="async" />
-              <img src="img/logos/hansgrohe.svg" alt="Hansgrohe" loading="lazy" decoding="async" />
-            </div>
-            <div class="material-associations-marquee-group" aria-hidden="true">
-              <img src="img/logos/Jaquar.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/kohler.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/grohe.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/cera.jpeg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/hindware.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/hansgrohe.svg" alt="" loading="lazy" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="material-associations-row">
-        <h3 class="material-associations-category">LIGHTING &amp; ELECTRICAL</h3>
-        <div class="material-associations-marquee" aria-label="Lighting and electrical brand logos">
-          <div class="material-associations-marquee-track">
-            <div class="material-associations-marquee-group" role="group" aria-label="Lighting and electrical brands">
-              <img src="img/logos/philips.svg" alt="Philips" loading="lazy" decoding="async" />
-              <img src="img/logos/wipro.svg" alt="Wipro" loading="lazy" decoding="async" />
-              <img src="img/logos/havells.svg" alt="Havells" loading="lazy" decoding="async" />
-            </div>
-            <div class="material-associations-marquee-group" aria-hidden="true">
-              <img src="img/logos/philips.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/wipro.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/havells.svg" alt="" loading="lazy" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </li>
-      <li class="material-associations-row">
-        <h3 class="material-associations-category">PAINTS &amp; WALL FINISHES</h3>
-        <div class="material-associations-marquee" aria-label="Paints and wall finishes brand logos">
-          <div class="material-associations-marquee-track">
-            <div class="material-associations-marquee-group" role="group" aria-label="Paints and wall finishes brands">
-              <img src="img/logos/asian%20paints.svg" alt="Asian Paints" loading="lazy" decoding="async" />
-              <img src="img/logos/berger.png" alt="Berger" loading="lazy" decoding="async" />
-              <img src="img/logos/dulux.jpg" alt="Dulux" loading="lazy" decoding="async" />
-            </div>
-            <div class="material-associations-marquee-group" aria-hidden="true">
-              <img src="img/logos/asian%20paints.svg" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/berger.png" alt="" loading="lazy" decoding="async" />
-              <img src="img/logos/dulux.jpg" alt="" loading="lazy" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </li>
-    </ul>
-    <div class="material-associations-divider" aria-hidden="true"></div>
-  </div>
-</section>
-
-<!-- Lightbox Modal -->
-<div class="projects-lightbox" id="projectsLightbox" hidden role="dialog" aria-modal="true" aria-label="Project image preview">
-  <button type="button" class="projects-lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
-  <button type="button" class="projects-lightbox-nav projects-lightbox-prev" id="lightboxPrev" aria-label="Previous image">&larr;</button>
-  <figure class="projects-lightbox-figure">
-    <img class="projects-lightbox-img" id="lightboxImg" alt="" loading="lazy" decoding="async" width="1920" height="1280" />
-    <figcaption class="projects-lightbox-caption">
-      <span class="projects-lightbox-tag" id="lightboxTag"></span>
-      <span class="projects-lightbox-title" id="lightboxTitle"></span>
-      <span class="projects-lightbox-specs" id="lightboxSpecs"></span>
-    </figcaption>
-  </figure>
-  <button type="button" class="projects-lightbox-nav projects-lightbox-next" id="lightboxNext" aria-label="Next image">&rarr;</button>
-</div>
-<footer class="studio-footer" id="contact">
-  <section class="studio-footer-invite" aria-labelledby="studioFooterTitle">
-    <div class="studio-footer-invite-content">
-      <p class="studio-footer-eyebrow">NOTES FROM THE STUDIO</p>
-      <h2 class="studio-footer-title" id="studioFooterTitle">Thoughtful spaces.<br />Made personal.</h2>
-      <p class="studio-footer-description">Ideas on materials, rituals, and creating a home that feels like you.</p>
-      <button type="button" class="studio-footer-cta" data-open-consultation>
-        <span>Start a conversation</span>
-        <span class="studio-footer-cta-arrow" aria-hidden="true">↗</span>
-      </button>
-    </div>
-  </section>
-  <div class="studio-footer-main">
-    <div class="studio-footer-grid">
-      <div class="studio-footer-brand">
-        <p>Spaces that feel personal.<br />Design that lasts.</p>
-      </div>
-      <nav class="studio-footer-column" aria-label="Studio">
-        <h3>STUDIO</h3>
-        <a href="#studio" data-scroll-target="studio">About us</a>
-        <a href="#philosophy" data-scroll-target="philosophy">Our philosophy</a>
-        <a href="#approach" data-scroll-target="approach">Our approach</a>
-      </nav>
-      <nav class="studio-footer-column" aria-label="Explore">
-        <h3>EXPLORE</h3>
-        <a href="#projects" data-scroll-target="projects">Our projects</a>
-        <a href="#projects" data-scroll-target="projects">Residential</a>
-        <a href="#projects" data-scroll-target="projects">Renovations</a>
+  <div class="studio-footer-inner">
+    <div class="studio-footer-directory" aria-label="Footer directory">
+      <nav class="studio-footer-column" aria-label="Sitemap">
+        <h2>Sitemap</h2>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#approach">Approach</a>
+        <a href="index.html#studio">About</a>
+        <a href="index.html#contact">Let's talk</a>
       </nav>
       <div class="studio-footer-column">
-        <h3>CONTACT</h3>
+        <h2>Visit</h2>
         <address>Bengaluru,<br />Karnataka, India</address>
-        <button type="button" data-open-consultation>Start a project <span aria-hidden="true">↗</span></button>
       </div>
       <div class="studio-footer-column">
-        <h3>FOLLOW</h3>
-        <span>Instagram</span>
-        <span>Pinterest</span>
-        <span>LinkedIn</span>
+        <h2>Work With Us</h2>
+        <a href="mailto:mitttioak@gmail.com">mitttioak@gmail.com</a>
+        <a href="tel:+919663555681">+91 96635 55681</a>
+        <a href="https://wa.me/919663555681" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </div>
-    <p class="studio-footer-wordmark" aria-hidden="true">MITTTI OAK</p>
-    <div class="studio-footer-meta">
-      <span>© 2026 MITTTI OAK. ALL RIGHTS RESERVED.</span>
-      <a href="#top" data-scroll-target="top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+    <div class="studio-footer-wordmark-wrap">
+      <p class="studio-footer-wordmark" aria-hidden="true">Mittti Oak</p>
     </div>
+    <div class="studio-footer-meta">
+      <nav class="studio-footer-socials" aria-label="Social media">
+        <a href="https://www.instagram.com/mittti_oak?cnvx=eHhnYjVkd2x2bjlq" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+      </nav>
+      <span>© 2026 Mittti Oak Studio</span>
+    </div>
+  </div>
+  <div class="seasonal-greeting" role="status">
+    <span>Season's greetings from Mittti Oak.</span>
+    <button class="seasonal-greeting-dismiss" type="button" aria-label="Dismiss seasonal greeting">&times;</button>
   </div>
 </footer></div>
-<script src="projects.js"></script>
-<script src="material-associations.js"></script>
 <div class="consultation-modal" id="consultationModal" hidden role="dialog" aria-modal="true" aria-labelledby="consultationModalTitle">
   <div class="consultation-dialog">
     <div class="consultation-dialog-header">
@@ -1238,6 +1163,7 @@
 <script src="about-gallery.js"></script>
 <script src="philosophy-interactive.js"></script>
 <script src="testimonials-carousel.js"></script>
+<script src="seasonal-greeting.js"></script>
 <script>
   (function () {
     var nav = document.querySelector('.hero-navigation-glass');
@@ -1290,6 +1216,33 @@
 
     updateNavigation();
     window.addEventListener('scroll', scheduleNavigationUpdate, { passive: true });
+  })();
+</script>
+<script>
+  (function () {
+    var faqItems = document.querySelectorAll('.faq-item');
+    if (!faqItems.length) return;
+
+    faqItems.forEach(function (item) {
+      var button = item.querySelector('.faq-question');
+      if (!button) return;
+
+      button.addEventListener('click', function () {
+        var willOpen = button.getAttribute('aria-expanded') !== 'true';
+
+        faqItems.forEach(function (otherItem) {
+          var otherButton = otherItem.querySelector('.faq-question');
+          if (!otherButton) return;
+          otherButton.setAttribute('aria-expanded', 'false');
+          otherItem.classList.remove('is-open');
+        });
+
+        if (willOpen) {
+          button.setAttribute('aria-expanded', 'true');
+          item.classList.add('is-open');
+        }
+      });
+    });
   })();
 </script>
 </body>
