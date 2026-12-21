@@ -26,7 +26,6 @@
   document.getElementById("projectLead").textContent = project.lead;
   document.getElementById("projectLocation").textContent = project.location;
   document.getElementById("projectType").textContent = project.type;
-  document.getElementById("projectScope").textContent = project.scope;
 
   const story = document.getElementById("projectStory");
   project.story.forEach((paragraph) => {
