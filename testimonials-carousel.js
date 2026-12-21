@@ -1,7 +1,8 @@
-(function () {
+function initReactionsCarousel() {
   'use strict';
 
-  var carousel = document.querySelector('.testimonials-carousel');
+  // LOCKED: Preserve this isolated controller and its 6500ms progress loop unless explicitly unlocked.
+  var carousel = document.querySelector('[data-reactions-carousel]');
   if (!carousel) return;
 
   var slides = [
@@ -36,7 +37,7 @@
   var avatar = carousel.querySelector('.testimonial-avatar');
   var counter = carousel.querySelector('.testimonial-counter');
   var progress = carousel.querySelector('.testimonial-progress');
-  var progressFill = carousel.querySelector('.testimonial-progress-fill');
+  var progressFill = carousel.querySelector('[data-reaction-progress]');
   var previousButton = carousel.querySelector('[aria-label="Previous testimonial"]');
   var nextButton = carousel.querySelector('[aria-label="Next testimonial"]');
   var activeSlide = 0;
@@ -44,16 +45,14 @@
   var imageRequest = 0;
   var slideDuration = 6500;
   var elapsed = 0;
-  var lastTimestamp = 0;
+  var lastTimestamp = null;
   var frameId = null;
-  var pointerInside = false;
-  var focusInside = false;
-  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   var lastAnnouncedProgress = -1;
 
   function updateCopy(index) {
     var slide = slides[index];
     quote.textContent = slide.quote;
+    quote.classList.toggle('is-compact', index === 2);
     name.textContent = slide.name;
     avatar.textContent = slide.initials;
 
@@ -78,26 +77,21 @@
     }
   }
 
-  function isPaused() {
-    return pointerInside || focusInside || reducedMotion.matches;
-  }
-
   function stopCountdown() {
     if (frameId !== null) {
       window.cancelAnimationFrame(frameId);
       frameId = null;
     }
-    lastTimestamp = 0;
+    lastTimestamp = null;
   }
 
   function advanceCountdown(timestamp) {
     frameId = null;
-    if (isPaused()) return;
 
-    if (lastTimestamp) elapsed += timestamp - lastTimestamp;
+    if (lastTimestamp !== null) elapsed += timestamp - lastTimestamp;
     lastTimestamp = timestamp;
 
-    var fraction = elapsed / slideDuration;
+    var fraction = Math.min(elapsed / slideDuration, 1);
     updateProgress(fraction);
 
     if (fraction >= 1) {
@@ -109,8 +103,8 @@
   }
 
   function startCountdown() {
-    if (isPaused() || frameId !== null) return;
-    lastTimestamp = 0;
+    if (frameId !== null) return;
+    lastTimestamp = null;
     frameId = window.requestAnimationFrame(advanceCountdown);
   }
 
@@ -120,14 +114,6 @@
     lastAnnouncedProgress = -1;
     updateProgress(0);
     startCountdown();
-  }
-
-  function updatePauseState() {
-    if (isPaused()) {
-      stopCountdown();
-    } else {
-      startCountdown();
-    }
   }
 
   function updateImage(index) {
@@ -195,31 +181,7 @@
     }
   });
 
-  carousel.addEventListener('mouseenter', function () {
-    pointerInside = true;
-    updatePauseState();
-  });
-
-  carousel.addEventListener('mouseleave', function () {
-    pointerInside = false;
-    updatePauseState();
-  });
-
-  carousel.addEventListener('focusin', function () {
-    focusInside = true;
-    updatePauseState();
-  });
-
-  carousel.addEventListener('focusout', function (event) {
-    focusInside = Boolean(event.relatedTarget && carousel.contains(event.relatedTarget));
-    updatePauseState();
-  });
-
-  if (typeof reducedMotion.addEventListener === 'function') {
-    reducedMotion.addEventListener('change', updatePauseState);
-  } else if (typeof reducedMotion.addListener === 'function') {
-    reducedMotion.addListener(updatePauseState);
-  }
-
   startCountdown();
-})();
+}
+
+initReactionsCarousel();

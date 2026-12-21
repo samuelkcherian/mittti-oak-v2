@@ -9494,7 +9494,7 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .featured-projects-section {
-  padding: clamp(64px, 9vw, 128px) clamp(20px, 4vw, 64px);
+  padding: clamp(64px, 9vw, 128px) clamp(20px, 4vw, 64px) clamp(48px, 6vw, 88px);
   background: #f4f1ea;
   color: #171717;
   font-family: 'Manrope', sans-serif;
@@ -9535,7 +9535,7 @@ body #top.heron-AI-desktop img.image-5 {
 
 .featured-projects-list {
   display: grid;
-  gap: clamp(56px, 8vw, 112px);
+  gap: clamp(36px, 5vw, 72px);
 }
 
 .featured-project {
@@ -9652,7 +9652,7 @@ body #top.heron-AI-desktop img.image-5 {
 
 @media (max-width: 700px) {
   .featured-projects-section {
-    padding: 64px 20px;
+    padding: 64px 20px clamp(48px, 6vw, 88px);
   }
 
   .featured-projects-heading {
@@ -9702,7 +9702,7 @@ body #top.heron-AI-desktop img.image-5 {
   align-self: stretch;
   width: 100%;
   box-sizing: border-box;
-  padding: clamp(72px, 10vw, 144px) 0;
+  padding: clamp(48px, 6vw, 88px) 0 clamp(72px, 10vw, 144px);
   background: #f4f1ea;
   color: #171717;
   font-family: 'Manrope', sans-serif;
@@ -9748,8 +9748,9 @@ body #top.heron-AI-desktop img.image-5 {
 
 .testimonial-image-frame {
   position: relative;
+  height: 100%;
   min-width: 0;
-  min-height: 360px;
+  min-height: 0;
   overflow: hidden;
   background: #e8e3d9;
 }
@@ -9774,7 +9775,7 @@ body #top.heron-AI-desktop img.image-5 {
   width: 100%;
   box-sizing: border-box;
   min-width: 0;
-  min-height: 360px;
+  height: clamp(320px, 34vw, 410px);
   flex-direction: column;
   justify-content: space-between;
   padding: clamp(20px, 2.4vw, 32px);
@@ -9792,6 +9793,10 @@ body #top.heron-AI-desktop img.image-5 {
   font-size: clamp(0.98rem, 1.2vw, 1.15rem);
   font-weight: 400;
   line-height: 1.55;
+}
+
+.testimonial-quote p.is-compact {
+  line-height: 1.48;
 }
 
 .testimonial-attribution {
@@ -9837,8 +9842,7 @@ body #top.heron-AI-desktop img.image-5 {
   display: flex;
   width: 100%;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  gap: 16px;
 }
 
 .testimonial-controls-column {
@@ -9851,12 +9855,13 @@ body #top.heron-AI-desktop img.image-5 {
 .testimonial-progress-group {
   display: flex;
   min-width: 0;
-  flex: 1;
+  flex: 1 1 0%;
   align-items: center;
   gap: 10px;
 }
 
 .testimonial-counter {
+  flex: 0 0 auto;
   color: #5a574f;
   font-size: 0.72rem;
   font-variant-numeric: tabular-nums;
@@ -9864,25 +9869,29 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .testimonial-progress {
+  position: relative;
   display: block;
   min-width: 32px;
   flex: 1;
-  height: 1px;
+  height: 2px;
   overflow: hidden;
-  background: rgba(23, 23, 23, 0.2);
+  background: rgba(23, 23, 23, 0.16);
 }
 
-.testimonial-progress-fill {
+/* LOCKED: Keep the reaction progress fill's transform and origin intact unless explicitly unlocked. */
+[data-reaction-progress] {
   display: block;
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  inset: 0;
   background: #171717;
   transform: scaleX(0);
   transform-origin: left center;
+  will-change: transform;
 }
 
 .testimonial-buttons {
   display: flex;
+  flex-shrink: 0;
   gap: 8px;
 }
 
@@ -9891,6 +9900,7 @@ body #top.heron-AI-desktop img.image-5 {
   width: 24px;
   height: 28px;
   flex: 0 0 24px;
+  flex-shrink: 0;
   place-items: center;
   padding: 0;
   border: 0;
@@ -9925,7 +9935,13 @@ body #top.heron-AI-desktop img.image-5 {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .testimonial-image-frame {
+    height: auto;
+    min-height: 360px;
+  }
+
   .testimonial-panel {
+    height: auto;
     min-height: 320px;
   }
 
@@ -9934,13 +9950,13 @@ body #top.heron-AI-desktop img.image-5 {
   }
 
   .testimonials-section {
-    padding: 72px 0;
+    padding: clamp(48px, 6vw, 88px) 0 72px;
   }
 }
 
 @media (max-width: 520px) {
   .testimonials-section {
-    padding: 64px 0;
+    padding: clamp(48px, 6vw, 88px) 0 64px;
   }
 
   .testimonials-heading {

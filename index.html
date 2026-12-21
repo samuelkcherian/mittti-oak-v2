@@ -227,7 +227,8 @@
 <section class="testimonials-section" aria-labelledby="testimonialsHeading">
   <div class="testimonials-inner">
     <h2 class="testimonials-heading" id="testimonialsHeading">Real home, Real reactions</h2>
-    <div class="testimonials-carousel" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Homeowner testimonials">
+    <!-- LOCKED: Preserve the reactions carousel and progress data hooks unless explicitly unlocked. -->
+    <div class="testimonials-carousel" data-reactions-carousel tabindex="0" role="group" aria-roledescription="carousel" aria-label="Homeowner testimonials">
       <div class="testimonial-image-frame">
         <img
           class="testimonial-slide-image is-active"
@@ -257,7 +258,7 @@
           <div class="testimonial-progress-group">
             <span class="testimonial-counter" aria-live="polite">01/03</span>
             <span class="testimonial-progress" role="progressbar" aria-label="Testimonial progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="01/03, 0% elapsed">
-              <span class="testimonial-progress-fill"></span>
+              <span class="testimonial-progress-fill" data-reaction-progress></span>
             </span>
           </div>
           <div class="testimonial-buttons">
