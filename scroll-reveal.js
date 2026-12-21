@@ -1,6 +1,43 @@
 (function (global) {
   'use strict';
 
+  function resetExitTransitionState() {
+    var exitClasses = [
+      'is-leaving',
+      'page-leaving',
+      'page-is-leaving',
+      'is-page-leaving',
+      'is-exiting',
+      'page-exiting',
+      'is-page-exiting',
+      'page-transition-out',
+      'is-transitioning-out'
+    ];
+    var selector = exitClasses.map(function (className) {
+      return '.' + className;
+    }).join(', ');
+
+    Array.prototype.forEach.call(document.querySelectorAll(selector), function (element) {
+      exitClasses.forEach(function (className) {
+        element.classList.remove(className);
+      });
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('body, main'), function (element) {
+      element.style.setProperty('transition', 'none', 'important');
+      element.style.setProperty('opacity', '1', 'important');
+      element.style.setProperty('transform', 'none', 'important');
+      global.requestAnimationFrame(function () {
+        element.style.removeProperty('transition');
+        element.style.removeProperty('opacity');
+        element.style.removeProperty('transform');
+      });
+    });
+  }
+
+  resetExitTransitionState();
+  global.addEventListener('pageshow', resetExitTransitionState);
+
   function WordReveal(element, options) {
     options = options || {};
     if (!element || element.nodeType !== 1 || element.classList.contains('word-reveal')) return;
@@ -116,5 +153,95 @@
     );
   }
 
+  function initializeBeliefReveal() {
+    var section = document.querySelector('.belief-section');
+    if (!section) return;
+
+    var reduceMotion = global.matchMedia &&
+      global.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion || !global.IntersectionObserver) {
+      section.classList.add('is-belief-revealed');
+      return;
+    }
+
+    section.classList.add('has-belief-reveal');
+    var observer = new global.IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        section.classList.add('is-belief-revealed');
+        observer.disconnect();
+      });
+    }, { threshold: 0.2 });
+    observer.observe(section);
+  }
+
+  function initializeFeaturedProjectParallax() {
+    var frames = Array.prototype.slice.call(
+      document.querySelectorAll('[data-featured-parallax]')
+    );
+    var reduceMotion = global.matchMedia &&
+      global.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!frames.length || reduceMotion || !global.IntersectionObserver) return;
+
+    var activeFrames = new Set();
+    var lastScrollY = global.scrollY;
+    var animationFrame = 0;
+    var observer = new global.IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          activeFrames.add(entry.target);
+        } else {
+          activeFrames.delete(entry.target);
+          var image = entry.target.querySelector('img');
+          if (image) image.style.setProperty('--featured-parallax-y', '0px');
+        }
+      });
+    }, { rootMargin: '100px 0px' });
+
+    frames.forEach(function (frame) {
+      observer.observe(frame);
+    });
+
+    function updateParallax() {
+      animationFrame = 0;
+      var currentScrollY = global.scrollY;
+      var scrollingUp = currentScrollY < lastScrollY;
+
+      activeFrames.forEach(function (frame) {
+        var image = frame.querySelector('img');
+        if (!image) return;
+
+        var frameBounds = frame.getBoundingClientRect();
+        var travel = Math.max(
+          0,
+          Math.min(1, (global.innerHeight - frameBounds.top) / (global.innerHeight + frameBounds.height))
+        );
+        var maxDrift = frame.clientHeight * 0.035;
+        var offset = scrollingUp ? -maxDrift * travel : 0;
+        image.style.setProperty('--featured-parallax-y', offset + 'px');
+      });
+
+      lastScrollY = currentScrollY;
+    }
+
+    function scheduleParallaxUpdate() {
+      if (!animationFrame) {
+        animationFrame = global.requestAnimationFrame(updateParallax);
+      }
+    }
+
+    global.addEventListener('scroll', scheduleParallaxUpdate, { passive: true });
+    global.addEventListener('resize', scheduleParallaxUpdate);
+    global.addEventListener('pageshow', function () {
+      activeFrames.forEach(function (frame) {
+        var image = frame.querySelector('img');
+        if (image) image.style.setProperty('--featured-parallax-y', '0px');
+      });
+      lastScrollY = global.scrollY;
+    });
+  }
+
   initializeWordReveals();
+  initializeBeliefReveal();
+  initializeFeaturedProjectParallax();
 })(window);

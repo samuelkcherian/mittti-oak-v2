@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4f1ea" />
+  <title>Project | Mittti Oak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="styleguide.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="projects-page.css" />
+  <link rel="stylesheet" href="project-detail.css" />
+</head>
+<body>
+  <div class="heron-AI-desktop project-detail-shell">
+    <div class="hero-and-navigation">
+      <nav class="hero-navigation-glass project-detail-nav" id="projectDetailNav" aria-label="Primary navigation">
+        <div class="top-border"></div>
+        <div class="navigation-baseline"></div>
+        <div class="hero-baseline"></div>
+        <div class="bottom-border"></div>
+        <div class="left-border"></div>
+        <div class="right-border"></div>
+        <a class="brand-mark" href="index.html" aria-label="Mittti Oak home">
+          <img class="image" src="img/image-15-2.webp" alt="" decoding="async" width="1920" height="1577" />
+          <span class="HERON-AI">MITTTI OAK</span>
+        </a>
+        <div class="hero-nav-links" id="mobileNavDrawer" role="group" aria-label="Homepage sections">
+          <a class="nav-link" href="index.html#philosophy">SAMUEL</a>
+          <a class="nav-link" href="index.html#about-intro">ABOUT</a>
+          <a class="nav-link" href="index.html#approach">APPROACH</a>
+          <a class="nav-link is-active" href="projects.html" aria-current="page">PROJECTS</a>
+        </div>
+        <a class="CONTACT-US" href="index.html#contact">LET&#39;S TALK <span class="nav-arrow" aria-hidden="true">↗</span></a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <main class="project-detail-main">
+      <section class="project-detail-hero" id="projectDetailHero" aria-label="Featured project">
+        <img class="project-detail-hero-image" id="projectHeroImage" alt="" fetchpriority="high" decoding="async" />
+        <div class="project-detail-hero-scrim" aria-hidden="true"></div>
+        <h1 class="project-detail-title" id="projectTitle">Project detail</h1>
+      </section>
+
+      <section class="project-detail-intro" aria-label="Project overview">
+        <div class="project-detail-intro-inner">
+          <p class="project-detail-lead" id="projectLead"></p>
+          <div class="project-detail-divider"></div>
+          <div class="project-detail-information">
+            <dl class="project-detail-metadata">
+              <div><dt>Location</dt><dd id="projectLocation"></dd></div>
+              <div><dt>Type</dt><dd id="projectType"></dd></div>
+              <div><dt>Scope</dt><dd id="projectScope"></dd></div>
+            </dl>
+            <div class="project-detail-story" id="projectStory"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-detail-gallery" id="projectGallery" aria-label="Project photographs"></section>
+
+      <section class="project-detail-next" aria-labelledby="nextProjectHeading">
+        <div class="project-detail-next-inner">
+          <div class="project-detail-next-divider"></div>
+          <h2 class="project-detail-next-heading" id="nextProjectHeading">Next project</h2>
+          <div class="project-detail-next-grid" id="nextProjectGrid"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="project-transitions.js"></script>
+  <script src="projects-data.js"></script>
+  <script src="project-detail.js"></script>
+</body>
+</html>
