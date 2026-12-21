@@ -5,6 +5,7 @@
   position: relative;
   width: 100%;
   max-width: 1440px;
+  overflow-x: clip;
   margin: 0 auto;
   background-image: url(./img/heron-AI-desktop-homepage.webp);
   background-size: cover;
@@ -8931,4 +8932,530 @@ body #top.heron-AI-desktop img.image-5 {
   font-size: clamp(2.4rem, 4.4vw, 4.25rem) !important;
   line-height: 1.08 !important;
   overflow: visible;
+}
+
+/* About introduction and stepped gallery */
+.about-gallery-section {
+  position: relative;
+  z-index: 21;
+  align-self: stretch;
+  width: 100%;
+  padding: clamp(56px, 7vw, 88px) 0 0;
+  overflow: hidden;
+  background: #f4f1ea;
+  color: #171717;
+  font-family: 'Manrope', sans-serif;
+}
+
+.about-gallery-intro {
+  width: min(1280px, calc(100% - clamp(40px, 6vw, 96px)));
+  margin: 0 auto;
+}
+
+.about-gallery-eyebrow {
+  margin-bottom: 18px;
+  color: #77746c;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.035em;
+  line-height: 1.4;
+}
+
+.about-gallery-copy {
+  max-width: 520px;
+  margin: 0;
+  color: #252421;
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.38;
+}
+
+.about-gallery-stats {
+  display: grid;
+  width: min(100%, 520px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 4vw, 52px);
+  margin: 18px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid rgba(23, 23, 23, 0.12);
+  list-style: none;
+}
+
+.about-gallery-stats li {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.about-gallery-stats strong {
+  color: #171717;
+  font-size: 21px;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.about-gallery-stats span {
+  color: #77746c;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.045em;
+  line-height: 1.4;
+}
+
+.about-gallery-strip {
+  position: relative;
+  width: 100%;
+  height: clamp(420px, 56vw, 680px);
+  margin-top: 32px;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.about-gallery-strip figure {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  transform-origin: top left;
+  will-change: transform;
+}
+
+.about-gallery-strip figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+@media (max-width: 760px) {
+  .about-gallery-section {
+    padding-top: 54px;
+  }
+
+  .about-gallery-intro {
+    width: calc(100% - 44px);
+  }
+
+  .about-gallery-copy {
+    max-width: 500px;
+    font-size: clamp(18px, 5vw, 22px);
+  }
+
+  .about-gallery-stats {
+    gap: 14px;
+    margin-top: 16px;
+    padding-top: 14px;
+  }
+
+  .about-gallery-stats strong {
+    font-size: 19px;
+  }
+
+  .about-gallery-stats span {
+    font-size: 9px;
+  }
+
+  .about-gallery-strip {
+    margin-top: 28px;
+  }
+}
+
+/* Scroll-aware hero navigation */
+.hero-navigation-glass {
+  transform: translateY(0);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.25s ease,
+    color 0.25s ease;
+  will-change: transform;
+}
+
+.hero-navigation-glass.is-hidden {
+  transform: translateY(-100%);
+  pointer-events: none;
+}
+
+.hero-navigation-glass > .brand-mark > .image {
+  filter: brightness(0) invert(1);
+  transition: filter 0.25s ease;
+}
+
+.heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle {
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle span {
+  background-color: #f7f5ef;
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled {
+  border-bottom: 1px solid rgba(23, 23, 23, 0.1);
+  background: #f4f1ea !important;
+  box-shadow: 0 6px 24px rgba(28, 25, 20, 0.1);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .brand-mark,
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .brand-mark > .HERON-AI,
+.heron-AI-desktop .hero-navigation-glass.is-scrolled .nav-link {
+  color: #171717 !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .brand-mark > .image {
+  filter: brightness(0);
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled .nav-link:hover,
+.heron-AI-desktop .hero-navigation-glass.is-scrolled .nav-link.is-active,
+.heron-AI-desktop .hero-navigation-glass.is-scrolled .nav-link:focus-visible {
+  color: #8c6d37 !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .CONTACT-US {
+  border-color: #171717 !important;
+  background: transparent !important;
+  color: #171717 !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .CONTACT-US:hover {
+  border-color: #8c6d37 !important;
+  color: #8c6d37 !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .mobile-menu-toggle {
+  border-color: rgba(23, 23, 23, 0.42);
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .mobile-menu-toggle span {
+  background-color: #171717;
+}
+
+@media (max-width: 768px) {
+  .heron-AI-desktop .hero-navigation-glass.is-scrolled .hero-nav-links {
+    border-bottom-color: rgba(23, 23, 23, 0.1);
+    background: #f4f1ea !important;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-navigation-glass {
+    transition: none !important;
+    will-change: auto;
+  }
+
+  .hero-navigation-glass > .brand-mark > .image {
+    transition: none;
+  }
+}
+
+.philosophy-interactive-section {
+  align-self: stretch;
+  width: 100%;
+  padding: clamp(72px, 8vw, 112px) clamp(24px, 6vw, 88px);
+  box-sizing: border-box;
+  background: #f4f1ea;
+  color: #171717;
+  font-family: 'Manrope', sans-serif;
+}
+
+.philosophy-interactive-inner {
+  width: min(1320px, 100%);
+  margin: 0 auto;
+}
+
+.philosophy-interactive-heading {
+  margin: 0 0 clamp(28px, 3vw, 42px);
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.14);
+  color: #171717;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(28px, 3.2vw, 42px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.philosophy-interactive-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(280px, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: stretch;
+}
+
+.philosophy-image-panel {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.62;
+  overflow: hidden;
+  background: #e8e3d9;
+}
+
+.philosophy-image-panel img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.philosophy-image-panel img.is-active {
+  opacity: 1;
+}
+
+.philosophy-menu {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
+  border-top: 1px solid rgba(23, 23, 23, 0.14);
+}
+
+.philosophy-menu-item {
+  border-bottom: 1px solid rgba(23, 23, 23, 0.14);
+}
+
+.philosophy-menu-trigger {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 21px 0;
+  border: 0;
+  background: transparent;
+  color: #77746c;
+  cursor: pointer;
+  font: inherit;
+  font-size: clamp(16px, 1.25vw, 19px);
+  font-weight: 500;
+  text-align: left;
+  transition: color 0.25s ease;
+}
+
+.philosophy-menu-trigger:hover,
+.philosophy-menu-trigger:focus-visible,
+.philosophy-menu-item.is-active .philosophy-menu-trigger {
+  color: #171717;
+}
+
+.philosophy-menu-trigger:focus-visible {
+  outline: 2px solid #8c6d37;
+  outline-offset: 4px;
+}
+
+.philosophy-menu-item.is-active .philosophy-menu-trigger {
+  font-weight: 600;
+}
+
+.philosophy-menu-icon {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  align-items: center;
+  justify-content: center;
+  color: #77746c;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.philosophy-menu-item.is-active .philosophy-menu-icon {
+  transform: rotate(45deg);
+}
+
+.philosophy-menu-description {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.philosophy-menu-item.is-active .philosophy-menu-description {
+  max-height: 100px;
+  opacity: 1;
+}
+
+.philosophy-menu-description p {
+  margin: 0;
+  padding: 0 26px 22px 0;
+  color: #5f5b52;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .philosophy-interactive-section {
+    padding: 72px 28px;
+  }
+
+  .philosophy-interactive-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .philosophy-image-panel {
+    aspect-ratio: 1.75;
+  }
+
+  .philosophy-menu-trigger {
+    padding: 18px 0;
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 600px) {
+  .philosophy-interactive-section {
+    padding: 60px 22px;
+  }
+
+  .philosophy-interactive-heading {
+    padding-bottom: 16px;
+    margin-bottom: 26px;
+    font-size: 30px;
+  }
+
+  .philosophy-interactive-layout {
+    gap: 22px;
+  }
+
+  .philosophy-image-panel {
+    aspect-ratio: 4 / 3;
+  }
+
+  .philosophy-menu-trigger {
+    padding: 16px 0;
+  }
+
+  .philosophy-menu-description p {
+    padding-bottom: 18px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .philosophy-image-panel img,
+  .philosophy-menu-trigger,
+  .philosophy-menu-icon,
+  .philosophy-menu-description {
+    transition: none;
+  }
+}
+
+.belief-section {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  min-height: clamp(540px, 78vh, 820px);
+  overflow: hidden;
+  box-sizing: border-box;
+  background-image:
+    linear-gradient(rgba(15, 13, 10, 0.52), rgba(15, 13, 10, 0.52)),
+    url("./img/our-belief.webp");
+  background-position: center;
+  background-size: cover;
+  color: #f5f2eb;
+  font-family: 'Manrope', sans-serif;
+}
+
+.belief-heading {
+  position: absolute;
+  top: clamp(76px, 12vh, 126px);
+  left: clamp(24px, 3.2vw, 48px);
+  margin: 0;
+  color: #f5f2eb;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.belief-content {
+  position: absolute;
+  top: 57%;
+  left: 50%;
+  width: min(480px, calc(100% - 48px));
+  transform: translate(-50%, -50%);
+}
+
+.belief-quote {
+  margin: 0;
+  color: #f5f2eb;
+  font-size: clamp(16px, 1.35vw, 18px);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.belief-attribution {
+  margin-top: 16px;
+}
+
+.belief-attribution span {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: rgba(245, 242, 235, 0.55);
+}
+
+.belief-attribution p {
+  margin: 14px 0 0;
+  color: rgba(245, 242, 235, 0.82);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.belief-display {
+  position: absolute;
+  right: clamp(24px, 3.2vw, 48px);
+  bottom: clamp(20px, 3vw, 40px);
+  margin: 0;
+  color: rgba(245, 242, 235, 0.85);
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+@media (max-width: 700px) {
+  .belief-heading {
+    top: 84px;
+  }
+
+  .belief-content {
+    top: 54%;
+    width: calc(100% - 44px);
+  }
+
+  .belief-quote {
+    font-size: 15px;
+  }
+
+  .belief-attribution p {
+    font-size: 12px;
+  }
+
+  .belief-display {
+    font-size: clamp(30px, 3vw, 42px);
+  }
 }
