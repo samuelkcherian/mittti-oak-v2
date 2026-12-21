@@ -6,14 +6,14 @@
 <meta charset="utf-8" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="globals.css">
 <link rel="stylesheet" href="styleguide.css">
 <link rel="stylesheet" href="style.css">
 <style>
 .faq-section,
 .faq-section * {
-  font-family: 'Manrope', sans-serif;
+  font-family: inherit;
 }
 
 .faq-heading {
@@ -121,13 +121,13 @@
     <img class="image" src="img/image-15-2.webp" alt="" decoding="async" width="1920" height="1577" />
     <span class="HERON-AI">MITTTI OAK</span>
   </a>
-  <div class="hero-nav-links" id="mobileNavDrawer" role="group" aria-label="Homepage sections">
-    <a class="nav-link" href="#philosophy" data-scroll-target="philosophy">SAMUEL</a>
-    <a class="nav-link" href="#studio" data-scroll-target="studio">ABOUT</a>
-    <a class="nav-link" href="#approach" data-scroll-target="approach">APPROACH</a>
-    <a class="nav-link" href="projects.html">PROJECTS</a>
+  <div class="hero-nav-links" id="mobileNavDrawer" role="group" aria-label="Primary links">
+    <a class="nav-link" href="projects.html">Projects</a>
+    <a class="nav-link" href="#reactions" data-scroll-target="reactions">Blogs</a>
+    <a class="nav-link" href="#approach" data-scroll-target="approach">Gallery</a>
+    <a class="nav-link" href="#about-intro" data-scroll-target="about-intro">About us</a>
   </div>
-  <a class="CONTACT-US" href="#contact" data-scroll-target="contact">LET&#39;S TALK <span class="nav-arrow" aria-hidden="true">↗</span></a>
+  <a class="CONTACT-US" href="#contact" data-scroll-target="contact">Contact us</a>
   <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
     <span></span>
     <span></span>
@@ -144,7 +144,6 @@
 
     <div class="hero-content-row">
       <div class="hero-left">
-        <div class="hero-kicker">MITTTI OAK &middot; ARCHITECTURE &amp; INTERIORS</div>
         <h1 class="hero-editorial-title" id="heroEditorialTitle">
           <span class="hero-line hero-line--roman">Rooted in earth,</span><br />
           <span class="hero-line hero-line--italic"><em>shaped for living.</em></span>
@@ -161,12 +160,12 @@
       </div>
     </div>
 
-    <div class="hero-metadata-strip" aria-label="Mittti Oak practice highlights">
+    <div class="hero-metadata-strip" aria-label="Mittti Oak studio information">
       <ul class="hero-metadata-list">
-        <li><strong>145+</strong><span>PROJECTS DELIVERED</span></li>
-        <li><strong>21</strong><span>YEARS OF PRACTICE</span></li>
-        <li><strong>36</strong><span>DESIGN HONORS</span></li>
-        <li><strong>14</strong><span>COUNTRIES SERVED</span></li>
+        <li><strong>Bengaluru, Karnataka</strong><span>Studio</span></li>
+        <li><strong>2026</strong><span>Est. since</span></li>
+        <li><strong>Residential &amp; Commercial</strong><span>Speciality</span></li>
+        <li><strong>4.9+</strong><span>Rating</span></li>
       </ul>
     </div>
   </div>
@@ -314,7 +313,7 @@
     </div>
   </div>
 </section>
-<section class="testimonials-section" aria-labelledby="testimonialsHeading">
+<section class="testimonials-section" id="reactions" aria-labelledby="testimonialsHeading">
   <div class="testimonials-inner">
     <h2 class="testimonials-heading" id="testimonialsHeading">Real home, Real reactions</h2>
     <!-- LOCKED: Preserve the reactions carousel and progress data hooks unless explicitly unlocked. -->
@@ -690,14 +689,9 @@
       var heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
       heroTl.fromTo(
-        '.hero-kicker',
-        { clipPath: 'inset(0 100% 0 0)', opacity: 0 },
-        { clipPath: 'inset(0 0% 0 0)', opacity: 1, duration: 0.7 }
-      ).fromTo(
         '.hero-line--roman',
         { clipPath: 'inset(100% 0 0 0)', scale: 1.04, opacity: 0 },
-        { clipPath: 'inset(0% 0 0 0)', scale: 1, opacity: 1, duration: 0.9 },
-        '-=0.45'
+        { clipPath: 'inset(0% 0 0 0)', scale: 1, opacity: 1, duration: 0.9 }
       ).fromTo(
         '.hero-line--italic',
         { clipPath: 'inset(0 100% 0 0)', x: -14, opacity: 0 },
@@ -715,7 +709,7 @@
         '-=0.4'
       );
     } else {
-      gsap.set('.hero-kicker, .hero-line, .hero-editorial-subtitle, .hero-cta-row', {
+      gsap.set('.hero-line, .hero-editorial-subtitle, .hero-cta-row', {
         opacity: 1,
         clipPath: 'none',
         scale: 1,
@@ -892,7 +886,9 @@
     var supportsTilt = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var frameRequested = false;
+    var measureFrameRequested = false;
     var rowObserver = null;
+    var timelineLayout = null;
 
     timeline.classList.add('is-scroll-enhanced');
 
@@ -900,8 +896,7 @@
       return Math.max(min, Math.min(max, value));
     }
 
-    function updateTimeline() {
-      frameRequested = false;
+    function measureTimeline() {
       var timelineBounds = timeline.getBoundingClientRect();
       var zoomScale = timelineBounds.width / timeline.offsetWidth || 1;
       var firstNode = rows[0].querySelector('.approach-dot').getBoundingClientRect();
@@ -910,6 +905,7 @@
       var lastCenter = lastNode.top + lastNode.height / 2;
       var lineOffset = (firstCenter - timelineBounds.top) / zoomScale;
       var lineHeight = Math.max(1, (lastCenter - firstCenter) / zoomScale);
+      var scrollY = window.scrollY;
 
       [baseLine, progressLine].forEach(function (line) {
         line.style.top = lineOffset + 'px';
@@ -917,38 +913,83 @@
         line.style.height = lineHeight + 'px';
       });
 
-      var lineBounds = baseLine.getBoundingClientRect();
-      var viewportFocusY = window.innerHeight * 0.5;
-      var visibleProgress = clamp((viewportFocusY - lineBounds.top) / Math.max(1, lineBounds.height), 0, 1);
-      var milestones = rows.map(function (row) {
+      var rowMetrics = rows.map(function (row) {
         var node = row.querySelector('.approach-dot');
         var nodeBounds = node.getBoundingClientRect();
-        var centerY = nodeBounds.top + nodeBounds.height / 2;
-        var threshold = clamp((centerY - lineBounds.top) / Math.max(1, lineBounds.height), 0, 1);
-        return { node: node, centerY: centerY, threshold: threshold };
+        var rowBounds = row.getBoundingClientRect();
+        return {
+          node: node,
+          center: nodeBounds.top + scrollY + nodeBounds.height / 2,
+          top: rowBounds.top + scrollY,
+          bottom: rowBounds.bottom + scrollY,
+          height: rowBounds.height,
+          centerY: rowBounds.top + scrollY + rowBounds.height / 2
+        };
       });
 
-      milestones.some(function (milestone) {
-        if (Math.abs(milestone.centerY - viewportFocusY) > 0.5) return false;
-        visibleProgress = milestone.threshold;
+      timelineLayout = {
+        lineOffset: lineOffset,
+        lineHeight: lineHeight,
+        lineTop: firstCenter + scrollY,
+        lineDocumentHeight: Math.max(1, lastCenter - firstCenter),
+        rows: rowMetrics
+      };
+      updateTimeline();
+    }
+
+    function updateTimeline() {
+      frameRequested = false;
+      if (!timelineLayout) return;
+
+      var scrollY = window.scrollY;
+      var viewportFocusY = scrollY + window.innerHeight * 0.5;
+      var visibleProgress = clamp(
+        (viewportFocusY - timelineLayout.lineTop) / timelineLayout.lineDocumentHeight,
+        0,
+        1
+      );
+
+      timelineLayout.rows.some(function (milestone) {
+        if (Math.abs(milestone.center - viewportFocusY) > 0.5) return false;
+        visibleProgress = clamp(
+          (milestone.center - timelineLayout.lineTop) / timelineLayout.lineDocumentHeight,
+          0,
+          1
+        );
         return true;
       });
 
+      timeline.style.setProperty('--approach-progress', visibleProgress);
+      traveler.style.setProperty(
+        '--approach-traveler-offset',
+        (timelineLayout.lineOffset - 28 + timelineLayout.lineHeight * visibleProgress) + 'px'
+      );
       var activeIndex = 0;
 
-      timeline.style.setProperty('--approach-progress', visibleProgress);
-      traveler.style.top = (lineOffset + lineHeight * visibleProgress) + 'px';
-
       rows.forEach(function (row, index) {
-        var milestone = milestones[index];
+        var milestone = timelineLayout.rows[index];
         var node = milestone.node;
-        var threshold = milestone.threshold;
-        var rowBounds = row.getBoundingClientRect();
-        var parallax = clamp((rowBounds.top + rowBounds.height / 2 - window.innerHeight / 2) / Math.max(1, window.innerHeight / 2), -1, 1) * 16;
-        var revealThreshold = clamp(threshold - 50 / Math.max(1, lineBounds.height), 0, 1);
+        var threshold = clamp(
+          (milestone.center - timelineLayout.lineTop) / timelineLayout.lineDocumentHeight,
+          0,
+          1
+        );
+        var parallax = clamp(
+          (milestone.centerY - viewportFocusY) / Math.max(1, window.innerHeight / 2),
+          -1,
+          1
+        ) * 16;
+        var revealThreshold = clamp(
+          threshold - 50 / timelineLayout.lineDocumentHeight,
+          0,
+          1
+        );
         var visibleBottom = Math.max(0, window.innerHeight - 40);
-        var visibleHeight = Math.max(0, Math.min(rowBounds.bottom, visibleBottom) - Math.max(rowBounds.top, 0));
-        var visibleRatio = visibleHeight / Math.max(1, rowBounds.height);
+        var visibleHeight = Math.max(
+          0,
+          Math.min(milestone.bottom, scrollY + visibleBottom) - Math.max(milestone.top, scrollY)
+        );
+        var visibleRatio = visibleHeight / Math.max(1, milestone.height);
         var reached = reduceMotion || row.classList.contains('is-revealed') ||
           (!rowObserver && visibleRatio >= 0.05);
 
@@ -972,6 +1013,15 @@
       window.requestAnimationFrame(updateTimeline);
     }
 
+    function scheduleMeasure() {
+      if (measureFrameRequested) return;
+      measureFrameRequested = true;
+      window.requestAnimationFrame(function () {
+        measureFrameRequested = false;
+        measureTimeline();
+      });
+    }
+
     if ('IntersectionObserver' in window) {
       rowObserver = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
@@ -991,7 +1041,7 @@
       var image = media && media.querySelector('img');
       if (!media || !image) return;
 
-      image.addEventListener('load', scheduleUpdate);
+      image.addEventListener('load', scheduleMeasure);
       if (!supportsTilt) return;
 
       media.addEventListener('pointermove', function (event) {
@@ -1010,14 +1060,14 @@
 
     window.addEventListener('scroll', scheduleUpdate, { passive: true });
     window.addEventListener('touchmove', scheduleUpdate, { passive: true });
-    window.addEventListener('resize', scheduleUpdate);
-    window.addEventListener('load', scheduleUpdate, { once: true });
+    window.addEventListener('resize', scheduleMeasure);
+    window.addEventListener('load', scheduleMeasure, { once: true });
 
     if ('ResizeObserver' in window) {
-      new ResizeObserver(scheduleUpdate).observe(timeline);
+      new ResizeObserver(scheduleMeasure).observe(timeline);
     }
 
-    scheduleUpdate();
+    scheduleMeasure();
   })();
 </script>
 <script>
@@ -1218,6 +1268,8 @@
     window.addEventListener('scroll', scheduleNavigationUpdate, { passive: true });
   })();
 </script>
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="smooth-scroll.js"></script>
 <script>
   (function () {
     var faqItems = document.querySelectorAll('.faq-item');

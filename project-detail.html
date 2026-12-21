@@ -17,7 +17,7 @@
 <body>
   <div class="heron-AI-desktop project-detail-shell">
     <div class="hero-and-navigation">
-      <nav class="hero-navigation-glass project-detail-nav" id="projectDetailNav" aria-label="Primary navigation">
+      <nav class="hero-navigation-glass" id="projectDetailNav" aria-label="Primary navigation">
         <div class="top-border"></div>
         <div class="navigation-baseline"></div>
         <div class="hero-baseline"></div>
@@ -28,13 +28,13 @@
           <img class="image" src="img/image-15-2.webp" alt="" decoding="async" width="1920" height="1577" />
           <span class="HERON-AI">MITTTI OAK</span>
         </a>
-        <div class="hero-nav-links" id="mobileNavDrawer" role="group" aria-label="Homepage sections">
-          <a class="nav-link" href="index.html#philosophy">SAMUEL</a>
-          <a class="nav-link" href="index.html#about-intro">ABOUT</a>
-          <a class="nav-link" href="index.html#approach">APPROACH</a>
-          <a class="nav-link is-active" href="projects.html" aria-current="page">PROJECTS</a>
+        <div class="hero-nav-links" id="mobileNavDrawer" role="group" aria-label="Primary links">
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link" href="index.html#reactions">Blogs</a>
+          <a class="nav-link" href="index.html#approach">Gallery</a>
+          <a class="nav-link" href="index.html#about-intro">About us</a>
         </div>
-        <a class="CONTACT-US" href="index.html#contact">LET&#39;S TALK <span class="nav-arrow" aria-hidden="true">↗</span></a>
+        <a class="CONTACT-US" href="#contact">Contact us</a>
         <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
           <span></span>
           <span></span>
@@ -75,9 +75,80 @@
         </div>
       </section>
     </main>
+    <footer class="studio-footer" id="contact" data-seasonal="christmas">
+      <div class="studio-footer-banner">
+        <img src="img/footer-background.webp" alt="" loading="lazy" decoding="async" />
+        <aside class="studio-footer-intro-card" aria-label="Studio introduction">
+          <h2>Build your dream space with us</h2>
+          <p>Thoughtful interiors shaped around light, natural materials, and the everyday routines of your home or workspace.</p>
+          <a class="studio-footer-contact" href="#contact">
+            <span>Contact us</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </aside>
+      </div>
+      <div class="studio-footer-inner">
+        <div class="studio-footer-directory" aria-label="Footer directory">
+          <nav class="studio-footer-column" aria-label="Sitemap">
+            <h2>Sitemap</h2>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="index.html#approach">Approach</a>
+            <a href="index.html#studio">About</a>
+            <a href="index.html#contact">Let's talk</a>
+          </nav>
+          <div class="studio-footer-column">
+            <h2>Visit</h2>
+            <address>Bengaluru,<br />Karnataka, India</address>
+          </div>
+          <div class="studio-footer-column">
+            <h2>Work With Us</h2>
+            <a href="mailto:mitttioak@gmail.com">mitttioak@gmail.com</a>
+            <a href="tel:+919663555681">+91 96635 55681</a>
+            <a href="https://wa.me/919663555681" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
+        </div>
+        <div class="studio-footer-wordmark-wrap">
+          <p class="studio-footer-wordmark" aria-hidden="true">Mittti Oak</p>
+        </div>
+        <div class="studio-footer-meta">
+          <nav class="studio-footer-socials" aria-label="Social media">
+            <a href="https://www.instagram.com/mittti_oak?cnvx=eHhnYjVkd2x2bjlq" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+          </nav>
+          <span>© 2026 Mittti Oak Studio</span>
+        </div>
+      </div>
+      <div class="seasonal-greeting" role="status">
+        <span>Season's greetings from Mittti Oak.</span>
+        <button class="seasonal-greeting-dismiss" type="button" aria-label="Dismiss seasonal greeting">&times;</button>
+      </div>
+    </footer>
   </div>
+  <script>
+    (function () {
+      var shell = document.querySelector('.project-detail-shell');
+      if (!shell) return;
+
+      function fitDesktop() {
+        if (window.innerWidth > 900) {
+          var zoom = document.documentElement.clientWidth / 1440;
+          shell.style.zoom = zoom.toString();
+          shell.style.setProperty('--site-zoom', zoom.toString());
+        } else {
+          shell.style.zoom = '';
+          shell.style.setProperty('--site-zoom', '1');
+        }
+      }
+
+      fitDesktop();
+      window.addEventListener('resize', fitDesktop);
+    })();
+  </script>
   <script src="project-transitions.js"></script>
   <script src="projects-data.js"></script>
   <script src="project-detail.js"></script>
+  <script src="seasonal-greeting.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="smooth-scroll.js"></script>
 </body>
 </html>

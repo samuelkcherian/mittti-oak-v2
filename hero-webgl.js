@@ -216,10 +216,18 @@
         var travel = Math.max(1, scrollTrack.offsetHeight - window.innerHeight);
         setProgress(Math.max(0, Math.min(1, -rect.top / travel)));
       };
-      window.addEventListener('scroll', updateFromScroll, { passive: true });
-      window.addEventListener('touchmove', updateFromScroll, { passive: true });
-      window.addEventListener('resize', updateFromScroll);
-      updateFromScroll();
+      var updateFrame = 0;
+      var scheduleUpdate = function () {
+        if (updateFrame) return;
+        updateFrame = window.requestAnimationFrame(function () {
+          updateFrame = 0;
+          updateFromScroll();
+        });
+      };
+      window.addEventListener('scroll', scheduleUpdate, { passive: true });
+      window.addEventListener('touchmove', scheduleUpdate, { passive: true });
+      window.addEventListener('resize', scheduleUpdate);
+      scheduleUpdate();
     }
 
     setProgress(state.t);
