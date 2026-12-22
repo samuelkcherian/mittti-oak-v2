@@ -4,17 +4,16 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f4f1ea" />
-  <title>Mittti Oak | Home interior designers in Bengaluru</title>
-  <meta name="description" content="Mittti Oak (Mitti Oak) — bespoke home interior designers in Bengaluru. End-to-end residential &amp; commercial spaces. Call or WhatsApp +91 96635 55681." />
-  <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-  <link rel="icon" href="/favicon.png" type="image/png" sizes="48x48">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
-  <meta property="og:title" content="Mittti Oak | Home interior designers in Bengaluru" />
-  <meta property="og:description" content="Mittti Oak (Mitti Oak) — bespoke home interior designers in Bengaluru. End-to-end residential &amp; commercial spaces. Call or WhatsApp +91 96635 55681." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://mitttioak.com/project-detail.html" />
-  <meta property="og:image" content="https://mitttioak.com/img/footer-background.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <script>
+    (function () {
+      if (sessionStorage.getItem('mittti_greeting_shown') === 'true') {
+        document.documentElement.classList.add('greeting-already-shown');
+      } else {
+        sessionStorage.setItem('mittti_greeting_shown', 'true');
+      }
+    })();
+  </script>
+  <title>Project | Mittti Oak</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -35,7 +34,7 @@
         <div class="left-border"></div>
         <div class="right-border"></div>
         <a class="brand-mark" href="index.html" aria-label="Mittti Oak home">
-          <img class="image" src="img/image-15-2.webp" alt="" decoding="async" width="1920" height="1577" />
+          <img class="image" src="/img/image-15-2.webp" alt="" decoding="async" width="1920" height="1577" />
           <span class="HERON-AI">MITTTI OAK</span>
         </a>
         <div class="hero-nav-links" id="mobileNavDrawer" role="group" aria-label="Primary links">
@@ -68,7 +67,6 @@
           <div class="project-detail-divider"></div>
           <div class="project-detail-information">
             <dl class="project-detail-metadata">
-              <div><dt>Client</dt><dd>—</dd></div>
               <div><dt>Type</dt><dd id="projectType"></dd></div>
               <div><dt>Location</dt><dd id="projectLocation"></dd></div>
             </dl>

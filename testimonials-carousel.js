@@ -9,22 +9,22 @@ function initReactionsCarousel() {
     {
       name: 'Keerthana',
       initials: 'K',
-      image: 'img/projects/luxury/european/elegant-sage-green-living-room.webp',
-      alt: 'Sage-green living room with soft seating and warm accents',
+      image: 'img/projects/Modern Luxury/warm-neutral-living-room-elegance.webp',
+      alt: 'Warm neutral living room with a deep blue sofa and botanical arches',
       quote: 'Honestly, we wanted a home with a little bit of everything — character, warmth, style and a touch of quirkiness! The mix of mid-century furniture, earthy Wabi-Sabi textures and organic forms turned out to be just what we had in mind. We love how nothing feels too perfect or overdone, yet everything comes together beautifully. It’s cosy, full of personality and has its own little vibe!'
     },
     {
       name: 'Ashwin',
       initials: 'A',
-      image: 'img/projects/traditional/chettinad/walnut-and-sage-kitchen-retreat.webp',
-      alt: 'Walnut kitchen with sage details and a warm, natural palette',
+      image: 'img/projects/contemporary/warm-walnut-kitchen-arched-entry-indoor-tree.webp',
+      alt: 'Warm walnut kitchen with an arched entry and indoor tree',
       quote: 'Right from the beginning, we wanted our home to have a traditional feel without looking too old-fashioned. We love the way the Chettinad influences come through in the wooden details, earthy colours and little design elements. Every space feels warm and inviting, with a lovely mix of tradition and modern comfort. It feels like a home with a story, and that’s exactly what we wanted.'
     },
     {
       name: 'Shreya & Ajay',
       initials: 'S&A',
-      image: 'img/projects/contemporary/contemporary/open-plan-living-staircase-dining-courtyard.webp',
-      alt: 'Contemporary open-plan home with a bright dining space and courtyard',
+      image: 'img/shreya-ajay.webp',
+      alt: 'Warm living room with a sculptural Buddha, round mirror, and timber details',
       quote: 'We wanted a home that brought together our roots in Mysore and Kolkata while embracing our modern lifestyle. Since we live with our parents, creating a space that felt warm, comfortable and welcoming for everyone was important to us. We love how the design blends subtle traditional touches with a contemporary feel. It feels personal, effortless and truly like home — a beautiful mix of both our worlds.'
     }
   ];
