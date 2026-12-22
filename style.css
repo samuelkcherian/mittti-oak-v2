@@ -6987,7 +6987,7 @@ body #top.heron-AI-desktop img.image-5 {
   color: #2A2927;
   font-family: var(--font-sans);
   font-size: 15px !important;
-  font-weight: 600;
+  font-weight: 500;
   letter-spacing: 0.015em !important;
   line-height: 1 !important;
 }
@@ -7015,9 +7015,9 @@ body #top.heron-AI-desktop img.image-5 {
   padding: 10px 0;
   color: #2A2927;
   font-family: var(--font-sans);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.045em;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.015em;
   line-height: 1.2;
   opacity: 0.72;
   text-decoration: none;
@@ -7077,9 +7077,9 @@ body #top.heron-AI-desktop img.image-5 {
   background: #2A2927;
   color: #F6F3EC !important;
   font-family: var(--font-sans);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.015em;
   line-height: 1;
   text-decoration: none;
   transition: color 0.22s ease, background-color 0.22s ease, transform 0.22s ease;
@@ -9143,11 +9143,6 @@ body #top.heron-AI-desktop img.image-5 {
   pointer-events: none;
 }
 
-.hero-navigation-glass > .brand-mark > .image {
-  filter: brightness(0) invert(1);
-  transition: filter 0.25s ease;
-}
-
 .heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle {
   border-color: rgba(255, 255, 255, 0.55);
 }
@@ -9168,10 +9163,6 @@ body #top.heron-AI-desktop img.image-5 {
 .heron-AI-desktop .hero-navigation-glass.is-scrolled > .brand-mark > .HERON-AI,
 .heron-AI-desktop .hero-navigation-glass.is-scrolled .nav-link {
   color: #171717 !important;
-}
-
-.heron-AI-desktop .hero-navigation-glass.is-scrolled > .brand-mark > .image {
-  filter: brightness(0);
 }
 
 .heron-AI-desktop .hero-navigation-glass.is-scrolled .nav-link:hover,
@@ -10614,7 +10605,7 @@ html.lenis.lenis-smooth {
     min-height: 30px;
     padding: 8px 0;
     border-bottom: 0;
-    font-size: 10px;
+    font-size: 13px;
   }
 
   .hero-navigation-glass .hero-nav-links .nav-link::after {
