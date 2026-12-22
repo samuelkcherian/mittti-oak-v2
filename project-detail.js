@@ -19,7 +19,9 @@
     throw new Error("Project detail page is missing required layout elements.");
   }
 
-  document.title = `${project.title} — Mittti Oak`;
+  document.title = project.title
+    ? `${project.title} — Mittti Oak`
+    : "Mittti Oak | Home interior designers in Bengaluru";
   heroImage.src = project.heroImage;
   heroImage.alt = `${project.title} interior`;
   document.getElementById("projectTitle").textContent = project.title;

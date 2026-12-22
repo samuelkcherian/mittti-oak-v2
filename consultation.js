@@ -5,12 +5,8 @@
   const statusBox = document.getElementById("consultationStatus");
   const submitBtn = document.getElementById("consultationSubmitBtn");
   const nameInput = document.getElementById("consultName");
-  const emailInput = document.getElementById("consultEmail");
   const phoneInput = document.getElementById("consultPhone");
-  const typeSelect = document.getElementById("consultType");
-  const projectNameInput = document.getElementById("consultProjectName");
-  const messageInput = document.getElementById("consultMessage");
-  const verifyCheckbox = document.getElementById("consultVerify");
+  const cityHomeTypeInput = document.getElementById("consultCityHomeType");
 
   if (!modal || !form) return;
 
@@ -71,15 +67,6 @@
       setFieldError("name", nameInput, "");
     }
 
-    const email = (emailInput.value || "").trim();
-    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    if (!emailOk) {
-      setFieldError("email", emailInput, "Please enter a valid email address.");
-      valid = false;
-    } else {
-      setFieldError("email", emailInput, "");
-    }
-
     const phone = (phoneInput.value || "").trim();
     const phoneDigits = phone.replace(/\D/g, "");
     if (phoneDigits.length < 7 || phoneDigits.length > 15) {
@@ -89,27 +76,12 @@
       setFieldError("phone", phoneInput, "");
     }
 
-    const projectType = (typeSelect.value || "").trim();
-    if (!projectType) {
-      setFieldError("projectType", typeSelect, "Please select a project type.");
+    const cityHomeType = (cityHomeTypeInput.value || "").trim();
+    if (!cityHomeType) {
+      setFieldError("cityHomeType", cityHomeTypeInput, "Please enter your city and home type.");
       valid = false;
     } else {
-      setFieldError("projectType", typeSelect, "");
-    }
-
-    const message = (messageInput.value || "").trim();
-    if (message.length < 10) {
-      setFieldError("message", messageInput, "Please share a brief message (at least 10 characters).");
-      valid = false;
-    } else {
-      setFieldError("message", messageInput, "");
-    }
-
-    if (!verifyCheckbox.checked) {
-      setFieldError("verified", verifyCheckbox, "Please confirm the verification checkbox before submitting.");
-      valid = false;
-    } else {
-      setFieldError("verified", verifyCheckbox, "");
+      setFieldError("cityHomeType", cityHomeTypeInput, "");
     }
 
     return valid;
@@ -139,11 +111,10 @@
     }
   });
 
-  [nameInput, emailInput, phoneInput, typeSelect, messageInput, verifyCheckbox].forEach((el) => {
+  [nameInput, phoneInput, cityHomeTypeInput].forEach((el) => {
     if (!el) return;
-    const evt = el.tagName === "SELECT" || el.type === "checkbox" ? "change" : "input";
-    el.addEventListener(evt, () => {
-      if (el.classList.contains("is-invalid") || el === verifyCheckbox) {
+    el.addEventListener("input", () => {
+      if (el.classList.contains("is-invalid")) {
         validateForm();
       }
     });
@@ -174,12 +145,8 @@
 
     const payload = {
       name: nameInput.value.trim(),
-      email: emailInput.value.trim(),
       phone: phoneInput.value.trim(),
-      projectType: typeSelect.value.trim(),
-      projectName: (projectNameInput.value || "").trim(),
-      message: messageInput.value.trim(),
-      verified: Boolean(verifyCheckbox.checked)
+      cityHomeType: cityHomeTypeInput.value.trim()
     };
 
     const originalLabel = submitBtn.textContent;

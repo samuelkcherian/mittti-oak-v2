@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mitttioak.com/sitemap.xml
