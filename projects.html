@@ -4,6 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f4f1ea" />
+  <script>
+    (function () {
+      if (sessionStorage.getItem('mittti_greeting_shown') === 'true') {
+        document.documentElement.classList.add('greeting-already-shown');
+      } else {
+        sessionStorage.setItem('mittti_greeting_shown', 'true');
+      }
+    })();
+  </script>
   <title>Our Projects | Mittti Oak</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

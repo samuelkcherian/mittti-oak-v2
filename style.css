@@ -10466,6 +10466,10 @@ html.lenis.lenis-smooth {
   display: inline-flex;
 }
 
+.greeting-already-shown [data-seasonal="christmas"] .seasonal-greeting {
+  display: none;
+}
+
 .seasonal-greeting-dismiss {
   display: grid;
   width: 20px;
@@ -10705,5 +10709,99 @@ html.lenis.lenis-smooth {
     gap: 8px;
     padding: 8px 12px;
     font-size: 0.78rem;
+  }
+}
+
+.project-detail-shell .project-detail-hero {
+  height: calc(100vh / var(--site-zoom, 1));
+  height: calc(100svh / var(--site-zoom, 1));
+  min-height: 540px;
+}
+
+.project-detail-shell .project-detail-hero::before {
+  height: 36%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35) 0%, transparent 100%);
+}
+
+.project-detail-shell .project-detail-hero-scrim {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.22) 38%, transparent 100%);
+}
+
+.project-detail-shell .project-detail-title-bar {
+  padding: 0 clamp(24px, 5vw, 80px) clamp(2.5rem, 5vh, 4rem);
+  border: 0;
+  background: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.project-detail-shell .project-detail-title {
+  text-shadow: 0 2px 22px rgba(0, 0, 0, 0.35);
+}
+
+.project-detail-shell .project-detail-intro .project-detail-lead {
+  max-width: 34ch;
+  margin: 0 0 clamp(40px, 6vw, 80px);
+  color: #171717;
+  font-size: clamp(1.4rem, 2.2vw, 1.95rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+}
+
+.project-detail-shell .project-detail-information {
+  display: grid;
+  grid-template-columns: minmax(0, 32%) minmax(0, 48%);
+  justify-content: space-between;
+  gap: 0;
+  padding-top: clamp(28px, 4vw, 48px);
+}
+
+.project-detail-shell .project-detail-metadata {
+  margin: 0;
+}
+
+.project-detail-shell .project-detail-metadata > div {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.14);
+}
+
+.project-detail-shell .project-detail-metadata > div:first-child {
+  padding-top: 0;
+}
+
+.project-detail-shell .project-detail-metadata dt {
+  color: #777;
+  font-size: 0.82rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.project-detail-shell .project-detail-metadata dd {
+  color: #171717;
+  font-size: 0.88rem;
+  text-align: right;
+}
+
+.project-detail-shell .project-detail-story {
+  width: 100%;
+  max-width: 54ch;
+  justify-self: end;
+}
+
+@media (max-width: 760px) {
+  .project-detail-shell .project-detail-information {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(32px, 6vw, 48px);
+  }
+
+  .project-detail-shell .project-detail-story {
+    justify-self: start;
   }
 }
