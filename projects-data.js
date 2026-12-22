@@ -61,11 +61,11 @@ window.PROJECTS = [
     type: "Residential Interiors",
     lead: "Clean architectural lines, soft neutral palettes and thoughtfully integrated storage define these minimalist home interiors. Natural daylight, subtle textures and uncluttered spaces create a calming balance of functionality and understated elegance, bringing simplicity to modern everyday living.",
     story: [],
-    heroImage: "img/projects/Minimalism/Warm Minimalist Kitchen with Sunlit Shadows.png",
+    heroImage: "img/projects/Minimalism/Warm Minimalist Kitchen with Sunlit Shadows.webp",
     gallery: [
-      "img/projects/Minimalism/Minimalist Gallery with Loop Sculpture.png",
-      "img/projects/Minimalism/Modern Beige Kitchen with Top Filler Panel.png",
-      "img/projects/Minimalism/Sunlit Minimalist Kitchen with Sculptural Stools.png"
+      "img/projects/Minimalism/Minimalist Gallery with Loop Sculpture.webp",
+      "img/projects/Minimalism/Modern Beige Kitchen with Top Filler Panel.webp",
+      "img/projects/Minimalism/Sunlit Minimalist Kitchen with Sculptural Stools.webp"
     ]
   },
   {
