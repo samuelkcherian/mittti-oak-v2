@@ -58,9 +58,6 @@ body.contact-page-body {
   font-weight: 400;
   letter-spacing: -0.07em;
   line-height: 1.05;
-  opacity: 0;
-  transform: translateY(16px);
-  animation: contact-page-entry 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.04s both;
 }
 
 .contact-page-grid {
@@ -68,12 +65,6 @@ body.contact-page-body {
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   gap: clamp(180px, 28.5vw, 330px);
   padding-top: clamp(24px, 2.4vw, 34px);
-}
-
-.contact-page-details {
-  opacity: 0;
-  transform: translateY(16px);
-  animation: contact-page-entry 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
 }
 
 .contact-page-details h2 {
@@ -129,9 +120,6 @@ body.contact-page-body {
   font-weight: 400;
   letter-spacing: -0.015em;
   line-height: 1.4;
-  opacity: 0;
-  transform: translateY(16px);
-  animation: contact-page-entry 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
 }
 
 .contact-page-form {
@@ -145,16 +133,7 @@ body.contact-page-body {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  opacity: 0;
-  transform: translateY(16px);
-  animation: contact-page-entry 0.62s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
-
-.contact-page-field:nth-child(1) { animation-delay: 0.24s; }
-.contact-page-field:nth-child(2) { animation-delay: 0.29s; }
-.contact-page-field:nth-child(3) { animation-delay: 0.34s; }
-.contact-page-field:nth-child(4) { animation-delay: 0.39s; }
-.contact-page-field:nth-child(5) { animation-delay: 0.44s; }
 
 .contact-page-field label {
   color: #373630;
@@ -254,17 +233,6 @@ body.contact-page-body {
   outline-offset: 3px;
 }
 
-@keyframes contact-page-entry {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 @media (min-width: 901px) {
   body > div.heron-AI-desktop.contact-page-shell {
     width: 1440px;
@@ -292,6 +260,32 @@ body.contact-page-body {
 
   .contact-page-title {
     font-size: clamp(2.5rem, 10vw, 3.5rem);
+    letter-spacing: -0.02em;
+  }
+
+  .contact-page-details h2,
+  .contact-page-details address,
+  .contact-page-field label,
+  .contact-page-submit {
+    font-size: 15px;
+  }
+
+  .contact-page-details address {
+    line-height: 1.65;
+  }
+
+  .contact-page-form-intro {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .contact-page-field input,
+  .contact-page-field textarea {
+    font-size: 16px;
+  }
+
+  .contact-page-field {
+    gap: 6px;
   }
 
   .contact-page-grid {
@@ -317,20 +311,11 @@ body.contact-page-body {
   }
 
   .contact-page-form {
-    gap: 20px;
+    gap: 24px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .contact-page-title,
-  .contact-page-details,
-  .contact-page-form-intro,
-  .contact-page-field {
-    opacity: 1;
-    transform: none;
-    animation: none;
-  }
-
   .contact-page-details address a,
   .contact-page-field input,
   .contact-page-field textarea,

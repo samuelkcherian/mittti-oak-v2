@@ -963,8 +963,7 @@
           center: nodeBounds.top + scrollY + nodeBounds.height / 2,
           top: rowBounds.top + scrollY,
           bottom: rowBounds.bottom + scrollY,
-          height: rowBounds.height,
-          centerY: rowBounds.top + scrollY + rowBounds.height / 2
+          height: rowBounds.height
         };
       });
 
@@ -1015,11 +1014,6 @@
           0,
           1
         );
-        var parallax = clamp(
-          (milestone.centerY - viewportFocusY) / Math.max(1, window.innerHeight / 2),
-          -1,
-          1
-        ) * 16;
         var revealThreshold = clamp(
           threshold - 50 / timelineLayout.lineDocumentHeight,
           0,
@@ -1034,7 +1028,6 @@
         var reached = reduceMotion || row.classList.contains('is-revealed') ||
           (!rowObserver && visibleRatio >= 0.05);
 
-        row.style.setProperty('--approach-parallax', parallax.toFixed(2) + 'px');
         node.classList.toggle('is-passed', visibleProgress >= threshold);
         row.classList.toggle('is-approaching',
           (visibleRatio >= 0.025 || visibleProgress >= revealThreshold) && !reached);
@@ -1068,10 +1061,11 @@
         entries.forEach(function (entry) {
           if (entry.isIntersecting && entry.intersectionRatio >= 0.05) {
             entry.target.classList.add('is-revealed');
+            rowObserver.unobserve(entry.target);
           }
         });
         scheduleUpdate();
-      }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+      }, { threshold: 0.05, rootMargin: '0px 0px 120px 0px' });
       rows.forEach(function (row) {
         rowObserver.observe(row);
       });
@@ -1246,7 +1240,7 @@
         section.classList.add('is-in-view');
         observer.unobserve(section);
       });
-    }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.01, rootMargin: '0px 0px 120px 0px' });
 
     observer.observe(section);
   })();

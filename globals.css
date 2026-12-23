@@ -12,12 +12,24 @@ body {
 :root {
   --font-sans: 'Manrope', sans-serif;
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
-  --dur-reveal: 0.85s;
+  --dur-reveal: 0.65s;
 }
 
 html,
 body {
   font-family: var(--font-sans);
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 h1,
@@ -37,6 +49,47 @@ li,
 span {
   font-family: inherit;
 }
+
+@media (max-width: 991px) {
+  body {
+    color: #1f1b16;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: inherit;
+    letter-spacing: -0.02em;
+  }
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 650ms var(--ease-editorial),
+    transform 650ms var(--ease-editorial);
+}
+
+.scroll-reveal.is-scroll-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  .scroll-reveal.is-scroll-revealed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 /* a blue color as a generic focus style */
 button:focus-visible {
   outline: 2px solid #4a90e2 !important;

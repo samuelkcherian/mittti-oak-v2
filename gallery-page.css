@@ -339,6 +339,12 @@ body.gallery-page-body {
     padding: 56px 12px 64px;
   }
 
+  .gallery-image-error,
+  .gallery-lightbox-caption {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
   .gallery-lightbox-image {
     max-height: calc(100vh - 132px);
   }

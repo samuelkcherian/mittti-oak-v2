@@ -231,6 +231,7 @@ html {
 
   .projects-page-title {
     font-size: clamp(40px, 12vw, 56px);
+    letter-spacing: -0.02em;
   }
 
   .projects-page-intro-row {
@@ -240,7 +241,8 @@ html {
   }
 
   .projects-page-copy {
-    font-size: 14px;
+    font-size: 16px;
+    line-height: 1.65;
   }
 
   .projects-page-grid {

@@ -167,12 +167,12 @@
 }
 
 .material-associations.has-scroll-reveal .material-associations-subtitle {
-  transition-delay: 90ms;
+  transition-delay: 45ms;
 }
 
 .material-associations.has-scroll-reveal .material-associations-divider {
   transition-property: transform;
-  transition-delay: 180ms;
+  transition-delay: 0ms;
 }
 
 .material-associations.has-scroll-reveal .material-associations-row {

@@ -7,7 +7,7 @@
 
   var rows = section.querySelectorAll('.material-associations-row');
   Array.prototype.forEach.call(rows, function (row, index) {
-    row.style.setProperty('--association-delay', (270 + index * 90) + 'ms');
+    row.style.setProperty('--association-delay', (index * 45) + 'ms');
   });
 
   var reduceMotion = window.matchMedia &&
@@ -28,8 +28,8 @@
       observer.unobserve(section);
     });
   }, {
-    threshold: 0.08,
-    rootMargin: '0px 0px -40px 0px'
+    threshold: 0.01,
+    rootMargin: '0px 0px 120px 0px'
   });
 
   observer.observe(section);
