@@ -1214,6 +1214,7 @@
 <script>
   (function () {
     var nav = document.querySelector('.hero-navigation-glass');
+    var heroTrack = document.getElementById('heroScrollTrack');
     if (!nav) return;
 
     var lastScrollY = Math.max(0, window.scrollY);
@@ -1230,14 +1231,15 @@
       frameRequested = false;
       var scrollY = Math.max(0, window.scrollY);
       var delta = scrollY - lastScrollY;
+      var isPastHero = !heroTrack ||
+        heroTrack.getBoundingClientRect().bottom <= nav.offsetHeight;
+      nav.classList.toggle('is-scrolled', isPastHero);
 
       if (scrollY <= 80) {
-        nav.classList.remove('is-scrolled');
         setHidden(false);
         scrollDirection = 0;
         directionDistance = 0;
       } else {
-        nav.classList.add('is-scrolled');
         if (delta !== 0) {
           var nextDirection = delta > 0 ? 1 : -1;
           if (nextDirection !== scrollDirection) {

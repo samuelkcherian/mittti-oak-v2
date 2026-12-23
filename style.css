@@ -10887,3 +10887,52 @@ html.lenis.lenis-smooth {
     line-height: 1.65;
   }
 }
+
+.heron-AI-desktop .hero-navigation-glass {
+  background: #ffffff !important;
+}
+
+.heron-AI-desktop .hero-and-navigation:not(.is-menu-open) > .hero-navigation-glass.is-scrolled {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+.heron-AI-desktop:not(#galleryPage) .hero-navigation-glass > .brand-mark,
+.heron-AI-desktop:not(#galleryPage) .hero-navigation-glass > .brand-mark > .HERON-AI,
+.heron-AI-desktop:not(#galleryPage) .hero-navigation-glass .nav-link:not(:hover):not(.is-active):not(:focus-visible) {
+  color: #1f1b16 !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass.is-scrolled > .CONTACT-US {
+  color: #1f1b16 !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle {
+  border-color: rgba(31, 27, 22, 0.5) !important;
+}
+
+.heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle span {
+  background-color: #1f1b16 !important;
+}
+
+#top .hero-and-navigation:not(.is-menu-open) > .hero-navigation-glass:not(.is-scrolled) {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+#top .hero-and-navigation:not(.is-menu-open) > .hero-navigation-glass:not(.is-scrolled) > .brand-mark,
+#top .hero-and-navigation:not(.is-menu-open) > .hero-navigation-glass:not(.is-scrolled) > .brand-mark > .HERON-AI,
+#top .hero-and-navigation:not(.is-menu-open) > .hero-navigation-glass:not(.is-scrolled) .nav-link:not(:hover):not(.is-active):not(:focus-visible) {
+  color: #f7f5ef !important;
+}
+
+#top .hero-and-navigation:not(.is-menu-open) > .hero-navigation-glass:not(.is-scrolled) > .mobile-menu-toggle {
+  border-color: rgba(255, 255, 255, 0.55) !important;
+}
+
+#top .hero-and-navigation:not(.is-menu-open) > .hero-navigation-glass:not(.is-scrolled) > .mobile-menu-toggle span {
+  background-color: #f7f5ef !important;
+}
