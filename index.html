@@ -821,56 +821,11 @@
       });
     });
 
-    // OUR PHILOSOPHY: editorial intro reveal
-    var philosophyHeader = document.querySelector('.philosophy-accordion-section .pa-header');
-    if (philosophyHeader && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-      var philosophyEyebrow = philosophyHeader.querySelector('.pa-eyebrow');
-      var philosophyTitle = philosophyHeader.querySelector('.pa-heading');
-      var philosophyIntro = gsap.timeline({
-        scrollTrigger: {
-          trigger: philosophyHeader,
-          start: 'top 82%',
-          once: true
-        }
-      });
-
-      philosophyIntro
-        .fromTo(philosophyEyebrow,
-          { autoAlpha: 0, y: 8 },
-          { autoAlpha: 1, y: 0, duration: 0.4, ease: 'power2.out' }
-        )
-        .fromTo(philosophyTitle,
-          { autoAlpha: 0, y: 24 },
-          { autoAlpha: 1, y: 0, duration: 0.6, ease: 'power3.out' },
-          '-=0.1'
-        );
-    }
-
     // OUR PHILOSOPHY: sticky stacking-card depth effect
     var stackCards = document.querySelectorAll('#philosophyStack .pa-stack-card');
     if (stackCards.length && typeof ScrollTrigger !== 'undefined' &&
         !window.matchMedia('(max-width: 768px)').matches) {
       stackCards.forEach(function (card, idx) {
-        var illustration = card.querySelector('.pa-icon-tile img');
-        if (illustration) {
-          gsap.fromTo(illustration,
-            { scale: 0.95, opacity: 0, y: 12 },
-            {
-              scale: 1,
-              opacity: 1,
-              y: 0,
-              ease: 'none',
-              force3D: true,
-              scrollTrigger: {
-                trigger: card,
-                start: 'top 85%',
-                end: 'top ' + (100 + idx * 24) + 'px',
-                scrub: true
-              }
-            }
-          );
-        }
-
         if (idx < stackCards.length - 1) {
           var nextCard = stackCards[idx + 1];
           var cardBody = card.querySelector('.pa-card-body');
@@ -930,6 +885,14 @@
     var measureFrameRequested = false;
     var rowObserver = null;
     var timelineLayout = null;
+
+    rows.forEach(function (row) {
+      var isBelowViewport = row.getClientRects().length &&
+        row.getBoundingClientRect().top >= window.innerHeight;
+      if (reduceMotion || !('IntersectionObserver' in window) || !isBelowViewport) {
+        row.classList.add('is-revealed');
+      }
+    });
 
     timeline.classList.add('is-scroll-enhanced');
 
@@ -1025,8 +988,7 @@
           Math.min(milestone.bottom, scrollY + visibleBottom) - Math.max(milestone.top, scrollY)
         );
         var visibleRatio = visibleHeight / Math.max(1, milestone.height);
-        var reached = reduceMotion || row.classList.contains('is-revealed') ||
-          (!rowObserver && visibleRatio >= 0.05);
+        var reached = reduceMotion || row.classList.contains('is-revealed');
 
         node.classList.toggle('is-passed', visibleProgress >= threshold);
         row.classList.toggle('is-approaching',
@@ -1059,15 +1021,14 @@
     if ('IntersectionObserver' in window) {
       rowObserver = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting && entry.intersectionRatio >= 0.05) {
-            entry.target.classList.add('is-revealed');
-            rowObserver.unobserve(entry.target);
-          }
+          if (!entry.isIntersecting && entry.boundingClientRect.top >= window.innerHeight) return;
+          entry.target.classList.add('is-revealed');
+          rowObserver.unobserve(entry.target);
         });
         scheduleUpdate();
-      }, { threshold: 0.05, rootMargin: '0px 0px 120px 0px' });
+      }, { threshold: 0.01 });
       rows.forEach(function (row) {
-        rowObserver.observe(row);
+        if (!row.classList.contains('is-revealed')) rowObserver.observe(row);
       });
     }
 
@@ -1228,7 +1189,9 @@
       touchHoverQuery.addListener(scheduleTouchActivePrinciple);
     }
 
-    if (reduceMotion || !('IntersectionObserver' in window)) {
+    var sectionIsBelowViewport = section.getClientRects().length &&
+      section.getBoundingClientRect().top >= window.innerHeight;
+    if (reduceMotion || !('IntersectionObserver' in window) || !sectionIsBelowViewport) {
       section.classList.add('is-in-view');
       return;
     }
@@ -1236,11 +1199,11 @@
     section.classList.add('has-scroll-reveal');
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
+        if (!entry.isIntersecting && entry.boundingClientRect.top >= window.innerHeight) return;
         section.classList.add('is-in-view');
         observer.unobserve(section);
       });
-    }, { threshold: 0.01, rootMargin: '0px 0px 120px 0px' });
+    }, { threshold: 0.01 });
 
     observer.observe(section);
   })();

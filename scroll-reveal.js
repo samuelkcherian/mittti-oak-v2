@@ -38,78 +38,56 @@
   resetExitTransitionState();
   global.addEventListener('pageshow', resetExitTransitionState);
 
-  function WordReveal(element, options) {
-    options = options || {};
+  function isBelowViewport(element) {
+    if (!element.getClientRects().length) return false;
+    return element.getBoundingClientRect().top >= global.innerHeight;
+  }
+
+  function WordReveal(element) {
     if (!element || element.nodeType !== 1 || element.classList.contains('word-reveal')) return;
+
+    var reduceMotion = global.matchMedia &&
+      global.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion || !global.IntersectionObserver || !isBelowViewport(element)) return;
 
     this.element = element;
     this.observer = null;
     element.classList.add('word-reveal');
-    var delay = Math.max(0, Number(options.delay) || 0);
-    if (delay) element.style.transitionDelay = delay + 'ms';
 
-    var reduceMotion = global.matchMedia &&
-      global.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (options.immediate) {
-      this.scheduleReveal();
-    } else if (reduceMotion || !('IntersectionObserver' in global)) {
-      this.reveal();
-    } else {
-      var self = this;
-      this.observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          self.reveal();
-        });
-      }, { threshold: 0.01, rootMargin: '0px 0px 120px 0px' });
-      this.observer.observe(element);
-    }
-  }
-
-  WordReveal.prototype.scheduleReveal = function () {
     var self = this;
-    global.requestAnimationFrame(function () {
-      global.requestAnimationFrame(function () {
+    this.observer = new global.IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting && entry.boundingClientRect.top >= global.innerHeight) return;
         self.reveal();
       });
-    });
-  };
+    }, { threshold: 0.01 });
+    this.observer.observe(element);
+  }
 
   WordReveal.prototype.reveal = function () {
     this.element.classList.add('is-word-revealed');
-    if (this.observer) {
-      this.observer.disconnect();
-      this.observer = null;
-    }
+    if (!this.observer) return;
+    this.observer.disconnect();
+    this.observer = null;
   };
 
   global.WordReveal = WordReveal;
 
-  function mount(selector, options) {
+  function mount(selector) {
     Array.prototype.forEach.call(document.querySelectorAll(selector), function (element) {
-      new WordReveal(element, options);
+      new WordReveal(element);
     });
   }
 
   function initializeWordReveals() {
-    var displayOptions = {};
-    var bodyOptions = {};
-    var heroDisplayOptions = { delay: 80, immediate: true };
-    var heroBodyOptions = { delay: 80, immediate: true };
-
-    mount('.hero-kicker, .hero-editorial-title', heroDisplayOptions);
-    mount('.hero-editorial-subtitle', heroBodyOptions);
-
     mount(
       '.pa-eyebrow, .pa-heading, ' +
       '.philosophy-story-eyebrow, .philosophy-story-heading, ' +
       '.editorial-panel-heading, .approach-eyebrow > span:first-child, ' +
-      '.approach-heading, .projects-eyebrow, .projects-heading',
-      displayOptions
+      '.approach-heading, .projects-eyebrow, .projects-heading'
     );
     mount(
-      '.philosophy-story-body p, .editorial-panel-copy, .approach-intro, .projects-intro',
-      bodyOptions
+      '.philosophy-story-body p, .editorial-panel-copy, .approach-intro, .projects-intro'
     );
   }
 
@@ -117,26 +95,29 @@
     var elements = document.querySelectorAll(
       '.projects-page-title, .projects-page-intro-row, .projects-page-card, ' +
       '.contact-page-title, .contact-page-details, .contact-page-form-intro, .contact-page-field, ' +
-      '.gallery-lightbox-caption'
+      '.featured-project, #philosophyStack .pa-icon-tile img'
     );
     var reduceMotion = global.matchMedia &&
       global.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (!elements.length || reduceMotion || !global.IntersectionObserver) return;
 
-    Array.prototype.forEach.call(elements, function (element) {
+    var pending = Array.prototype.filter.call(elements, isBelowViewport);
+    if (!pending.length) return;
+
+    pending.forEach(function (element) {
       element.classList.add('scroll-reveal');
     });
 
     var observer = new global.IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
+        if (!entry.isIntersecting && entry.boundingClientRect.top >= global.innerHeight) return;
         entry.target.classList.add('is-scroll-revealed');
         observer.unobserve(entry.target);
       });
-    }, { threshold: 0.01, rootMargin: '0px 0px 120px 0px' });
+    }, { threshold: 0.01 });
 
-    Array.prototype.forEach.call(elements, function (element) {
+    pending.forEach(function (element) {
       observer.observe(element);
     });
   }
@@ -147,7 +128,7 @@
 
     var reduceMotion = global.matchMedia &&
       global.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduceMotion || !global.IntersectionObserver) {
+    if (reduceMotion || !global.IntersectionObserver || !isBelowViewport(section)) {
       section.classList.add('is-belief-revealed');
       return;
     }
@@ -155,11 +136,11 @@
     section.classList.add('has-belief-reveal');
     var observer = new global.IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
+        if (!entry.isIntersecting && entry.boundingClientRect.top >= global.innerHeight) return;
         section.classList.add('is-belief-revealed');
         observer.disconnect();
       });
-    }, { threshold: 0.01, rootMargin: '0px 0px 120px 0px' });
+    }, { threshold: 0.01 });
     observer.observe(section);
   }
 

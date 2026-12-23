@@ -12,8 +12,10 @@
 
   var reduceMotion = window.matchMedia &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sectionIsBelowViewport = section.getClientRects().length &&
+    section.getBoundingClientRect().top >= window.innerHeight;
 
-  if (reduceMotion || !('IntersectionObserver' in window)) {
+  if (reduceMotion || !('IntersectionObserver' in window) || !sectionIsBelowViewport) {
     section.classList.add('is-in-view');
     return;
   }
@@ -22,14 +24,13 @@
 
   var observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
+      if (!entry.isIntersecting && entry.boundingClientRect.top >= window.innerHeight) return;
 
       section.classList.add('is-in-view');
       observer.unobserve(section);
     });
   }, {
-    threshold: 0.01,
-    rootMargin: '0px 0px 120px 0px'
+    threshold: 0.01
   });
 
   observer.observe(section);

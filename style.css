@@ -9298,7 +9298,7 @@ body #top.heron-AI-desktop img.image-5 {
 .belief-section.has-belief-reveal .belief-reveal-divider {
   transform: scaleX(0);
   transform-origin: left center;
-  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .belief-section.has-belief-reveal .belief-quote,

@@ -183,7 +183,7 @@
 .material-associations.has-scroll-reveal:not(.is-in-view) .material-associations-subtitle,
 .material-associations.has-scroll-reveal:not(.is-in-view) .material-associations-row {
   opacity: 0;
-  transform: translateY(18px);
+  transform: translateY(16px);
 }
 
 .material-associations.has-scroll-reveal:not(.is-in-view) .material-associations-divider {
