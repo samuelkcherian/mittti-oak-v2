@@ -81,9 +81,30 @@ span {
   transform: translateY(0);
 }
 
+.image-reveal {
+  opacity: 0;
+  transform: scale(1.2);
+  transition: none;
+}
+
+.image-reveal.is-image-revealed {
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    opacity 2s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .scroll-reveal,
   .scroll-reveal.is-scroll-revealed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .image-reveal,
+  .image-reveal.is-image-revealed {
     opacity: 1;
     transform: none;
     transition: none;

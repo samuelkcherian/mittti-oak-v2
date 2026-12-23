@@ -8136,21 +8136,32 @@ body #top.heron-AI-desktop img.image-5 {
   }
 }
 
-.word-reveal {
-  opacity: 0;
-  transform: translateY(16px);
-  transition:
-    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+.text-reveal-line {
+  display: block;
 }
 
-.word-reveal.is-word-revealed {
+.text-reveal-line-inner,
+.text-reveal-fallback {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.text-reveal-line-inner {
+  display: inline-block;
+}
+
+.text-reveal.is-text-revealed .text-reveal-line-inner,
+.text-reveal-fallback.is-text-revealed {
   opacity: 1;
   transform: translateY(0);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .word-reveal {
+  .text-reveal-line-inner,
+  .text-reveal-fallback {
     opacity: 1;
     transform: none;
     transition: none;
@@ -9302,8 +9313,7 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .belief-section.has-belief-reveal .belief-quote,
-.belief-section.has-belief-reveal .belief-attribution p,
-.belief-section.has-belief-reveal .belief-heading {
+.belief-section.has-belief-reveal .belief-attribution p {
   opacity: 0;
   transform: translateY(16px);
   transition:
@@ -9324,8 +9334,7 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .belief-section.is-belief-revealed .belief-quote,
-.belief-section.is-belief-revealed .belief-attribution p,
-.belief-section.is-belief-revealed .belief-heading {
+.belief-section.is-belief-revealed .belief-attribution p {
   opacity: 1;
   transform: translateY(0);
 }
@@ -9517,8 +9526,7 @@ body #top.heron-AI-desktop img.image-5 {
 @media (prefers-reduced-motion: reduce) {
   .belief-section.has-belief-reveal .belief-reveal-divider,
   .belief-section.has-belief-reveal .belief-quote,
-  .belief-section.has-belief-reveal .belief-attribution p,
-  .belief-section.has-belief-reveal .belief-heading {
+  .belief-section.has-belief-reveal .belief-attribution p {
     opacity: 1;
     transform: none;
     transition: none;

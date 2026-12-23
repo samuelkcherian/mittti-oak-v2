@@ -43,8 +43,60 @@
     return element.getBoundingClientRect().top >= global.innerHeight;
   }
 
-  function WordReveal(element) {
-    if (!element || element.nodeType !== 1 || element.classList.contains('word-reveal')) return;
+  function isPastEntryPoint(entry, threshold) {
+    return (entry.isIntersecting && entry.intersectionRatio >= threshold) ||
+      entry.boundingClientRect.bottom <= 0;
+  }
+
+  function splitTextIntoLines(element) {
+    if (element.childNodes.length !== 1 || element.firstChild.nodeType !== global.Node.TEXT_NODE) {
+      return false;
+    }
+
+    if (global.getComputedStyle(element).display === 'inline') return false;
+
+    var textNode = element.firstChild;
+    var text = textNode.nodeValue;
+    var wordPattern = /\S+/g;
+    var range = document.createRange();
+    var lines = [];
+    var match;
+
+    while ((match = wordPattern.exec(text))) {
+      range.setStart(textNode, match.index);
+      range.setEnd(textNode, match.index + match[0].length);
+      var bounds = range.getBoundingClientRect();
+      var lineTop = Math.round(bounds.top);
+      var line = lines[lines.length - 1];
+
+      if (!line || line.top !== lineTop) {
+        line = { top: lineTop, start: match.index, end: match.index + match[0].length };
+        lines.push(line);
+      } else {
+        line.end = match.index + match[0].length;
+      }
+    }
+
+    if (!lines.length) return false;
+
+    var fragment = document.createDocumentFragment();
+    lines.forEach(function (line, index) {
+      var lineWrapper = document.createElement('span');
+      var lineContent = document.createElement('span');
+      lineWrapper.className = 'text-reveal-line';
+      lineContent.className = 'text-reveal-line-inner';
+      lineContent.textContent = text.slice(line.start, line.end);
+      lineContent.style.transitionDelay = (index * 75) + 'ms';
+      lineWrapper.appendChild(lineContent);
+      fragment.appendChild(lineWrapper);
+    });
+
+    element.replaceChild(fragment, textNode);
+    return true;
+  }
+
+  function TextReveal(element) {
+    if (!element || element.nodeType !== 1 || element.classList.contains('text-reveal')) return;
 
     var reduceMotion = global.matchMedia &&
       global.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -52,50 +104,53 @@
 
     this.element = element;
     this.observer = null;
-    element.classList.add('word-reveal');
+    if (splitTextIntoLines(element)) {
+      element.classList.add('text-reveal');
+      this.revealedClass = 'is-text-revealed';
+      this.threshold = 0.5;
+    } else {
+      element.classList.add('text-reveal-fallback');
+      this.revealedClass = 'is-text-revealed';
+      this.threshold = 0.01;
+    }
 
     var self = this;
     this.observer = new global.IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting && entry.boundingClientRect.top >= global.innerHeight) return;
+        if (!isPastEntryPoint(entry, self.threshold)) return;
         self.reveal();
       });
-    }, { threshold: 0.01 });
+    }, { threshold: this.threshold });
     this.observer.observe(element);
   }
 
-  WordReveal.prototype.reveal = function () {
-    this.element.classList.add('is-word-revealed');
+  TextReveal.prototype.reveal = function () {
+    this.element.classList.add(this.revealedClass);
     if (!this.observer) return;
-    this.observer.disconnect();
+    this.observer.unobserve(this.element);
     this.observer = null;
   };
 
-  global.WordReveal = WordReveal;
-
-  function mount(selector) {
-    Array.prototype.forEach.call(document.querySelectorAll(selector), function (element) {
-      new WordReveal(element);
-    });
-  }
-
-  function initializeWordReveals() {
-    mount(
+  function initializeTextReveals() {
+    var targets = document.querySelectorAll(
       '.pa-eyebrow, .pa-heading, ' +
       '.philosophy-story-eyebrow, .philosophy-story-heading, ' +
       '.editorial-panel-heading, .approach-eyebrow > span:first-child, ' +
-      '.approach-heading, .projects-eyebrow, .projects-heading'
-    );
-    mount(
+      '.approach-heading, .projects-eyebrow, .projects-heading, ' +
+      '.belief-heading, .philosophy-principles-heading, .featured-projects-heading, ' +
+      '.projects-page-title, .projects-page-card-title, .contact-page-title, ' +
       '.philosophy-story-body p, .editorial-panel-copy, .approach-intro, .projects-intro'
     );
+    Array.prototype.forEach.call(targets, function (element) {
+      new TextReveal(element);
+    });
   }
 
   function initializePageReveals() {
     var elements = document.querySelectorAll(
-      '.projects-page-title, .projects-page-intro-row, .projects-page-card, ' +
-      '.contact-page-title, .contact-page-details, .contact-page-form-intro, .contact-page-field, ' +
-      '.featured-project, #philosophyStack .pa-icon-tile img'
+      '.projects-page-intro-row, .projects-page-card, ' +
+      '.contact-page-details, .contact-page-form-intro, .contact-page-field, ' +
+      '.featured-project'
     );
     var reduceMotion = global.matchMedia &&
       global.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -119,6 +174,60 @@
 
     pending.forEach(function (element) {
       observer.observe(element);
+    });
+  }
+
+  function revealImage(image) {
+    function show() {
+      image.classList.add('is-image-revealed');
+      function cleanup(event) {
+        if (event.propertyName !== 'transform') return;
+        image.classList.remove('image-reveal', 'is-image-revealed');
+        image.removeEventListener('transitionend', cleanup);
+      }
+      image.addEventListener('transitionend', cleanup);
+    }
+
+    if (image.complete) {
+      global.requestAnimationFrame(show);
+      return;
+    }
+
+    function onImageReady() {
+      image.removeEventListener('load', onImageReady);
+      image.removeEventListener('error', onImageReady);
+      show();
+    }
+
+    image.addEventListener('load', onImageReady, { once: true });
+    image.addEventListener('error', onImageReady, { once: true });
+  }
+
+  function initializeImageReveals() {
+    var images = document.querySelectorAll(
+      '.projects-page-media img, #philosophyStack .pa-icon-tile img'
+    );
+    var reduceMotion = global.matchMedia &&
+      global.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!images.length || reduceMotion || !global.IntersectionObserver) return;
+
+    var pending = Array.prototype.filter.call(images, isBelowViewport);
+    if (!pending.length) return;
+
+    pending.forEach(function (image) {
+      image.classList.add('image-reveal');
+    });
+
+    var observer = new global.IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!isPastEntryPoint(entry, 0.01)) return;
+        observer.unobserve(entry.target);
+        revealImage(entry.target);
+      });
+    }, { threshold: 0.01 });
+
+    pending.forEach(function (image) {
+      observer.observe(image);
     });
   }
 
@@ -210,8 +319,9 @@
     });
   }
 
-  initializeWordReveals();
+  initializeTextReveals();
   initializePageReveals();
+  initializeImageReveals();
   initializeBeliefReveal();
   initializeFeaturedProjectParallax();
 })(window);
