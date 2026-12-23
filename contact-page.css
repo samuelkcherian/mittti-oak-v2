@@ -300,6 +300,14 @@ body.contact-page-body {
     padding-top: 28px;
   }
 
+  .contact-page-form-column {
+    order: 1;
+  }
+
+  .contact-page-details {
+    order: 2;
+  }
+
   .contact-page-details h2 {
     margin-bottom: 20px;
   }
