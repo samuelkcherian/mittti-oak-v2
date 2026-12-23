@@ -10,18 +10,20 @@
   const requestedId = new URLSearchParams(window.location.search).get("id");
   const project = projects.find((item) => item.id === requestedId) || projects[0];
   const hero = document.getElementById("projectDetailHero");
+  const heroBackdrop = document.getElementById("projectHeroBackdrop");
   const heroImage = document.getElementById("projectHeroImage");
   const navigation = document.getElementById("projectDetailNav");
   const navigationContainer = navigation && navigation.closest(".hero-and-navigation");
   const menuToggle = document.getElementById("mobileMenuToggle");
 
-  if (!hero || !heroImage || !navigation || !navigationContainer) {
+  if (!hero || !heroBackdrop || !heroImage || !navigation || !navigationContainer) {
     throw new Error("Project detail page is missing required layout elements.");
   }
 
   document.title = project.title
     ? `${project.title} — Mittti Oak`
     : "Mittti Oak | Home interior designers in Bengaluru";
+  heroBackdrop.src = project.heroImage;
   heroImage.src = project.heroImage;
   heroImage.alt = `${project.title} interior`;
   document.getElementById("projectTitle").textContent = project.title;

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" class="contact-page-document">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4f1ea" />
+  <script>
+    (function () {
+      if (sessionStorage.getItem('mittti_greeting_shown') === 'true') {
+        document.documentElement.classList.add('greeting-already-shown');
+      } else {
+        sessionStorage.setItem('mittti_greeting_shown', 'true');
+      }
+    })();
+  </script>
+  <title>Contact Us | Mittti Oak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="styleguide.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contact-page.css" />
+</head>
+<body class="contact-page-body">
+  <div class="heron-AI-desktop contact-page-shell">
+    <div class="hero-and-navigation">
+      <nav class="hero-navigation-glass is-scrolled" aria-label="Primary navigation">
+        <div class="top-border"></div>
+        <div class="navigation-baseline"></div>
+        <div class="hero-baseline"></div>
+        <div class="bottom-border"></div>
+        <div class="left-border"></div>
+        <div class="right-border"></div>
+        <a class="brand-mark" href="index.html" aria-label="Mittti Oak home">
+          <img class="image" src="/img/image-15-2.webp" alt="" decoding="async" width="1920" height="1577" />
+          <span class="HERON-AI">MITTTI OAK</span>
+        </a>
+        <div class="hero-nav-links" id="mobileNavDrawer" role="group" aria-label="Primary links">
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link" href="index.html#reactions">Blogs</a>
+          <a class="nav-link" href="index.html#approach">Gallery</a>
+          <a class="nav-link" href="index.html#about-intro">About us</a>
+        </div>
+        <a class="CONTACT-US" href="contact.html" aria-current="page">Contact us</a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <main class="contact-page-main">
+      <header class="contact-page-intro">
+        <h1 class="contact-page-title">Let's explore your vision</h1>
+      </header>
+
+      <section class="contact-page-grid" aria-label="Contact Mittti Oak">
+        <div class="contact-page-details">
+          <h2>Speak with our team</h2>
+          <address>
+            <a href="tel:+919663555681">+91 96635 55681</a>
+            <a href="mailto:mitttioak@gmail.com">mitttioak@gmail.com</a>
+            <span>Bengaluru,<br />Karnataka, India</span>
+          </address>
+        </div>
+
+        <div class="contact-page-form-column">
+          <p class="contact-page-form-intro">Provide your project details below and we'll be in touch.</p>
+          <form class="contact-page-form" id="contactEnquiryForm" novalidate>
+            <input id="contactWebsite" name="website" type="text" autocomplete="off" tabindex="-1" hidden />
+            <div class="contact-page-field">
+              <label for="contactFirstName">First name</label>
+              <input id="contactFirstName" name="firstName" type="text" autocomplete="given-name" placeholder="First name" required />
+            </div>
+            <div class="contact-page-field">
+              <label for="contactLastName">Last name</label>
+              <input id="contactLastName" name="lastName" type="text" autocomplete="family-name" placeholder="Last name" required />
+            </div>
+            <div class="contact-page-field">
+              <label for="contactEmail">Email</label>
+              <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="email@example.com" required />
+            </div>
+            <div class="contact-page-field">
+              <label for="contactPhone">Phone number</label>
+              <input id="contactPhone" name="phone" type="tel" autocomplete="tel" placeholder="+91 ..." required />
+            </div>
+            <div class="contact-page-field">
+              <label for="contactMessage">How we can help?</label>
+              <textarea id="contactMessage" name="message" placeholder="Write your query here" rows="5" required></textarea>
+            </div>
+            <button class="contact-page-submit" type="submit">Submit enquiry</button>
+            <p class="contact-page-confirmation" id="contactConfirmation" role="status" aria-live="polite" tabindex="-1" hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="studio-footer" id="contact" data-seasonal="christmas">
+      <div class="studio-footer-banner">
+        <img src="img/footer-background.webp" alt="" loading="lazy" decoding="async" />
+        <aside class="studio-footer-intro-card" aria-label="Studio introduction">
+          <h2>Build your dream space with us</h2>
+          <p>Thoughtful interiors shaped around light, natural materials, and the everyday routines of your home or workspace.</p>
+          <a class="studio-footer-contact" href="contact.html#contactEnquiryForm">
+            <span>Contact us</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </aside>
+      </div>
+      <div class="studio-footer-inner">
+        <div class="studio-footer-directory" aria-label="Footer directory">
+          <nav class="studio-footer-column" aria-label="Sitemap">
+            <h2>Sitemap</h2>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="index.html#approach">Approach</a>
+            <a href="index.html#studio">About</a>
+            <a href="contact.html#contactEnquiryForm">Let's talk</a>
+          </nav>
+          <div class="studio-footer-column">
+            <h2>Visit</h2>
+            <address>Bengaluru,<br />Karnataka, India</address>
+          </div>
+          <div class="studio-footer-column">
+            <h2>Work With Us</h2>
+            <a href="mailto:mitttioak@gmail.com">mitttioak@gmail.com</a>
+            <a href="tel:+919663555681">+91 96635 55681</a>
+            <a href="https://wa.me/919663555681" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
+        </div>
+        <div class="studio-footer-wordmark-wrap">
+          <p class="studio-footer-wordmark" aria-hidden="true">Mittti Oak</p>
+        </div>
+        <div class="studio-footer-meta">
+          <nav class="studio-footer-socials" aria-label="Social media">
+            <a href="https://www.instagram.com/mittti_oak?cnvx=eHhnYjVkd2x2bjlq" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+          </nav>
+          <span>© 2026 Mittti Oak Studio</span>
+        </div>
+      </div>
+      <div class="seasonal-greeting" role="status">
+        <span>Christmas greetings from Mittti Oak.</span>
+        <button class="seasonal-greeting-dismiss" type="button" aria-label="Dismiss seasonal greeting">&times;</button>
+      </div>
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="contact-page.js"></script>
+  <script src="seasonal-greeting.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="smooth-scroll.js"></script>
+</body>
+</html>

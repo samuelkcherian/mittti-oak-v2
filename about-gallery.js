@@ -6,7 +6,7 @@
   var options = {
     layoutMode: 'columns',
     sizingMode: 'auto',
-    minHeight: 0.30,
+    minHeight: 0.36,
     maxHeight: 1,
     gap: 0,
     smoothing: 6,
@@ -47,7 +47,7 @@
   var target = 0;
   var width = 0;
   var height = 0;
-  var inputWidth = 0;
+  var columnWidth = 0;
   var pointer = null;
   var lastFrameTime = 0;
   var animationFrame = 0;
@@ -58,8 +58,6 @@
     if (!width || !height) return;
 
     var n = cards.length;
-    var columnWidth = (width - options.gap * n) / n;
-
     cards.forEach(function (card, k) {
       var p = (((k + currentPosition) % n) + n) % n;
       var scale = n === 1
@@ -94,10 +92,9 @@
   }
 
   function measure() {
-    var bounds = viewport.getBoundingClientRect();
     width = viewport.clientWidth;
     height = viewport.clientHeight;
-    inputWidth = bounds.width;
+    columnWidth = (width - options.gap * cards.length) / (cards.length * 0.84);
     render(reducedMotion.matches ? 0 : current);
   }
 
@@ -150,7 +147,7 @@
       Math.abs(event.deltaX) <= Math.abs(event.deltaY)
     ) return;
     event.preventDefault();
-    target += event.deltaX / Math.max(1, inputWidth / cards.length);
+    target += event.deltaX / Math.max(1, columnWidth);
     registerInput();
   }
 
@@ -171,7 +168,7 @@
     var deltaX = event.clientX - pointer.x;
     if (Math.abs(deltaX) > 0) {
       pointer.moved = true;
-      target -= deltaX / Math.max(1, inputWidth / cards.length);
+      target -= deltaX / Math.max(1, columnWidth);
       pointer.x = event.clientX;
       autoplayPausedUntil = performance.now() + 1200;
       if (event.pointerType === 'mouse') event.preventDefault();

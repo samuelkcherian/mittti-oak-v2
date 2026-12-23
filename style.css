@@ -3122,6 +3122,10 @@ body {
   right: 20px;
 }
 
+.projects-lightbox-nav {
+  display: none !important;
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .projects-section {
@@ -7886,6 +7890,7 @@ body #top.heron-AI-desktop img.image-5 {
   position: absolute;
   z-index: 0;
   inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -8117,7 +8122,7 @@ body #top.heron-AI-desktop img.image-5 {
   }
 
   .hero-background {
-    object-position: 58% center;
+    object-position: center;
   }
 
   .hero-scrim {
@@ -9942,7 +9947,7 @@ body #top.heron-AI-desktop img.image-5 {
 }
 
 .testimonial-buttons {
-  display: flex;
+  display: none;
   flex-shrink: 0;
   gap: 8px;
 }

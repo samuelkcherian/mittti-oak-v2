@@ -178,8 +178,6 @@
   const lightboxTitle = document.getElementById("lightboxTitle");
   const lightboxSpecs = document.getElementById("lightboxSpecs");
   const lightboxClose = document.getElementById("lightboxClose");
-  const lightboxPrev = document.getElementById("lightboxPrev");
-  const lightboxNext = document.getElementById("lightboxNext");
 
   if (!categoryGrid || !galleryGrid) return;
 
@@ -520,8 +518,6 @@
     if (button) filterCategories(button.getAttribute("data-project-filter"));
   });
   lightboxClose.addEventListener("click", closeLightbox);
-  lightboxPrev.addEventListener("click", () => stepLightbox(-1));
-  lightboxNext.addEventListener("click", () => stepLightbox(1));
 
   lightbox.addEventListener("click", (e) => {
     if (e.target === lightbox) closeLightbox();

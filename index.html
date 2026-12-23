@@ -151,7 +151,7 @@
     <a class="nav-link" href="#approach" data-scroll-target="approach">Gallery</a>
     <a class="nav-link" href="#about-intro" data-scroll-target="about-intro">About us</a>
   </div>
-  <a class="CONTACT-US" href="#contact" data-scroll-target="contact">Contact us</a>
+  <a class="CONTACT-US" href="contact.html">Contact us</a>
   <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
     <span></span>
     <span></span>
@@ -161,9 +161,7 @@
 
 <div class="hero-scroll-track" id="heroScrollTrack">
   <div class="hero-immersive-wrap" id="heroScrollStage">
-    <video class="hero-background" autoplay loop muted playsinline preload="metadata" poster="img/hero-fire.webp" aria-hidden="true">
-      <source src="img/hero-fire-loop.mp4" type="video/mp4" />
-    </video>
+    <img class="hero-background" src="img/new-hero-background.jpeg" alt="" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
     <div class="hero-scrim" aria-hidden="true"></div>
 
     <div class="hero-content-row">
@@ -449,7 +447,7 @@
       <aside class="faq-contact-card" aria-label="Contact Mittti Oak">
         <h3>Can't find what you're looking for?</h3>
         <p>We're just a message away - real answers from real people, no bots, no waiting</p>
-        <a class="faq-contact-button" href="#contact">
+        <a class="faq-contact-button" href="contact.html">
           <span>Let's talk</span>
           <span aria-hidden="true">↗</span>
         </a>
@@ -556,7 +554,7 @@
     <aside class="studio-footer-intro-card" aria-label="Studio introduction">
       <h2>Build your dream space with us</h2>
       <p>Thoughtful interiors shaped around light, natural materials, and the everyday routines of your home or workspace.</p>
-      <a class="studio-footer-contact" href="#contact">
+      <a class="studio-footer-contact" href="contact.html">
         <span>Contact us</span>
         <span aria-hidden="true">↗</span>
       </a>
@@ -570,7 +568,7 @@
         <a href="projects.html">Projects</a>
         <a href="index.html#approach">Approach</a>
         <a href="index.html#studio">About</a>
-        <a href="index.html#contact">Let's talk</a>
+        <a href="contact.html">Let's talk</a>
       </nav>
       <div class="studio-footer-column">
         <h2>Visit</h2>
@@ -734,25 +732,6 @@
 
     fallbackTimer = window.setTimeout(finish, 3200);
     window.requestAnimationFrame(tick);
-  })();
-</script>
-<script>
-  (function () {
-    var video = document.querySelector('.hero-background');
-    if (!video) return;
-
-    var motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-    function updateMotionPreference() {
-      if (motionPreference.matches) {
-        video.pause();
-      } else {
-        video.play();
-      }
-    }
-
-    updateMotionPreference();
-    motionPreference.addEventListener('change', updateMotionPreference);
   })();
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
