@@ -3,6 +3,12 @@
   var SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_oTEkEtM0kfBYOei2aobsOA_IZ6227PX';
   var supabaseClient = null;
 
+  if (window.emailjs && typeof window.emailjs.init === 'function') {
+    window.emailjs.init({ publicKey: 'csb6biX4gbTI1dU0O' });
+  } else {
+    console.error('EmailJS browser SDK did not load.');
+  }
+
   if (window.supabase && typeof window.supabase.createClient === 'function') {
     // supabase-js appends /rest/v1 itself, so give it the project origin.
     supabaseClient = window.supabase.createClient(
@@ -81,6 +87,20 @@
         });
 
       if (result.error) throw result.error;
+
+      try {
+        window.emailjs.send('service_m77xjgs', 'template_gcw61hp', {
+          first_name: firstName.value,
+          last_name: lastName.value,
+          email: email.value,
+          phone: phone.value,
+          message: message.value
+        }).catch(function (error) {
+          console.error('EmailJS lead notification failed.', error);
+        });
+      } catch (error) {
+        console.error('EmailJS lead notification failed.', error);
+      }
 
       form.reset();
       confirmation.textContent = 'Thanks for your enquiry. Our team will be in touch soon.';
