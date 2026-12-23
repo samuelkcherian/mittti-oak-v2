@@ -262,12 +262,59 @@
     if (!frames.length || reduceMotion || !global.IntersectionObserver) return;
 
     var activeFrames = new Set();
-    var lastScrollY = global.scrollY;
     var animationFrame = 0;
+    var pendingReveals = [];
+
+    frames.forEach(function (frame) {
+      if (!isBelowViewport(frame)) return;
+      frame.classList.add('has-image-reveal');
+      pendingReveals.push(frame);
+    });
+
+    function updateParallax() {
+      animationFrame = 0;
+      activeFrames.forEach(function (frame) {
+        var image = frame.querySelector('img');
+        if (!image) return;
+
+        var bounds = frame.getBoundingClientRect();
+        var progress = Math.max(
+          0,
+          Math.min(1, (global.innerHeight - bounds.top) / (global.innerHeight + bounds.height))
+        );
+        var maxDrift = frame.clientHeight * 0.035;
+        image.style.setProperty('--featured-parallax-y', (-maxDrift * progress) + 'px');
+      });
+    }
+
+    function scheduleParallaxUpdate() {
+      if (!animationFrame) {
+        animationFrame = global.requestAnimationFrame(updateParallax);
+      }
+    }
+
+    function revealFrameImage(frame) {
+      var image = frame.querySelector('img');
+      if (!image || image.complete) {
+        frame.classList.add('is-image-revealed');
+        return;
+      }
+
+      function onImageReady() {
+        image.removeEventListener('load', onImageReady);
+        image.removeEventListener('error', onImageReady);
+        frame.classList.add('is-image-revealed');
+      }
+
+      image.addEventListener('load', onImageReady, { once: true });
+      image.addEventListener('error', onImageReady, { once: true });
+    }
+
     var observer = new global.IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           activeFrames.add(entry.target);
+          scheduleParallaxUpdate();
         } else {
           activeFrames.delete(entry.target);
           var image = entry.target.querySelector('img');
@@ -280,43 +327,24 @@
       observer.observe(frame);
     });
 
-    function updateParallax() {
-      animationFrame = 0;
-      var currentScrollY = global.scrollY;
-      var scrollingUp = currentScrollY < lastScrollY;
-
-      activeFrames.forEach(function (frame) {
-        var image = frame.querySelector('img');
-        if (!image) return;
-
-        var frameBounds = frame.getBoundingClientRect();
-        var travel = Math.max(
-          0,
-          Math.min(1, (global.innerHeight - frameBounds.top) / (global.innerHeight + frameBounds.height))
-        );
-        var maxDrift = frame.clientHeight * 0.035;
-        var offset = scrollingUp ? -maxDrift * travel : 0;
-        image.style.setProperty('--featured-parallax-y', offset + 'px');
-      });
-
-      lastScrollY = currentScrollY;
-    }
-
-    function scheduleParallaxUpdate() {
-      if (!animationFrame) {
-        animationFrame = global.requestAnimationFrame(updateParallax);
-      }
-    }
-
     global.addEventListener('scroll', scheduleParallaxUpdate, { passive: true });
     global.addEventListener('resize', scheduleParallaxUpdate);
-    global.addEventListener('pageshow', function () {
-      activeFrames.forEach(function (frame) {
-        var image = frame.querySelector('img');
-        if (image) image.style.setProperty('--featured-parallax-y', '0px');
+
+    if (pendingReveals.length) {
+      var revealObserver = new global.IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!isPastEntryPoint(entry, 0.01)) return;
+          revealObserver.unobserve(entry.target);
+          revealFrameImage(entry.target);
+        });
+      }, { threshold: 0.01 });
+
+      pendingReveals.forEach(function (frame) {
+        revealObserver.observe(frame);
       });
-      lastScrollY = global.scrollY;
-    });
+    }
+
+    global.addEventListener('pageshow', scheduleParallaxUpdate);
   }
 
   initializeTextReveals();

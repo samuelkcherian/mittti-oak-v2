@@ -9409,7 +9409,21 @@ body #top.heron-AI-desktop img.image-5 {
   width: 100%;
   height: 108%;
   object-fit: cover;
-  transform: translate3d(0, var(--featured-parallax-y, 0px), 0);
+  translate: 0 var(--featured-parallax-y, 0px);
+  transform: scale(1);
+}
+
+.featured-project-media.has-image-reveal img {
+  opacity: 0;
+  transform: scale(1.15);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.featured-project-media.has-image-reveal.is-image-revealed img {
+  opacity: 1;
+  transform: scale(1);
 }
 
 .featured-project-content {
@@ -9535,7 +9549,10 @@ body #top.heron-AI-desktop img.image-5 {
   .featured-project-media img {
     top: 0;
     height: 100%;
+    translate: none !important;
     transform: none !important;
+    opacity: 1 !important;
+    transition: none !important;
   }
 
   .featured-project-cta,
