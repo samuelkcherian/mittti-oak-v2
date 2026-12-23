@@ -38,8 +38,8 @@ function initReactionsCarousel() {
   var counter = carousel.querySelector('.testimonial-counter');
   var progress = carousel.querySelector('.testimonial-progress');
   var progressFill = carousel.querySelector('[data-reaction-progress]');
-  var previousButton = carousel.querySelector('[aria-label="Previous testimonial"]');
-  var nextButton = carousel.querySelector('[aria-label="Next testimonial"]');
+  var previousButton = carousel.querySelector('.testimonial-button[aria-label="Previous reaction"]');
+  var nextButton = carousel.querySelector('.testimonial-button[aria-label="Next reaction"]');
   var activeSlide = 0;
   var activeLayer = 0;
   var imageRequest = 0;

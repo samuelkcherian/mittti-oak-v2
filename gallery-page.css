@@ -1,0 +1,475 @@
+html.gallery-page-document,
+body.gallery-page-body {
+  width: 100vw;
+  height: 100vh;
+  min-height: 0;
+  margin: 0 !important;
+  overflow: hidden !important;
+  overscroll-behavior: none;
+  background: #ffffff;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  touch-action: none;
+}
+
+body.gallery-page-body::-webkit-scrollbar,
+#galleryPage::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+html.gallery-page-document::-webkit-scrollbar,
+html.gallery-page-document::-webkit-scrollbar-track,
+html.gallery-page-document::-webkit-scrollbar-thumb {
+  background-color: transparent;
+}
+
+body.gallery-page-body {
+  color: #2a2927;
+}
+
+.gallery-page-shell {
+  position: relative;
+  display: block;
+  width: 100vw !important;
+  height: 100vh;
+  min-height: 0;
+  max-width: none !important;
+  overflow: hidden;
+  background: #ffffff;
+  color: #2a2927;
+  font-family: var(--font-sans);
+  zoom: 1 !important;
+}
+
+.gallery-page-shell .hero-and-navigation {
+  display: block !important;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0;
+  background: none;
+}
+
+#galleryPage .hero-navigation-glass,
+#galleryPage .hero-navigation-glass.is-scrolled {
+  position: fixed !important;
+  z-index: 1002;
+  top: 0 !important;
+  right: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  max-width: none;
+  background: transparent !important;
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.16) 0%, rgba(0, 0, 0, 0.07) 50%, rgba(0, 0, 0, 0) 100%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.gallery-page-body::before {
+  display: none !important;
+  content: none !important;
+}
+
+.gallery-page-shell .hero-navigation-glass .brand-mark > .HERON-AI,
+.gallery-page-shell .hero-navigation-glass.is-scrolled .brand-mark > .HERON-AI,
+.gallery-page-shell .hero-navigation-glass .nav-link,
+.gallery-page-shell .hero-navigation-glass.is-scrolled .nav-link,
+.gallery-page-shell .hero-navigation-glass > .CONTACT-US,
+.gallery-page-shell .hero-navigation-glass.is-scrolled > .CONTACT-US {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.28) !important;
+}
+
+.gallery-page-shell .hero-navigation-glass .nav-link:hover,
+.gallery-page-shell .hero-navigation-glass .nav-link.is-active,
+.gallery-page-shell .hero-navigation-glass .nav-link:focus-visible,
+.gallery-page-shell .hero-navigation-glass.is-scrolled .nav-link:hover,
+.gallery-page-shell .hero-navigation-glass.is-scrolled .nav-link.is-active,
+.gallery-page-shell .hero-navigation-glass.is-scrolled .nav-link:focus-visible {
+  color: #ffffff !important;
+}
+
+#galleryPage .hero-navigation-glass .nav-link::after,
+#galleryPage .hero-navigation-glass.is-scrolled .nav-link::after {
+  background: #ffffff !important;
+}
+
+.gallery-page-shell .hero-navigation-glass > .CONTACT-US,
+.gallery-page-shell .hero-navigation-glass.is-scrolled > .CONTACT-US {
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.gallery-page-shell .hero-navigation-glass > .CONTACT-US:hover {
+  border-color: transparent !important;
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+#galleryPage .hero-navigation-glass > .mobile-menu-toggle,
+#galleryPage .hero-navigation-glass.is-scrolled > .mobile-menu-toggle {
+  border-color: rgba(255, 255, 255, 0.65) !important;
+  background: transparent !important;
+}
+
+.gallery-page-shell .hero-navigation-glass > .mobile-menu-toggle span,
+.gallery-page-shell .hero-navigation-glass.is-scrolled > .mobile-menu-toggle span {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.28);
+}
+
+.gallery-page-main {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #ffffff;
+  cursor: grab;
+  overscroll-behavior: none;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.gallery-page-main.is-panning {
+  cursor: grabbing;
+}
+
+.gallery-canvas-world {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 0;
+  height: 0;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+}
+
+.gallery-tile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  align-items: start;
+  gap: 10px;
+  box-sizing: border-box;
+  padding: 10px 10px 0;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.gallery-column {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gallery-image-card {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: inherit;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gallery-image-card:focus-visible {
+  outline: 2px solid #a68a3e;
+  outline-offset: 3px;
+}
+
+.gallery-image-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.gallery-image-card:hover img {
+  opacity: 0.9;
+}
+
+.gallery-image-error {
+  display: block;
+  padding: 18px;
+  color: #2a2927;
+  font-size: 13px;
+}
+
+.gallery-lightbox {
+  position: fixed;
+  z-index: 1100;
+  width: min(100vw, 100%);
+  height: min(100vh, 100%);
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 52px clamp(48px, 7vw, 104px);
+  overflow: hidden;
+  border: 0;
+  background: rgba(18, 17, 15, 0.97);
+  color: #f2eee6;
+}
+
+.gallery-lightbox::backdrop {
+  background: rgba(18, 17, 15, 0.96);
+}
+
+.gallery-lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-lightbox-figure {
+  display: flex;
+  max-width: 100%;
+  max-height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.gallery-lightbox-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 112px);
+  object-fit: contain;
+}
+
+.gallery-lightbox-caption {
+  margin-top: 14px;
+  color: #d7d0c5;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.gallery-lightbox-close,
+.gallery-lightbox-nav {
+  position: absolute;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(242, 238, 230, 0.24);
+  border-radius: 50%;
+  background: rgba(35, 33, 30, 0.72);
+  color: #f2eee6;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.gallery-lightbox-close:hover,
+.gallery-lightbox-nav:hover {
+  border-color: rgba(242, 238, 230, 0.65);
+  background: #38342f;
+}
+
+.gallery-lightbox-close {
+  top: 20px;
+  right: 22px;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.gallery-lightbox-nav {
+  top: 50%;
+  font-size: 36px;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.gallery-lightbox-prev {
+  left: 20px;
+}
+
+.gallery-lightbox-next {
+  right: 20px;
+}
+
+.gallery-lightbox-close:focus-visible,
+.gallery-lightbox-nav:focus-visible {
+  outline: 2px solid #d2b879;
+  outline-offset: 3px;
+}
+
+@media (min-width: 901px) {
+  html.gallery-page-document {
+    width: 100% !important;
+    container-type: inline-size;
+    overflow-y: scroll !important;
+    scrollbar-width: auto;
+    scrollbar-color: transparent transparent;
+    scrollbar-gutter: stable;
+  }
+
+  .gallery-page-shell .hero-and-navigation {
+    width: 1440px !important;
+    zoom: calc(100cqw / 1440px);
+  }
+}
+
+@media (min-width: 639px) and (max-width: 900px) {
+  #galleryPage .hero-navigation-glass,
+  #galleryPage .hero-navigation-glass.is-scrolled {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #galleryPage .hero-navigation-glass > .brand-mark {
+    flex: 0 0 auto;
+  }
+
+  #galleryPage .hero-navigation-glass .hero-nav-links,
+  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links {
+    position: static !important;
+    display: flex !important;
+    width: auto;
+    min-width: 0;
+    flex: 1 1 auto;
+    flex-direction: row !important;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-end;
+    border: 0;
+    background: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  #galleryPage .hero-navigation-glass .hero-nav-links .nav-link,
+  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links .nav-link {
+    width: auto;
+    border: 0;
+    white-space: nowrap;
+  }
+
+  #galleryPage .hero-navigation-glass > .CONTACT-US,
+  #galleryPage .hero-navigation-glass.is-scrolled > .CONTACT-US {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  #galleryPage .hero-navigation-glass > .mobile-menu-toggle,
+  #galleryPage .hero-navigation-glass.is-scrolled > .mobile-menu-toggle {
+    display: none !important;
+  }
+}
+
+@media (max-width: 638.99px) {
+  #galleryPage .hero-navigation-glass,
+  #galleryPage .hero-navigation-glass.is-scrolled {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #galleryPage .hero-navigation-glass > .brand-mark {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  #galleryPage .hero-navigation-glass > .CONTACT-US,
+  #galleryPage .hero-navigation-glass.is-scrolled > .CONTACT-US {
+    flex: 0 0 auto;
+    margin-left: auto;
+    white-space: nowrap;
+  }
+
+  #galleryPage .hero-navigation-glass > .mobile-menu-toggle,
+  #galleryPage .hero-navigation-glass.is-scrolled > .mobile-menu-toggle {
+    position: relative !important;
+    display: flex !important;
+  }
+
+  #galleryPage .hero-navigation-glass .hero-nav-links,
+  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links {
+    position: absolute !important;
+    top: calc(100% + 6px);
+    right: 12px;
+    left: auto;
+    z-index: 1003;
+    display: none !important;
+    width: min(280px, calc(100vw - 24px));
+    flex-direction: column !important;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 9px;
+    background: rgba(24, 22, 19, 0.78) !important;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  #galleryPage .hero-and-navigation.is-menu-open .hero-nav-links,
+  #galleryPage .hero-and-navigation.is-menu-open .hero-navigation-glass .hero-nav-links {
+    display: flex !important;
+  }
+
+  #galleryPage .hero-navigation-glass .hero-nav-links .nav-link,
+  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links .nav-link {
+    justify-content: flex-start;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  #galleryPage .hero-navigation-glass .hero-nav-links .nav-link:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .gallery-lightbox {
+    padding: 56px 12px 64px;
+  }
+
+  .gallery-lightbox-image {
+    max-height: calc(100vh - 132px);
+  }
+
+  .gallery-lightbox-prev {
+    left: 8px;
+  }
+
+  .gallery-lightbox-next {
+    right: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-image-card img,
+  .gallery-lightbox-close,
+  .gallery-lightbox-nav {
+    transition: none;
+  }
+}
