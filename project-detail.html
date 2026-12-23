@@ -4,15 +4,6 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f4f1ea" />
-  <script>
-    (function () {
-      if (sessionStorage.getItem('mittti_greeting_shown') === 'true') {
-        document.documentElement.classList.add('greeting-already-shown');
-      } else {
-        sessionStorage.setItem('mittti_greeting_shown', 'true');
-      }
-    })();
-  </script>
   <title>Project | Mittti Oak</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -86,7 +77,7 @@
         </div>
       </section>
     </main>
-    <footer class="studio-footer" id="contact" data-seasonal="christmas">
+    <footer class="studio-footer" id="contact">
       <div class="studio-footer-banner">
         <img src="img/footer-background.webp" alt="" loading="lazy" decoding="async" />
         <aside class="studio-footer-intro-card" aria-label="Studio introduction">
@@ -129,10 +120,6 @@
           <span>© 2026 Mittti Oak Studio</span>
         </div>
       </div>
-      <div class="seasonal-greeting" role="status">
-        <span>Christmas greetings from Mittti Oak.</span>
-        <button class="seasonal-greeting-dismiss" type="button" aria-label="Dismiss seasonal greeting">&times;</button>
-      </div>
     </footer>
   </div>
   <script>
@@ -158,7 +145,6 @@
   <script src="project-transitions.js"></script>
   <script src="projects-data.js"></script>
   <script src="project-detail.js"></script>
-  <script src="seasonal-greeting.js"></script>
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
   <script src="smooth-scroll.js"></script>
 </body>

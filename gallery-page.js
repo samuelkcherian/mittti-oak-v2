@@ -116,9 +116,6 @@
 
   var viewport = document.getElementById("galleryViewport");
   var gallery = document.getElementById("galleryMasonry");
-  var navigation = document.querySelector(".gallery-page-shell .hero-and-navigation");
-  var menuToggle = document.getElementById("mobileMenuToggle");
-  var navigationLinks = document.getElementById("mobileNavDrawer");
   var lightbox = document.getElementById("galleryLightbox");
   var lightboxImage = document.getElementById("galleryLightboxImage");
   var lightboxCaption = document.getElementById("galleryLightboxCaption");
@@ -796,24 +793,8 @@
     suppressClick = false;
   }, true);
 
-  if (navigation && menuToggle && navigationLinks) {
-    menuToggle.addEventListener("click", function () {
-      var isOpen = navigation.classList.toggle("is-menu-open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-    navigationLinks.addEventListener("click", function (event) {
-      if (!event.target.closest("a")) return;
-      navigation.classList.remove("is-menu-open");
-      menuToggle.setAttribute("aria-expanded", "false");
-    });
-  }
-
   window.addEventListener("resize", function () {
     window.clearTimeout(resizeTimer);
-    if (window.matchMedia("(min-width: 639px)").matches && navigation && menuToggle) {
-      navigation.classList.remove("is-menu-open");
-      menuToggle.setAttribute("aria-expanded", "false");
-    }
     resizeTimer = window.setTimeout(rebuildCanvas, 120);
   });
   var motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");

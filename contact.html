@@ -7,15 +7,6 @@
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <script>
-    (function () {
-      if (sessionStorage.getItem('mittti_greeting_shown') === 'true') {
-        document.documentElement.classList.add('greeting-already-shown');
-      } else {
-        sessionStorage.setItem('mittti_greeting_shown', 'true');
-      }
-    })();
-  </script>
   <title>Contact Us | Mittti Oak</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -44,6 +35,7 @@
           <a class="nav-link" href="index.html#reactions">Blogs</a>
           <a class="nav-link" href="gallery.html">Gallery</a>
           <a class="nav-link" href="index.html#about-intro">About us</a>
+          <a class="nav-link mobile-menu-contact" href="#contactEnquiryForm" aria-current="page">Contact us</a>
         </div>
         <a class="CONTACT-US" href="contact.html" aria-current="page">Contact us</a>
         <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
@@ -100,7 +92,7 @@
       </section>
     </main>
 
-    <footer class="studio-footer" id="contact" data-seasonal="christmas">
+    <footer class="studio-footer" id="contact">
       <div class="studio-footer-banner">
         <img src="img/footer-background.webp" alt="" loading="lazy" decoding="async" />
         <aside class="studio-footer-intro-card" aria-label="Studio introduction">
@@ -143,16 +135,12 @@
           <span>© 2026 Mittti Oak Studio</span>
         </div>
       </div>
-      <div class="seasonal-greeting" role="status">
-        <span>Christmas greetings from Mittti Oak.</span>
-        <button class="seasonal-greeting-dismiss" type="button" aria-label="Dismiss seasonal greeting">&times;</button>
-      </div>
     </footer>
   </div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="mobile-navigation.js"></script>
   <script src="contact-page.js"></script>
-  <script src="seasonal-greeting.js"></script>
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
   <script src="smooth-scroll.js"></script>
 </body>

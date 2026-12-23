@@ -334,120 +334,6 @@ body.gallery-page-body {
   }
 }
 
-@media (min-width: 639px) and (max-width: 900px) {
-  #galleryPage .hero-navigation-glass,
-  #galleryPage .hero-navigation-glass.is-scrolled {
-    display: flex !important;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  #galleryPage .hero-navigation-glass > .brand-mark {
-    flex: 0 0 auto;
-  }
-
-  #galleryPage .hero-navigation-glass .hero-nav-links,
-  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links {
-    position: static !important;
-    display: flex !important;
-    width: auto;
-    min-width: 0;
-    flex: 1 1 auto;
-    flex-direction: row !important;
-    flex-wrap: nowrap;
-    align-items: center;
-    justify-content: flex-end;
-    border: 0;
-    background: transparent !important;
-    box-shadow: none !important;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-  }
-
-  #galleryPage .hero-navigation-glass .hero-nav-links .nav-link,
-  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links .nav-link {
-    width: auto;
-    border: 0;
-    white-space: nowrap;
-  }
-
-  #galleryPage .hero-navigation-glass > .CONTACT-US,
-  #galleryPage .hero-navigation-glass.is-scrolled > .CONTACT-US {
-    flex: 0 0 auto;
-    white-space: nowrap;
-  }
-
-  #galleryPage .hero-navigation-glass > .mobile-menu-toggle,
-  #galleryPage .hero-navigation-glass.is-scrolled > .mobile-menu-toggle {
-    display: none !important;
-  }
-}
-
-@media (max-width: 638.99px) {
-  #galleryPage .hero-navigation-glass,
-  #galleryPage .hero-navigation-glass.is-scrolled {
-    display: flex !important;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  #galleryPage .hero-navigation-glass > .brand-mark {
-    flex: 0 0 auto;
-    white-space: nowrap;
-  }
-
-  #galleryPage .hero-navigation-glass > .CONTACT-US,
-  #galleryPage .hero-navigation-glass.is-scrolled > .CONTACT-US {
-    flex: 0 0 auto;
-    margin-left: auto;
-    white-space: nowrap;
-  }
-
-  #galleryPage .hero-navigation-glass > .mobile-menu-toggle,
-  #galleryPage .hero-navigation-glass.is-scrolled > .mobile-menu-toggle {
-    position: relative !important;
-    display: flex !important;
-  }
-
-  #galleryPage .hero-navigation-glass .hero-nav-links,
-  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links {
-    position: absolute !important;
-    top: calc(100% + 6px);
-    right: 12px;
-    left: auto;
-    z-index: 1003;
-    display: none !important;
-    width: min(280px, calc(100vw - 24px));
-    flex-direction: column !important;
-    align-items: stretch;
-    gap: 0;
-    margin: 0;
-    padding: 8px;
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    border-radius: 9px;
-    background: rgba(24, 22, 19, 0.78) !important;
-    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28) !important;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-  }
-
-  #galleryPage .hero-and-navigation.is-menu-open .hero-nav-links,
-  #galleryPage .hero-and-navigation.is-menu-open .hero-navigation-glass .hero-nav-links {
-    display: flex !important;
-  }
-
-  #galleryPage .hero-navigation-glass .hero-nav-links .nav-link,
-  #galleryPage .hero-navigation-glass.is-scrolled .hero-nav-links .nav-link {
-    justify-content: flex-start;
-    width: 100%;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-  }
-
-  #galleryPage .hero-navigation-glass .hero-nav-links .nav-link:last-child {
-    border-bottom: 0;
-  }
-}
-
 @media (max-width: 767px) {
   .gallery-lightbox {
     padding: 56px 12px 64px;
@@ -471,5 +357,20 @@ body.gallery-page-body {
   .gallery-lightbox-close,
   .gallery-lightbox-nav {
     transition: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .gallery-page-shell .hero-and-navigation {
+    width: 100% !important;
+    zoom: normal !important;
+  }
+
+  #galleryPage .hero-and-navigation.is-menu-open .hero-navigation-glass .hero-nav-links .nav-link,
+  #galleryPage .hero-and-navigation.is-menu-open .hero-navigation-glass .hero-nav-links .nav-link:hover,
+  #galleryPage .hero-and-navigation.is-menu-open .hero-navigation-glass .hero-nav-links .nav-link:focus-visible,
+  #galleryPage .hero-and-navigation.is-menu-open .hero-navigation-glass .hero-nav-links .nav-link.is-active {
+    color: #1a1816 !important;
+    text-shadow: none !important;
   }
 }

@@ -19,23 +19,6 @@
     console.error('Supabase JS v2 did not load.');
   }
 
-  var navigation = document.querySelector('.contact-page-shell .hero-and-navigation');
-  var toggle = document.getElementById('mobileMenuToggle');
-  var links = document.getElementById('mobileNavDrawer');
-
-  if (navigation && toggle && links) {
-    toggle.addEventListener('click', function () {
-      var isOpen = navigation.classList.toggle('is-menu-open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
-    links.addEventListener('click', function (event) {
-      if (!event.target.closest('a')) return;
-      navigation.classList.remove('is-menu-open');
-      toggle.setAttribute('aria-expanded', 'false');
-    });
-  }
-
   var form = document.getElementById('contactEnquiryForm');
   var confirmation = document.getElementById('contactConfirmation');
 
