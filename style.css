@@ -10644,3 +10644,184 @@ html.lenis.lenis-smooth {
     justify-self: start;
   }
 }
+
+@media (max-width: 991px) {
+  .heron-AI-desktop .hero-and-navigation {
+    height: auto !important;
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    background: transparent !important;
+  }
+
+  .heron-AI-desktop .hero-and-navigation > .hero-navigation-glass {
+    top: 0 !important;
+    grid-template-columns: minmax(0, 1fr) auto auto !important;
+    grid-template-rows: 1fr;
+    column-gap: 10px;
+    height: calc(64px + env(safe-area-inset-top, 0px)) !important;
+    min-height: calc(64px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 16px 0 !important;
+    box-sizing: border-box;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .heron-AI-desktop .hero-and-navigation > .hero-navigation-glass.is-scrolled {
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass > .brand-mark {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass > .brand-mark > .image {
+    width: 30px !important;
+    height: 30px !important;
+    margin-right: 8px !important;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass > .brand-mark > .HERON-AI,
+  .heron-AI-desktop .hero-navigation-glass > .CONTACT-US {
+    color: #f7f5ef !important;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass > .CONTACT-US {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    min-height: 36px;
+    padding: 8px 10px;
+    white-space: nowrap;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    display: flex !important;
+    width: 40px;
+    height: 40px;
+    margin: 0 !important;
+    padding: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: transparent;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .heron-AI-desktop .hero-navigation-glass > .mobile-menu-toggle span {
+    display: block;
+    width: 18px;
+    height: 1.5px;
+    background: #f7f5ef;
+  }
+
+  .hero-navigation-glass .hero-nav-links {
+    position: fixed !important;
+    top: calc(64px + env(safe-area-inset-top, 0px));
+    right: 0;
+    left: 0;
+    z-index: 1001;
+    display: none !important;
+    grid-column: auto;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 12px 24px calc(16px + env(safe-area-inset-bottom, 0px));
+    border: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(23, 23, 23, 0.98) !important;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    flex-direction: column;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .heron-AI-desktop .hero-and-navigation.is-menu-open .hero-nav-links {
+    display: flex !important;
+  }
+
+  .hero-navigation-glass .nav-link {
+    justify-content: flex-start;
+    width: 100%;
+    min-height: 48px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    color: #f7f5ef !important;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  .hero-navigation-glass .nav-link:last-child {
+    border-bottom: 0;
+  }
+
+  .heron-AI-desktop .hero-and-navigation > .hero-scroll-track {
+    position: relative !important;
+    top: 0 !important;
+    height: auto !important;
+    min-height: 100vh;
+    min-height: 100svh;
+    margin-top: 0 !important;
+  }
+
+  .heron-AI-desktop .hero-immersive-wrap {
+    position: relative !important;
+    top: 0 !important;
+    height: auto !important;
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent;
+  }
+
+  .heron-AI-desktop .hero-background {
+    top: 0;
+  }
+
+  .hero-content-row {
+    display: flex !important;
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    padding: calc(96px + env(safe-area-inset-top, 0px)) 20px
+      calc(142px + env(safe-area-inset-bottom, 0px)) !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    align-items: stretch !important;
+    box-sizing: border-box;
+  }
+
+  .heron-AI-desktop .hero-content-row .hero-left,
+  .heron-AI-desktop .hero-content-row .hero-right-copy {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+
+  .heron-AI-desktop .hero-editorial-title {
+    max-width: none !important;
+  }
+}
